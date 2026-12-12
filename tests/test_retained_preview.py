@@ -103,7 +103,7 @@ class RetainedPreviewTests(unittest.TestCase):
         self.assertEqual(count,85)
 
     def test_invalid_parameters_and_disabled_host(self):
-        from sasd_admin import verifyctl, diskctl, cgroupctl, dbctl, hostctl, containerctl
+
         for builder,args in (
             (verifyctl.main,["https","lab01","--port","0","--path","/","--expect-status","200"]),
             (verifyctl.main,["http","lab01","--port","80","--path","/../x","--expect-status","200"]),
@@ -111,9 +111,9 @@ class RetainedPreviewTests(unittest.TestCase):
             (hostctl.main,["ping","off01"])):
             with self.subTest(builder=builder.__module__, args=args), forbid_io():
                 result=self.call(builder,*args)
-            self.assertEqual(result["exit_code"],3,result)
-            self.assertEqual(result["status"],"error")
-            self.assertEqual(result["data"],{})
+                self.assertEqual(result["exit_code"],3,result)
+                self.assertEqual(result["status"],"error")
+                self.assertEqual(result["data"],{})
 
 if __name__=="__main__":
     unittest.main()
