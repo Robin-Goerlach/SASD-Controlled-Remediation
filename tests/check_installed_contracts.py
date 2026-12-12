@@ -1,0 +1,135 @@
+"""Installed-package compatibility checks, no target contact (X02/X05/X08).
+
+Run using the clean venv's Python -I, after installing the SCR wheel.
+The historical installation/catalog tests are adapted to the intentional
+absence of public legacy entry points. No application import after uninstall.
+"""
+import argparse
+from contextlib import ExitStack, redirect_stdout
+import importlib.metadata
+import importlib.util
+import io
+import json
+from pathlib import Path
+import sys
+import sysconfig
+import tempfile
+import tomllib
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+DIST = "sasd-controlled-remediation"
+
+
+def require(condition, message):
+    if not condition:
+        raise AssertionError(message)
+
+
+def verify_no_legacy_commands():
+    original = tomllib.loads((ROOT / "docs/reference/upstream-0.36.5/pyproject.toml.txt")
+                             .read_text(encoding="utf-8"))
+    scripts = original["project"]["scripts"]
+    directory = Path(sysconfig.get_path("scripts"))
+    require(len(scripts) == 51, "Historical script inventory changed")
+    for name in scripts:
+        require(not (directory / name).exists(), "Unexpected legacy CLI: " + name)
+    print(f"No legacy script or alias present ({len(scripts)} checked).")
+
+
+def no_external_io():
+    stack = ExitStack()
+    for name in ("subprocess.Popen", "socket.socket", "socket.getaddrinfo",
+                 "socket.create_connection", "shutil.which"):
+        stack.enter_context(patch(name, side_effect=AssertionError("External I/O forbidden")))
+    return stack
+
+
+def cli(builder, args):
+    with redirect_stdout(io.StringIO()) as out:
+        rc = builder(args)
+    result = json.loads(out.getvalue())
+    require(rc == result["exit_code"] == 0, "CLI did not return local success")
+    return result
+
+
+def installed():
+    from sasd_admin import inventory, playbookctl, verifyctl, cli_common, remote
+    import sasd_admin
+    location = Path(sasd_admin.__file__).resolve()
+    require(Path(sys.prefix).resolve() in location.parents, "Not using installed wheel")
+    require(ROOT not in location.parents, "Using source checkout instead of wheel")
+    require(not list(importlib.metadata.distribution(DIST).entry_points),
+            "Unexpected entry points")
+    verify_no_legacy_commands()
+
+    # Parser introspection must not read inventory or resolve targets.
+    with no_external_io(), patch.object(cli_common, "select_target",
+            side_effect=AssertionError("Target selection forbidden")), patch.object(
+            cli_common, "resolve_path", side_effect=AssertionError("Inventory read forbidden")):
+        namespace, parser = verifyctl.main(describe=True)
+    require(namespace == "verify", "Unexpected verification namespace")
+    commands = next(a.choices for a in parser._actions
+                    if isinstance(a, argparse._SubParsersAction))
+    require(len(commands) == 8, "Verification parser coverage changed")
+    https = {a.dest: a for a in commands["https"]._actions}
+    dns = {a.dest: a for a in commands["dns"]._actions}
+    require(https["port"].required and https["port"].type is int,
+            "HTTPS port contract changed")
+    require(https["timeout"].default == 30, "Timeout default changed")
+    require(isinstance(dns["expect_address"], argparse._AppendAction)
+            and list(dns["kind"].choices) == ["A", "AAAA"], "DNS contract changed")
+
+    # Catalog is explicitly supplied from a reviewed checkout, not embedded
+    # or discovered in the wheel. No policy or inventory is read.
+    with no_external_io(), patch.object(remote, "run_process",
+            side_effect=AssertionError("Dispatch forbidden")):
+        result = cli(playbookctl.main, ["--source-root", str(ROOT),
+                                       "capabilities", "--format", "json"])
+        data = result["data"]
+        require(data["registered"] == 31 and data["diagnostic_runnable"] == 24
+                and data["maintenance_runnable"] == 0, "Catalog contract changed")
+        require(data["target_readiness"] == "not_checked"
+                and result["target_contacted"] is False
+                and result["execution_enabled"] is False
+                and result["changed"] is False, "Capabilities not local-only")
+
+        with tempfile.TemporaryDirectory(prefix="scr-installed-preview-") as directory:
+            path = Path(directory) / "hosts.yml"
+            path.write_bytes(inventory.serialize({
+                "hosts": {"lab01": {"ansible_host": "192.0.2.1",
+                                   "ansible_user": "ops"}}, "children": {}
+            }, {}))
+            result = cli(verifyctl.main, ["-i", str(path), "filesystem", "lab01",
+                "--mount", "/", "--min-available-bytes", "100", "--dry-run",
+                "--format", "json"])
+            require(result["execution_mode"] == "preview"
+                    and result["probe_invoked"] is False and result["changed"] is False
+                    and result["data"]["verification_passed"] is None
+                    and result["data"]["target_readiness"] == "not_checked",
+                    "Installed preview contract changed")
+    print("Installed parser, local catalog, preview and no-entry-point contracts passed.")
+
+
+def uninstalled():
+    try:
+        importlib.metadata.distribution(DIST)
+    except importlib.metadata.PackageNotFoundError:
+        pass
+    else:
+        raise AssertionError("Distribution remains after uninstall")
+    require(importlib.util.find_spec("sasd_admin") is None,
+            "Package namespace remains after uninstall")
+    verify_no_legacy_commands()
+    print("Uninstall removes the SCR distribution and package namespace.")
+
+
+if __name__ == "__main__":
+    require(sys.flags.isolated and sys.prefix != sys.base_prefix,
+            "Use the isolated development venv Python -I")
+    if sys.argv[1:] == ["--uninstalled"]:
+        uninstalled()
+    elif not sys.argv[1:]:
+        installed()
+    else:
+        raise SystemExit("usage: check_installed_contracts.py [--uninstalled]")

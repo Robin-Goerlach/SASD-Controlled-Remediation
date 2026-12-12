@@ -49,4 +49,6 @@ jobs:
           python -m venv "${RUNNER_TEMP}/scr-test"
           "${RUNNER_TEMP}/scr-test/bin/python" -m pip install dist/*.whl
           "${RUNNER_TEMP}/scr-test/bin/python" -c 'from importlib.metadata import distribution; from sasd_admin import maintenance_policy, apt_workflow, scratch_workflow, service_operation, service_operation_postcheck, log_reopen_integration, rpm_cache_integration, playbookctl; assert not list(distribution("sasd-controlled-remediation").entry_points)'
+          "${RUNNER_TEMP}/scr-test/bin/python" -I tests/check_installed_contracts.py
           "${RUNNER_TEMP}/scr-test/bin/python" -m pip uninstall -y sasd-controlled-remediation
+          "${RUNNER_TEMP}/scr-test/bin/python" -I tests/check_installed_contracts.py --uninstalled

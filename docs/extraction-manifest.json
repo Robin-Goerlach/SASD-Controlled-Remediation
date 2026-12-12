@@ -14,7 +14,7 @@
     "verified_source_snapshot_commit": "85f6cc7dd923f9dc6890c29cfc2139ef3f2cc124"
   },
   "analysis": {
-    "method": "Git tree comparison by blob SHA and mode; targeted relative-import and test-import review; basic secret-pattern screening on copied text",
+    "method": "Git tree/blob and mode comparison; explicit Python module and from-import binding audit; standalone helper byte and import parity; isolated wheel resource checks; basic secret-pattern screening; retained and adapted regression tests",
     "source_files": 342,
     "counts": {
       "extract": 148,
@@ -23,11 +23,29 @@
       "stay": 105
     },
     "limitations": [
-      "Not a complete symbol-level or dynamic-import graph.",
+      "Explicit local module and from-import binding checks are not a complete runtime symbol/attribute, data-driven dynamic import or native resource graph.",
       "Formal third-party notice and sensitive-content review pending.",
-      "No independent test or helper build parity yet.",
-      "Original general diagnostic preview suite is upstream-only; relevant compatibility assertions require review."
-    ]
+      "Helper byte parity and standalone import closure passed; remaining exact native compatibility and deny-only argument review is not inferred.",
+      "The 85 retained CLI preview operations and four applicable negative cases passed; omitted builders are upstream-only, with installed contract checks added separately.",
+      "Canonical ownership/replacement plan and final owner review remain open; no native acceptance."
+    ],
+    "latest_verified_commit": "eeaf60d96ff1c108f56fac63bfca9978adcc3304",
+    "latest_verified_ci": "49013535113",
+    "evidence": {
+      "imported_blobs": 230,
+      "python_files": 133,
+      "explicit_symbol_edges": 665,
+      "helper_profiles": 6,
+      "helper_synthetic_tests": 6,
+      "wheel_python_members": 90,
+      "wheel_resources": 8,
+      "wheel_synthetic_tests": 6,
+      "symbol_synthetic_tests": 5,
+      "regression_tests": 339,
+      "catalog_playbooks": 31,
+      "retained_preview_operations": 85,
+      "retained_preview_negative_cases": 4
+    }
   },
   "entries": [
     {
@@ -4985,6 +5003,6 @@
   ],
   "review": {
     "status": "proposed",
-    "note": "Owner authorized staged copy on feature branch; exact manifest and final compatibility closure still require review."
+    "note": "Owner authorized staged copy and requested preparation of the first merge. Automated evidence updated; exact dependency/ownership and detailed notice/privacy review still required before final acceptance. This is not a reviewed manifest."
   }
 }
