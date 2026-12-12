@@ -29,8 +29,8 @@
       "The 85 retained CLI preview operations and four applicable negative cases passed; omitted builders remain upstream-only. Installed parser/catalog/preview and absence of 51 legacy scripts/aliases verified.",
       "Full per-symbol ownership/replacement review, X05/X06 contract coverage disposition and final owner review remain open; no native acceptance."
     ],
-    "latest_verified_commit": "1afcee9e2199d74d531b5e2351f66ce384007268",
-    "latest_verified_ci": "49014049350",
+    "latest_verified_commit": "275bcde138668246026d1a852ab997e4b19453fd",
+    "latest_verified_ci": "49015195755",
     "evidence": {
       "imported_blobs": 230,
       "python_files": 133,
@@ -55,7 +55,21 @@
       "installed_local_contracts_passed": true,
       "uninstall_namespace_absent": true,
       "archive_manifest_entries_compared": 342,
-      "manually_read_example_and_lab_files": 17
+      "manually_read_example_and_lab_files": 17,
+      "helper_actual_refusal_cases": 75,
+      "helper_unsupported_argument_cases": 66,
+      "helper_unprivileged_check_cases": 9,
+      "temporary_dependency_groups": {
+        "historical-cli": 5,
+        "diagnostic-catalog": 25,
+        "historical-contract": 3,
+        "controller-contract": 8,
+        "observation": 26,
+        "inventory": 2,
+        "namespace": 1,
+        "transport": 11,
+        "compatibility-test": 1
+      }
     }
   },
   "entries": [
@@ -262,14 +276,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "bin/inventory",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retain historical wrapper/manpage for inherited CLI contract and source-root development; not installed by SCR.",
       "destination_blob": "fa34146338a6009272dc8dd68c5abfd804f808fd",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2: replace with SCR-specific CLI/docs; remove legacy wrapper from active tree when tests no longer need it.",
+      "dependency_group": "historical-cli"
     },
     {
       "source_path": "ansible-toolbox/bin/logctl",
@@ -334,14 +349,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "bin/playbookctl",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retain historical wrapper/manpage for inherited CLI contract and source-root development; not installed by SCR.",
       "destination_blob": "08d094fa642373aa4360b4e2f7f235d286918202",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2: replace with SCR-specific CLI/docs; remove legacy wrapper from active tree when tests no longer need it.",
+      "dependency_group": "historical-cli"
     },
     {
       "source_path": "ansible-toolbox/bin/procctl",
@@ -434,14 +450,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "bin/verifyctl",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retain historical wrapper/manpage for inherited CLI contract and source-root development; not installed by SCR.",
       "destination_blob": "c1c663582e50b20da019038f0384205a5761e4ab",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2: replace with SCR-specific CLI/docs; remove legacy wrapper from active tree when tests no longer need it.",
+      "dependency_group": "historical-cli"
     },
     {
       "source_path": "ansible-toolbox/bin/vmctl",
@@ -478,14 +495,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "catalog.json",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed catalog preserves all 31 inherited entries and policy digest contracts.",
       "destination_blob": "35bf65a7012e50094c22ef5725fad4745b17d02a",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: define SCR-specific registry; retain compatibility until contract migration reviewed.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/completions/_inventory",
@@ -760,14 +778,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "docs/DEVELOPMENT-STATUS.md",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned historical technical contract for retained code/fixtures; not current product release documentation.",
       "destination_blob": "3a141c2001c3cf4d65a82cee205b57cc948f89d8",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: retain historical reference, add current SCR documentation and clearly mark superseded behavior.",
+      "dependency_group": "historical-contract"
     },
     {
       "source_path": "ansible-toolbox/docs/DISKCTL.md",
@@ -818,14 +837,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "docs/EXECUTOR-HARDENING.md",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned historical technical contract for retained code/fixtures; not current product release documentation.",
       "destination_blob": "c6431453d2a5018d5113d0ba3904ec6429debd33",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: retain historical reference, add current SCR documentation and clearly mark superseded behavior.",
+      "dependency_group": "historical-contract"
     },
     {
       "source_path": "ansible-toolbox/docs/HOSTCTL.md",
@@ -876,14 +896,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "docs/LAB-ACCEPTANCE.md",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned historical technical contract for retained code/fixtures; not current product release documentation.",
       "destination_blob": "6a8d0cc8da16c756dec08ab117ebb6ba12b57f0a",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: retain historical reference, add current SCR documentation and clearly mark superseded behavior.",
+      "dependency_group": "historical-contract"
     },
     {
       "source_path": "ansible-toolbox/docs/LOGCTL.md",
@@ -990,14 +1011,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "docs/PLAYBOOKCTL.md",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "055528d23ac98404dccafcc87daecd5dbe761c52",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/docs/PRODUCT-BOUNDARY-PROPOSAL.md",
@@ -1034,14 +1056,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "docs/RESULT-CONTRACT.md",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "4a3c9cc2874a5539c99f90c38f7002f8ae2b9d41",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/docs/RPM-CACHE-LOCKS.md",
@@ -1386,14 +1409,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "docs/VERIFYCTL.md",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "fab15c692287332baf0d2b8774cbffb377e74d23",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/docs/VMCTL.md",
@@ -1458,14 +1482,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "examples/backup-evidence.example.json",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "b599eaf403ff4ecb0296f5777fa3a2ebed8c496e",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/examples/maintenance-policy.example.json",
@@ -1530,14 +1555,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "inventory.example.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retain explicit inventory resolution and fixture contract; SCR does not own general inventory administration.",
       "destination_blob": "118b8293030ed951a638a01e9eb8bc870fe66290",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4: consume reviewed read-only inventory interface; eliminate CRUD from SCR runtime after compatibility migration.",
+      "dependency_group": "inventory"
     },
     {
       "source_path": "ansible-toolbox/lab/h14/initial-ledger.json",
@@ -1910,14 +1936,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "man/playbookctl.1",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retain historical wrapper/manpage for inherited CLI contract and source-root development; not installed by SCR.",
       "destination_blob": "e727c817e040ca78df9d38260220be44cbf4e371",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2: replace with SCR-specific CLI/docs; remove legacy wrapper from active tree when tests no longer need it.",
+      "dependency_group": "historical-cli"
     },
     {
       "source_path": "ansible-toolbox/man/procctl.1",
@@ -2010,14 +2037,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "man/verifyctl.1",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retain historical wrapper/manpage for inherited CLI contract and source-root development; not installed by SCR.",
       "destination_blob": "e6226e227e1788027b0b7e3555f7a21e063a19b0",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2: replace with SCR-specific CLI/docs; remove legacy wrapper from active tree when tests no longer need it.",
+      "dependency_group": "historical-cli"
     },
     {
       "source_path": "ansible-toolbox/man/vmctl.1",
@@ -2054,14 +2082,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/cpu/io-wait.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "6f9d31941dbbb42ace2f0511a23e88b2fe69c41e",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/cpu/load.yml",
@@ -2070,14 +2099,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/cpu/load.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "f7c2428bb234c6b0871fc7feeed97bedecdfc826",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/cpu/processes.yml",
@@ -2086,14 +2116,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/cpu/processes.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "5004bf9811052d0574d1cb92cb39ab4e9b101e83",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/filesystem/block-devices.yml",
@@ -2102,14 +2133,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/filesystem/block-devices.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "cd4727b40c22f345fcbcebd3f09b112bd2702d95",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/filesystem/deleted-open-files.yml",
@@ -2118,14 +2150,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/filesystem/deleted-open-files.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "b15fd3dd6e100ef49e58824c77f5218503a3844c",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/filesystem/disk-usage.yml",
@@ -2134,14 +2167,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/filesystem/disk-usage.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "b3b81ffdbf3e87a08807b02e1ce6a8c391dd366a",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/filesystem/root-breakdown.yml",
@@ -2150,14 +2184,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/filesystem/root-breakdown.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "b4c9bcccf43594b4d476b20c82c54fb9d0c0c9ff",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/filesystem/tmp-usage.yml",
@@ -2166,14 +2201,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/filesystem/tmp-usage.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "1f5774a43338f42917bbdd49e079a38a9532c6af",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/hardware/kernel-errors.yml",
@@ -2182,14 +2218,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/hardware/kernel-errors.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "717e11f87e9cc2b969715743a278dfbaaceceeba",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/logging/journal-usage.yml",
@@ -2198,14 +2235,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/logging/journal-usage.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "1b69000c37f0cb817ad34b4c45bacef162895aa4",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/memory/oom-events.yml",
@@ -2214,14 +2252,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/memory/oom-events.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "0acd894da9af5824d511169d597988eba51414a5",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/memory/processes.yml",
@@ -2230,14 +2269,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/memory/processes.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "959e3ca75ed66b753751650b1d1538d8bfda8313",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/memory/usage.yml",
@@ -2246,14 +2286,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/memory/usage.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "e66bcba23125d9eb7cab435f6aa51b2aaabe0b92",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/network/dns-local.yml",
@@ -2262,14 +2303,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/network/dns-local.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "16ffb5a4be7f67d09282ed8a5c294895d8aeb5d4",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/network/interfaces.yml",
@@ -2278,14 +2320,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/network/interfaces.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "185191e36a5c518def5b2e5c9062e4053851e483",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/network/listeners.yml",
@@ -2294,14 +2337,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/network/listeners.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "31113a7461fdba1ca26b5b43698ffb2f2502d9b6",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/network/routes.yml",
@@ -2310,14 +2354,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/network/routes.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "810d276413808ccddf6b5be062a930335d12ec44",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/network/time-sync.yml",
@@ -2326,14 +2371,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/network/time-sync.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "f518407aef6537f34983853dbc5c764c41053763",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/packages/debian-health.yml",
@@ -2342,14 +2388,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/packages/debian-health.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "ce16f7bc12069f51c08864fa8020bb54757cf2d0",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/security/firewall-status.yml",
@@ -2358,14 +2405,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/security/firewall-status.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "767cd024dcb95ff10efcd93034840222ae2a5daf",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/services/failed-units.yml",
@@ -2374,14 +2422,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/services/failed-units.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "2e439f04b5316006687381a4c0a6758086af9490",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/services/timers.yml",
@@ -2390,14 +2439,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/services/timers.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "587ee72620473db2d9c074c77bcb5e0d74cd223b",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/system/pressure.yml",
@@ -2406,14 +2456,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/system/pressure.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "94bc5e2e4761e819af48d0df031a0fe63d2d31f6",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/diagnose/system/uptime.yml",
@@ -2422,14 +2473,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "playbooks/diagnose/system/uptime.yml",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Keep the pinned diagnostic YAML to preserve exact catalog IDs, hashes and inherited regression contracts.",
       "destination_blob": "9178d407d3ce63400162777cd0c3c63ed404f304",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4/M7: replace with a verified external catalog interface or remove after SCR-specific catalog selection and compatibility tests.",
+      "dependency_group": "diagnostic-catalog"
     },
     {
       "source_path": "ansible-toolbox/playbooks/maintain/filesystem/apt-cache-cleanup.yml",
@@ -2550,14 +2602,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "schemas/single-host-v1.schema.json",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "28b5d6dd8b6c9708e4bcb52cfb8926962859f70c",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/__init__.py",
@@ -2566,14 +2619,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/__init__.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Frozen upstream namespace/version preserves imported Python and helper build identities.",
       "destination_blob": "26b2387c927f1661e56161b7420e7dc8cef81480",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M2.2/M3.2: version SCR independently without changing frozen helper initializer bytes; isolate environment until migration.",
+      "dependency_group": "namespace"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/apt_cleanup.py",
@@ -2666,14 +2720,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/backup_evidence.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "e6ece09fb28cf330176f85e988bf1d2486d2b5b7",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/backupctl.py",
@@ -2696,14 +2751,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/callbacks/__init__.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "9acdb3702c270d83404e5da15ccf86e6c50dfe04",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/callbacks/sasd_playbook.py",
@@ -2712,14 +2768,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/callbacks/sasd_playbook.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "51a32ffe1c711ba2132c275e5a36589ef283cf55",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/callbacks/sasd_result.py",
@@ -2728,14 +2785,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/callbacks/sasd_result.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "32cc08ec54ea9db33a281478825d4e6765824f87",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/certctl.py",
@@ -2744,14 +2802,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/certctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "9f6f7dde1f09a42196ffe6e86023440ea99f0442",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/cgroup_probes.py",
@@ -2760,14 +2819,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/cgroup_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "13799ea56a01de94b0822415ba57e519c2d259d4",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/cgroupctl.py",
@@ -2790,14 +2850,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/cli_common.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "c3cd3474d6a191f5f5e595f4e513dad64f8a1cda",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/container_probes.py",
@@ -2806,14 +2867,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/container_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "db46f64a2dbcd2fcd49f879654128b90e0c59472",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/containerctl.py",
@@ -2836,14 +2898,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/db_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "066bae40677f8ce4ee9b5c4f97a60708f047d273",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/dbctl.py",
@@ -2852,14 +2915,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/dbctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "5395f08bf0c271bc610dfff0e7395bf890d6c883",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/dhcp_probes.py",
@@ -2868,14 +2932,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/dhcp_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "25d0d6f01eac9a87a288895734f013268b7b8d39",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/dhcpctl.py",
@@ -2912,14 +2977,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/dnsctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "97692350dfeff843614178c608995da0e273b234",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/hardware_probes.py",
@@ -2928,14 +2994,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/hardware_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "9207d096857fc984efdf92c79e73e750bbe9c7a9",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/host_pin.py",
@@ -2944,14 +3011,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/host_pin.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "65a21fd8563c4fafeac990d9f38d465bc93e9289",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/hostctl.py",
@@ -2960,14 +3028,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/hostctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "0e9c9e560b09659f7988adeb06fb07976bf4db02",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/http_probe.py",
@@ -2976,14 +3045,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/http_probe.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "b1c276e4cf514eaf797b8dd20805663e33a2573e",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/hwctl.py",
@@ -3006,14 +3076,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/inventory.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retain explicit inventory resolution and fixture contract; SCR does not own general inventory administration.",
       "destination_blob": "47a4ee17a8f8bb7f09929854fe28f5139f8e33c5",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4: consume reviewed read-only inventory interface; eliminate CRUD from SCR runtime after compatibility migration.",
+      "dependency_group": "inventory"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen.py",
@@ -3162,14 +3233,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/logctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "c361573be697e5fc9b51a5572ece0b0508363536",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/lvmctl.py",
@@ -3178,14 +3250,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/lvmctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "cd6df1042fd712f1cf29d427ebe3d49d1fbc883c",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/maintenance_policy.py",
@@ -3208,14 +3281,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/netctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "dcfdb0e511b90a87408edbfab6551f4b082e1bf4",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/one_shot_ledger.py",
@@ -3252,14 +3326,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/playbook_catalog.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "4efa37de4ca7cd312f07435badaea83d51995d4c",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/playbook_review.py",
@@ -3268,14 +3343,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/playbook_review.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "f10ce3a0594284b0af9d75b89e478d729f8a4153",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/playbook_runner.py",
@@ -3284,14 +3360,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/playbook_runner.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "085b0e05606f0e89143d8a88b5bc7a735875da17",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/playbookctl.py",
@@ -3300,14 +3377,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/playbookctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "73120f964be81addd7c61fc9979acfb2eba9f9ef",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/preview.py",
@@ -3316,14 +3394,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/preview.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "0b93d0d4d8ad4e12aeb31b08236569736e80aeb2",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/raid_probes.py",
@@ -3332,14 +3411,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/raid_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "f00d8ed886f13d8e9f9fb20be8e49e47613b50a4",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/raidctl.py",
@@ -3348,14 +3428,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/raidctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "26911c3cd7b6f7ea9419a8d57c83fef8284153b8",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/remote.py",
@@ -3364,14 +3445,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/remote.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "9f308baf88c3feccd83619f935f4145d92332868",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_attempt.py",
@@ -3618,14 +3700,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/security_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "db91fa7c240c2dd42e33659c691eadde597c4af3",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_activation.py",
@@ -3956,14 +4039,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/svcctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "db8e95a323163b22f5a8bf3ec0a75fe0d4f7a2a5",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/systemctl_tools.py",
@@ -3986,14 +4070,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/tls_probe.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "3c15b37c6475df17f14b75de00c221921e396b10",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/tool_catalog.py",
@@ -4016,14 +4101,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/verifyctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "d5dce8249dbf5face5e39b03923c0b477cb78356",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/vmctl.py",
@@ -4046,14 +4132,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "src/sasd_admin/web_probes.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "a03e598ba1df74456a3b9539451abf00f04bc047",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/webctl.py",
@@ -4076,14 +4163,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/check.sh",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "36a00f25e6dfe2a4c7f2482f8e43d70f76c70b1d",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/tests/check_catalog.py",
@@ -4092,14 +4180,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/check_catalog.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "3b16bb3c5e3ca21e9602a527f45ec5f28955b5c4",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/tests/check_install.sh",
@@ -4318,14 +4407,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/test_executor_hardening.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "aad66f51be6679493938819b9908d03a10b47032",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/tests/test_host_pin.py",
@@ -4334,14 +4424,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/test_host_pin.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "4459bfe56cacd02fc004fd7d9ef24aef4c06a8d8",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/tests/test_hwctl.py",
@@ -4364,14 +4455,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/test_inventory_cli.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Preserve inherited integration/compatibility regression of temporary dependencies.",
       "destination_blob": "d4436d2b372ba9ab9c6ea928567448806d89a452",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M5.4: migrate relevant assertions to the replacement interface and document removed coverage.",
+      "dependency_group": "compatibility-test"
     },
     {
       "source_path": "ansible-toolbox/tests/test_log_reopen.py",
@@ -4534,14 +4626,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/test_playbook_runner.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "0f74ed02c1135e91993fa57bf551f657207a2b30",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/tests/test_playbookctl.py",
@@ -4550,14 +4643,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/test_playbookctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Mixed inherited controller/catalog/result contract or associated test asset; no general playbook ownership.",
       "destination_blob": "a6e28859de11fcb19b109386d1487f04ebf784d3",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3.2/M5.4: migrate to explicit SCR request/result boundary and retain contract regression coverage before removal.",
+      "dependency_group": "controller-contract"
     },
     {
       "source_path": "ansible-toolbox/tests/test_preview.py",
@@ -4594,14 +4688,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/test_remote.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Pinned transport, identity, callback, executor or regression dependency for inherited controller.",
       "destination_blob": "1c3412e031a859c887b656c423b4f740fb18be72",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review fixed transport/identity contract and use a pinned external interface or a narrowly scoped SCR-owned adapter.",
+      "dependency_group": "transport"
     },
     {
       "source_path": "ansible-toolbox/tests/test_rpm_cache_integration.py",
@@ -4960,14 +5055,15 @@
       "classification": "temporary-vendored-dependency",
       "destination_path": "tests/test_verifyctl.py",
       "canonical_owner": "Robin-Goerlach/SASD-Multi-Purpos-Linux-Server",
-      "reason": "Pinned compatibility support for inherited controller, tests or contracts; no independent feature development.",
+      "reason": "Retained independent observation, validation, shared CLI or synthetic evidence dependency; do not extend general diagnostic product.",
       "destination_blob": "7fa34d88031ab18b6928da7687b6fc00c2063454",
       "byte_identity_verified": true,
-      "review_status": "provisional",
+      "review_status": "ownership-group-reviewed; final symbol-level and manifest review pending",
       "license": "MIT source repository; per-file notice review pending",
       "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
-      "replacement": "Review dependency ownership and stable interface after import parity."
+      "replacement": "M3/M5.4: review actual scenario-level use and replace unnecessary general adapters with verified narrow observation ports.",
+      "dependency_group": "observation"
     },
     {
       "source_path": "ansible-toolbox/tests/test_vmctl.py",
@@ -5014,6 +5110,6 @@
   ],
   "review": {
     "status": "proposed",
-    "note": "Owner requested continuation and preparation of first merge; manifest remains proposed. See docs/IMPORT-READINESS-REVIEW.md for the bounded evidence and unresolved review criteria."
+    "note": "Owner explicitly requests first merge when technical criteria are satisfied, then removal of the import branch. Ownership groups and X04 artifact refusals reviewed. Final manifest review remains proposed; outstanding source/content and contract checks remain distinct from native acceptance."
   }
 }
