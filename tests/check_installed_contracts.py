@@ -57,7 +57,7 @@ def cli(builder, args):
 
 def installed():
     from sasd_admin import (inventory, playbookctl, verifyctl, cli_common, remote,
-                            scr_preview, maintenance_policy, host_pin)
+                            scr_preview, maintenance_policy, host_pin, scr_h05_evidence, apt_privileged)
     import sasd_admin
     location = Path(sasd_admin.__file__).resolve()
     require(Path(sys.prefix).resolve() in location.parents, "Not using installed wheel")
@@ -175,6 +175,38 @@ def installed():
                 require(grant["ssh_host_ed25519"] not in json.dumps(prepared)
                         and "maintenance_known_hosts" not in json.dumps(prepared),
                         "Private transport metadata exposed")
+    # Synthetic delegated report: even a valid report/digest and independent
+    # df value cannot establish live identity or completed remediation.
+    fixture = {
+        "schema_version": 1, "helper_version": apt_privileged.HELPER_VERSION,
+        "operation": "apt-cache-check", "changed": False, "apply_enabled": False,
+        "approval_granted": False, "verification_passed": None,
+        "caller_identity_verified": True, "caller_account": "ops",
+        "helper_sha256": apt_privileged.expected_digest(), "status": "planned",
+        "exit_code": 0, "data": {
+            "decision": "candidate", "target_policy_current": True, "account_exists": True,
+            "native_locks_obtained_during_check": True, "partial_empty_at_check": True,
+            "observation": {"state": "observed", "root_available_bytes": 70,
+                "root_filesystem": "ext4", "standard_cache": True, "same_root_mount": True,
+                "writable_mount": True, "trusted_cache_directory": True, "package_count": 2,
+                "package_allocated_bytes": 4096, "unexpected_entries": 0, "partial_inspected": False},
+            "trigger_max_available_bytes": 80, "required_min_available_bytes": 250,
+        },
+    }
+    with no_external_io(), patch.object(remote, "run_process",
+                                       side_effect=AssertionError("Dispatch forbidden")):
+        inspected = scr_h05_evidence.inspect(
+            json.dumps(fixture), "Filesystem 1B-blocks Used Available Use% Mounted on\n/dev/fixture 1000 500 300 50% /\n",
+            expected_account="ops", controller_constraints={
+                "mount": "/", "trigger_max_available_bytes": 100, "required_min_available_bytes": 200})
+    require(inspected["status"] == "consistent"
+            and inspected["reported_baseline_condition_met"] is True
+            and inspected["host_key_verified"] is False
+            and inspected["target_policy_verified"] is False
+            and inspected["verification_passed"] is None
+            and inspected["approval_granted"] is False,
+            "Installed offline H05 evidence contract failed")
+    print("Installed SCR offline H05 evidence inspection passed.")
     print("Installed SCR pinned transport preparation and default denial passed.")
     print("Installed SCR local policy match and default denial passed.")
     print("Installed SCR local preview passed.")

@@ -99,3 +99,5 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - [M3 H05 lokale Controller-Richtlinieneignung](M3-H05-LOCAL-POLICY.md) / [English](../M3-H05-LOCAL-POLICY.md)
 
 - [M3 H05 lokale Transportvorschau](M3-H05-TRANSPORT-PREVIEW.md) / [English](../M3-H05-TRANSPORT-PREVIEW.md)
+
+- [M3 H05 Offline-Berichtsprüfung](M3-H05-OFFLINE-EVIDENCE.md) / [English](../M3-H05-OFFLINE-EVIDENCE.md)

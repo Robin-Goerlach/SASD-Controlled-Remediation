@@ -230,3 +230,7 @@ PR #1 gemergt als `b1a3979549074fbd6df889c1f9753dc13943a986`; [main-CI 490166428
 ## M3.3 — lokale Transportvorbereitung mit Pinning
 
 CI 49018582672 mit 353 Tests und installiertem Richtlinienvertrag bestanden. Explizite lokale Transportvorbereitung nutzt vorhandenen Builder, prüft Einzelzielkonfiguration, entfernt temporäre Dateien vor erneuter Richtlinienprüfung; siehe [M3-H05-TRANSPORT-PREVIEW](M3-H05-TRANSPORT-PREVIEW.md). Reale Zielidentität und Zielrichtlinie unverifiziert. Neue CI beobachten.
+
+## M3.3 — Offline-H05-Berichtsprüfung
+
+CI 49023460311 mit 360 Regressionen und installierter Transportvorschau bestanden. Interne Offline-Zielbericht-/separate Baseline-Prüfung mit vorhandenen Decodern ohne Übernahme von Live-Vertrauensflags ergänzt; siehe [M3-H05-OFFLINE-EVIDENCE](M3-H05-OFFLINE-EVIDENCE.md). Keine neue CLI oder native Ausführung; reale Zielrichtlinien-/Identitätsabnahme NICHT AUSGEFÜHRT. Neue CI beobachten.
