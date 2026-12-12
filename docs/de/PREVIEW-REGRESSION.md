@@ -1,0 +1,9 @@
+# Übernommene Preview-Regression — X02 / X05
+
+Baseline: 5fd312fad364210fe716e3d3d3f495d24325d173. Vorherige [CI 49009795194](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49009795194) vollständig erfolgreich: sechs Helper- und sechs Wheel-Tests, 337 übernommene Unit-Tests, 90 byteidentische Wheel-Quellmodule, acht explizite Ressourcen und unveränderte MIT-Lizenz.
+
+Die fixierte ursprüngliche Preview-Suite deckte 201 registrierte Operationen in 23 Buildern und sieben Negativfälle ab. SCR enthält zehn dieser Builder: hostctl, svcctl, netctl, logctl, certctl, dbctl, dnsctl, raidctl, lvmctl und verifyctl. Der angepasste Test enumeriert alle Parser-Endpunkte (erwartet 85), verwendet ursprüngliche Parameter-Fixtures und erhält vier anwendbare Negativfälle. Er verbietet explizit Executable-Suche, Subprozessausführung, Socket-Erstellung, DNS-Auflösung und Verbindungsaufbau. Erwarteter Preview-Envelope: changed=false, probe_invoked=false, verification_passed=null und target_readiness=not_checked. Kein CLI-Einstieg wird installiert.
+
+Die übrigen 116 Operationen und drei Negativfälle (diskctl, cgroupctl, containerctl) gehören zu ausgeschlossenen Buildern. Sie bleiben im fixierten Archiv, werden nicht als SCR-Tests gezählt. Originaltest wortgetreu in docs/reference/upstream-0.36.5/tests/test_preview.py.txt. Kein allgemeiner tool_catalog und kein ausgeschlossener Laufzeitbaustein wieder eingeführt. Interne Remote-Operationsvalidatoren sind durch diese CLI-Tests allein nicht vollständig geprüft.
+
+Upstream-Katalog-/Installationstests bleiben separat; relevante Assertions müssen noch zugeordnet werden. X05/X06, X11 und endgültiges Manifestreview damit nicht abgeschlossen. Neue CI vor Erfolgsaussage beobachten. Kein Zielzugriff, native Aktion oder Freigabe.

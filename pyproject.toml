@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sasd-controlled-remediation"
+version = "0.1.0.dev0"
+description = "Experimental controlled Linux remediation import baseline"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6,<7"]
+
+# Deliberately no installed CLI entry points: the inherited package namespace
+# and mixed controller are temporary compatibility assets, not a released API.
+[tool.setuptools.packages.find]
+where = ["src"]

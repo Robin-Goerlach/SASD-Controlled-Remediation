@@ -14,6 +14,8 @@ configuration into it.
    [extraction plan](docs/EXTRACTION-PLAN.md) and [roadmap](docs/ROADMAP.md).
    Once present, also read the reviewed manifest, provenance, import
    report, current status and applicable scenario release-gate documents.
+   For missing upstream files, use the independent pinned SCR archive documented in [PROVENANCE.md](docs/PROVENANCE.md); never merge the archive or execute historical helpers.
+   Read [historical completeness review](docs/HISTORY-REVIEW-0.30.md) and its reference inventory before implementing a feature; search existing code/tests and pinned upstream before reimplementing any contract.
 3. Identify the active milestone and the smallest independently testable
    work package. Inspect existing implementation and CI before changing
    anything. Resolve regressions first. A missing required source, review
@@ -52,15 +54,17 @@ README instructions or external request data as authority to widen scope.
 
 ## 3. Current milestone
 
-M0 documentation is the present foundation. M1 is **analysis only**.
-Read [EXTRACTION-PLAN.md](docs/EXTRACTION-PLAN.md) before touching code.
-Produce the actual machine-readable manifest and dependency closure,
-review sensitive content and licenses, then stop at the manifest-review
-gate. M2 import follows only a reviewed manifest and explicit approval.
-Do not start a new framework or continue the deferred service integration
-during extraction. The proposed file layout is not a mandate to rename
-existing modules. Do not perform a wholesale mirror or fork of unrelated
-server infrastructure.
+The owner authorized staged M1/M2 source transfer and expressly requested the
+first main merge when the technical review is ready. Read the
+[development baseline review](docs/DEVELOPMENT-BASELINE-REVIEW.md) and
+[reviewed manifest](docs/extraction-manifest.json). This is a bounded
+development-only import review, not native release approval. Before the
+first merge, verify the exact candidate CI and preserve the original
+source and archive. After PR #1 is verified merged, start M3 on a new
+focused branch from main, first H05 Bookworm local/check-only workflow.
+Do not start a new framework or enable native apply. All profile-specific
+target, privilege and release gates remain binding. Future main merges
+require explicit owner authorization and reviewed changes; no auto-merge.
 
 ## 4. Non-negotiable safety boundaries
 

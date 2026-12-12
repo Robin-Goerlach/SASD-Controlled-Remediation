@@ -1,0 +1,16 @@
+# Source provenance
+
+Source: [SASD Multi-Purpose Linux Server, pinned 0.36.5](https://github.com/Robin-Goerlach/SASD-Multi-Purpos-Linux-Server/tree/cfbd2274ced3f23b44df0934cb0fc9e0363080d2/ansible-toolbox).
+Scope decision: [aaf377e019269fb50cc4716478d80d42eef205bc](https://github.com/Robin-Goerlach/SASD-Multi-Purpos-Linux-Server/commit/aaf377e019269fb50cc4716478d80d42eef205bc).
+
+All copied files are a selective snapshot, not transferred Git history. Their exact original blob IDs, modes, destination paths and provisional ownership are in [extraction-manifest.json](extraction-manifest.json). The original license is preserved at [LICENSE](../LICENSE). The staged transfer did not change the source project. Historical docs and man pages are retained for engineering context; commands therein are not SCR production instructions. Source documents may refer to upstream-only files; consult the pinned source for historical references.
+
+The source-identical snapshot was verified at [85f6cc7dd923f9dc6890c29cfc2139ef3f2cc124](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/commit/85f6cc7dd923f9dc6890c29cfc2139ef3f2cc124). Subsequent import-only metadata, CI and documentation are new SCR files and are not represented as historical source bytes. The namespace and helper constants are unchanged. The new distribution name and dev version are provisional. Review temporary dependencies before a public API or release.
+
+See [IMPORT-REPORT.md](IMPORT-REPORT.md) for limitations and remaining gates.
+
+## Independent pre-cleanup recovery archive
+
+The owner plans to remove extracted work from the original active toolbox branch. A separate, non-development [archive branch](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/tree/archive/upstream-0.36.5-before-cleanup) is now reachable within SCR, pinned at [9483c79b5e09943bb60be90f15d3ee11a2ff13a9](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/commit/9483c79b5e09943bb60be90f15d3ee11a2ff13a9). The entire original ansible-toolbox subtree (342 files) has the identical Git tree f72c35a49329a8f0cbb6122ddcc62fa727159e06; the later scope-reset subtree (343 files) has identical tree 2662fca656b2a3fa2fd7bc959bc211538042231c. Both verified after branch creation. Original MIT license and three upstream CI workflows plus root instructions are preserved; workflows stored as inactive text. No source or active runtime changes. This is a snapshot, not the complete upstream Git history or a comprehensive privacy/license audit. Never merge or execute the archive. For missing historical source or tests, consult the pinned SCR archive before relying on upstream availability. Canonical ownership of ordinary administration and playbooks stays upstream. CI run 49002682605 for the preceding completeness audit passed; final functional dependency review and native acceptance remain open.
+
+On 2026-12-12 the owner requested an explanatory archive README. The archive branch advanced to [b6acf54e15a435ab42bb1ede78a771eb439a27be](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/commit/b6acf54e15a435ab42bb1ede78a771eb439a27be) solely for that bilingual root README. All other paths, modes and Git object IDs were verified unchanged, including both source tree IDs above. The original pinned recovery commit remains authoritative and reachable.

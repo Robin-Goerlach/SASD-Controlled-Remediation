@@ -1,14 +1,18 @@
 # SASD Controlled Remediation
 
+[English](README.md) | [Deutsch](README.de.md) | [Deutsche Dokumentation](docs/de/README.md)
+
 **Evidence-driven, policy-controlled recovery for Linux systems.**
+
+> SCR should not simply detect a fault and execute an action. SCR should determine whether a specific corrective action is justified and permitted, carry it out in a controlled manner, and then independently verify whether it actually helped.
 
 SASD Controlled Remediation (SCR) is a research and development project for the safe, traceable and narrowly scoped correction of operational faults on Linux systems. Its purpose is to bridge the gap between detecting a problem and carrying out a justified corrective action.
 
 The project is designed for system administrators, infrastructure engineers and operators of small or heterogeneous Linux environments who want to reduce repetitive recovery work without surrendering administrative control.
 
-> **Development status: experimental — extraction and validation pending.**
+> **Development status: experimental — reviewed development baseline; native acceptance pending.**
 >
-> This repository is the new home for the controlled-remediation research developed within the SASD Ansible Operations Toolbox. At the time of this initial README, the implementation has not yet been imported. The upstream prototype contains substantial check-only and laboratory-tested components, but no production-approved native remediation path. The capabilities described below distinguish inherited prototype work from the intended product. Do not deploy the prototype as a production self-healing system.
+> This repository is the new home for the controlled-remediation research developed within the SASD Ansible Operations Toolbox. The selected source snapshot and compatibility dependencies are documented in the [development baseline review](docs/DEVELOPMENT-BASELINE-REVIEW.md). The upstream prototype contains substantial check-only and laboratory-tested components, but no production-approved native remediation path. The capabilities described below distinguish inherited prototype work from the intended product. Do not deploy the prototype as a production self-healing system.
 
 ## Table of contents
 
@@ -44,7 +48,7 @@ The following foundation documents define how SCR will be extracted, developed a
 | [Roadmap](docs/ROADMAP.md) | Milestones, concrete work packages, scenario gates, open decisions and handoff |
 | [Security policy](SECURITY.md) | Threat model, reporting, data handling, privilege and release policy |
 
-**Next engineering task:** M1 extraction analysis only. Produce and review the actual dependency/ownership manifest before importing any implementation. The original Ansible toolbox remains independent.
+**Next engineering task:** after the verified first merge, implement the smallest H05 Bookworm local/check-only MVP on a new focused branch. No native action or privileged installation. The original Ansible toolbox remains independent.
 
 ## Motivation
 
@@ -326,7 +330,7 @@ The original toolbox evolved from an inventory manager, ad-hoc administration to
 | Original scope decision | [aaf377e019269fb50cc4716478d80d42eef205bc](https://github.com/Robin-Goerlach/SASD-Multi-Purpos-Linux-Server/commit/aaf377e019269fb50cc4716478d80d42eef205bc) |
 | Source baseline CI | Six successful workflow runs (push and pull request) |
 | Real-machine acceptance | Pending |
-| SCR extraction | Pending at initial documentation |
+| SCR extraction | Staged on feature/import-remediation-baseline; manifest and parity review pending |
 | Production release | Not available |
 
 The entire source toolbox contains 103 Python source files, 66 test files, 26 primary administration CLIs, 201 diagnostic command names and 31 registered playbooks at the stabilized development stage. These are upstream toolbox figures, not the size or functionality of SCR. Only the relevant remediation implementation and its necessary dependencies, tests, fixtures and documentation will be extracted.
@@ -375,7 +379,7 @@ Each acceptance record should identify the exact commit, environment, operation 
 
 ## Getting started
 
-The current repository is a project foundation awaiting the controlled extraction of its source prototype. There is not yet a supported SCR installation command, public CLI or production deployment procedure.
+The import branch contains the selected source prototype, with its initial independent regression and packaging CI passed. See [IMPORT-REPORT.md](docs/IMPORT-REPORT.md) and [PROVENANCE.md](docs/PROVENANCE.md). There is not yet a supported SCR installation command, public CLI or production deployment procedure.
 
 To follow or contribute to development, clone the repository using the read-only retrieval command:
 
@@ -384,7 +388,7 @@ git clone https://github.com/Robin-Goerlach/SASD-Controlled-Remediation.git
 cd SASD-Controlled-Remediation
 ```
 
-Review this README, the [license](LICENSE) and the pinned upstream documentation before proposing code changes. The first implementation milestone is a reviewed extraction manifest, followed by reproducible packaging and an independent test suite.
+Review this README, the [license](LICENSE) and the pinned upstream documentation before proposing code changes. The reviewed development baseline passed 339 regression tests, 31 catalog/YAML checks, artifact byte parity, 75 unprivileged refusal cases and isolated package checks. See [development baseline review](docs/DEVELOPMENT-BASELINE-REVIEW.md) for precise limitations.
 
 Do not install privileged helpers from a writable checkout, grant broad sudo permissions or run the upstream experimental recovery code on production hosts. Any future target installation and mutation require an operation-specific, documented acceptance and authorization process.
 
