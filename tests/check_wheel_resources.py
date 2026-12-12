@@ -33,7 +33,7 @@ def source_members(root):
     }
 
 
-def validate_wheel(path, expected, required=RESOURCE_FILES):
+def validate_wheel(path, expected, required=RESOURCE_FILES, license_bytes=None):
     """Compare every runtime member, rejecting extra or missing content."""
     errors = set()
     for name in sorted(required - set(expected)):
@@ -55,26 +55,37 @@ def validate_wheel(path, expected, required=RESOURCE_FILES):
         for name in sorted(set(expected) & actual):
             if wheel.read(name) != expected[name]:
                 errors.add(f"Changed runtime member: {name}")
+        license_members = []
         for name in names:
             # No unrelated packages, catalog, playbooks or CLI script payloads.
             if name in actual:
                 continue
             parts = PurePosixPath(name).parts
+            # Modern setuptools puts the MIT notice under dist-info/licenses/;
+            # older versions use dist-info/LICENSE. Preserve exact notice bytes.
+            if (parts and parts[0].endswith(".dist-info")
+                    and parts[1:] in {("LICENSE",), ("licenses", "LICENSE")}):
+                license_members.append(name)
+                if license_bytes is not None and wheel.read(name) != license_bytes:
+                    errors.add("Wheel license bytes differ from repository LICENSE")
+                continue
             if len(parts) != 2 or not parts[0].endswith(".dist-info"):
                 errors.add(f"Unexpected non-package wheel member: {name}")
             elif parts[1] == "entry_points.txt":
                 errors.add("Unexpected installed entry-point metadata")
+        if license_bytes is not None and len(license_members) != 1:
+            errors.add("Expected exactly one preserved MIT license member")
     return sorted(errors)
 
 
 class WheelTests(unittest.TestCase):
-    def check_members(self, members, expected, required=frozenset()):
+    def check_members(self, members, expected, required=frozenset(), license_bytes=None):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "fixture.whl"
             with zipfile.ZipFile(path, "w") as archive:
                 for name, data in members.items():
                     archive.writestr(name, data)
-            return validate_wheel(path, expected, required)
+            return validate_wheel(path, expected, required, license_bytes)
 
     def test_exact_package(self):
         expected = {"sasd_admin/probe.py": b"pass"}
@@ -94,6 +105,17 @@ class WheelTests(unittest.TestCase):
             {"sasd_admin/probe.py": b"changed"}, {"sasd_admin/probe.py": b"pass"}
         ))
 
+    def test_modern_and_legacy_license_paths(self):
+        for member in ("fixture.dist-info/LICENSE", "fixture.dist-info/licenses/LICENSE"):
+            with self.subTest(member=member):
+                self.assertEqual(self.check_members(
+                    {member: b"MIT"}, {}, license_bytes=b"MIT"
+                ), [])
+                self.assertTrue(self.check_members(
+                    {member: b"changed"}, {}, license_bytes=b"MIT"
+                ))
+        self.assertTrue(self.check_members({}, {}, license_bytes=b"MIT"))
+
     def test_extra_payload_and_entrypoint(self):
         self.assertEqual(len(self.check_members({
             "sasd_admin/extra.py": b"pass",
@@ -109,12 +131,13 @@ def main():
     if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
         raise SystemExit(1)
     expected = source_members(ROOT)
-    errors = validate_wheel(Path(sys.argv[1]), expected)
+    errors = validate_wheel(Path(sys.argv[1]), expected,
+                            license_bytes=(ROOT / "LICENSE").read_bytes())
     if errors:
         raise SystemExit("\n".join(errors))
     print(f"Verified {len(expected)} exact Python wheel members and "
           f"{len(RESOURCE_FILES)} required runtime source resources.")
-    print("No legacy CLI entry points or external catalog/playbook payload installed.")
+    print("Exact MIT notice preserved; no legacy CLI entry points or external catalog/playbook payload installed.")
 
 
 if __name__ == "__main__":
