@@ -289,3 +289,7 @@ PR #1 merged as `b1a3979549074fbd6df889c1f9753dc13943a986`; [main CI 49016642881
 ## M3.3 — local controller policy eligibility
 
 [Local preview CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) passed (345 tests). Added explicit local policy mode, exact requested/administrative thresholds, revalidation and eight negative/positive test methods. See [M3-H05-LOCAL-POLICY](M3-H05-LOCAL-POLICY.md). No target policy/identity evidence or dispatch; actual target acceptance blocked. New CI must be observed.
+
+## M3.3 — local pinned transport preparation
+
+CI 49018582672 passed 353 tests and installed local policy contract. Explicit local transport preparation reuses the pinned builder, checks single-target configuration and discards temporary files before policy revalidation; see [M3-H05-TRANSPORT-PREVIEW](M3-H05-TRANSPORT-PREVIEW.md). Actual target identity and target policy remain unverified. New CI must be observed.

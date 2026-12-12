@@ -6,6 +6,7 @@ No target contact, native dispatch or authorization. Requested thresholds
 are not effective target policy constraints.
 """
 import argparse
+import configparser
 from dataclasses import dataclass
 from datetime import datetime, timezone
 import json
@@ -14,7 +15,7 @@ from pathlib import Path
 import sys
 import uuid
 
-from . import inventory, maintenance_policy, playbook_catalog, remote
+from . import inventory, maintenance_policy, playbook_catalog, remote, scr_transport_preview
 from .apt_preflight import ID as OPERATION
 
 MAX_REQUEST_BYTES = 8192
@@ -122,7 +123,7 @@ def utc_now():
     return datetime.now(timezone.utc)
 
 
-def policy_result(result, request, context, source_root, inventory_path):
+def policy_result(result, request, context, source_root, inventory_path, prepare_transport=False):
     """Evaluate the fixed administrator policy; never emit private grant data.
 
     This is snapshot eligibility, not permission to dispatch. Re-read local
@@ -158,6 +159,17 @@ def policy_result(result, request, context, source_root, inventory_path):
         return dict(result, status="denied", exit_code=3,
                     request_constraints_match=False, reason="request_constraints_mismatch")
 
+    if prepare_transport:
+        try:
+            scr_transport_preview.prepare(target, evaluated)
+        except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError,
+                KeyError, configparser.Error):
+            return dict(result, status="denied", exit_code=3, transport_prepared=False,
+                        reason="local_transport_rejected")
+        except OSError:
+            return dict(result, status="error", exit_code=5, transport_prepared=False,
+                        reason="local_transport_unavailable")
+
     try:
         fresh = local_context(request, source_root, inventory_path)
         fresh_catalog, fresh_row, fresh_target = fresh
@@ -175,11 +187,14 @@ def policy_result(result, request, context, source_root, inventory_path):
         return dict(result, status="denied", exit_code=3, policy_matched=False,
                     reason="local_context_changed")
 
+    if prepare_transport:
+        return dict(result, status="planned", exit_code=0, request_constraints_match=True,
+                    transport_prepared=True, reason="local_transport_preparation_only")
     return dict(result, status="planned", exit_code=0, request_constraints_match=True,
                 reason="local_policy_eligibility_only")
 
 
-def preview(raw, *, source_root, inventory_path, check_policy=False):
+def preview(raw, *, source_root, inventory_path, check_policy=False, prepare_transport=False):
     """Return local validation, optionally local controller-policy eligibility.
 
     Explicit paths are selected by the local operator, never from the
@@ -187,9 +202,13 @@ def preview(raw, *, source_root, inventory_path, check_policy=False):
     Do not expose resolved addresses, users or raw exceptions.
     """
     result = result_template()
+    if prepare_transport and not check_policy:
+        return dict(result, status="denied", exit_code=3, reason="policy_check_required")
     if check_policy:
-        result.update(execution_mode="local-policy-check", policy_valid=None,
-                      policy_matched=None, request_constraints_match=None)
+        result.update(execution_mode="local-transport-preview" if prepare_transport else "local-policy-check",
+                      policy_valid=None, policy_matched=None, request_constraints_match=None)
+        if prepare_transport:
+            result["transport_prepared"] = None
     try:
         request = parse_request(raw)
     except RequestError:
@@ -210,7 +229,7 @@ def preview(raw, *, source_root, inventory_path, check_policy=False):
                   catalog_sha256=catalog["catalog_sha256"], playbook_sha256=row["sha256"],
                   local_validation_passed=True)
     if check_policy:
-        return policy_result(result, request, context, source_root, inventory_path)
+        return policy_result(result, request, context, source_root, inventory_path, prepare_transport)
     return result
 
 
@@ -220,17 +239,24 @@ def main(argv=None):
     parser.add_argument("--inventory", required=True)
     parser.add_argument("--check-policy", action="store_true",
                         help="Evaluate fixed local controller policy; never dispatch.")
+    parser.add_argument("--prepare-transport", action="store_true",
+                        help="Inspect temporary pinned transport files locally; requires --check-policy.")
     options = parser.parse_args(argv)
+    if options.prepare_transport and not options.check_policy:
+        parser.error("--prepare-transport requires --check-policy")
     try:
         raw = sys.stdin.buffer.read(MAX_REQUEST_BYTES + 1)
     except OSError:
         result = dict(result_template(), status="error", exit_code=5, reason="local_io_error")
         if options.check_policy:
-            result.update(execution_mode="local-policy-check", policy_valid=None,
-                          policy_matched=None, request_constraints_match=None)
+            result.update(execution_mode="local-transport-preview" if options.prepare_transport else "local-policy-check",
+                          policy_valid=None, policy_matched=None, request_constraints_match=None)
+            if options.prepare_transport:
+                result["transport_prepared"] = None
     else:
         result = preview(raw, source_root=options.source_root,
-                         inventory_path=options.inventory, check_policy=options.check_policy)
+                         inventory_path=options.inventory, check_policy=options.check_policy,
+                         prepare_transport=options.prepare_transport)
     print(json.dumps(result, ensure_ascii=True, sort_keys=True, allow_nan=False))
     return result["exit_code"]
 

@@ -226,3 +226,7 @@ PR #1 gemergt als `b1a3979549074fbd6df889c1f9753dc13943a986`; [main-CI 490166428
 ## M3.3 — lokale Controller-Richtlinieneignung
 
 [Lokale Preview-CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) bestanden (345 Tests). Expliziter lokaler Richtlinienmodus, exakte beantragte/administrative Schwellen, Revalidierung und acht Positiv-/Negativtestmethoden ergänzt. Siehe [M3-H05-LOCAL-POLICY](M3-H05-LOCAL-POLICY.md). Kein Zielrichtlinien-/Identitätsnachweis oder Dispatch; reale Zielabnahme gesperrt. Neue CI beobachten.
+
+## M3.3 — lokale Transportvorbereitung mit Pinning
+
+CI 49018582672 mit 353 Tests und installiertem Richtlinienvertrag bestanden. Explizite lokale Transportvorbereitung nutzt vorhandenen Builder, prüft Einzelzielkonfiguration, entfernt temporäre Dateien vor erneuter Richtlinienprüfung; siehe [M3-H05-TRANSPORT-PREVIEW](M3-H05-TRANSPORT-PREVIEW.md). Reale Zielidentität und Zielrichtlinie unverifiziert. Neue CI beobachten.
