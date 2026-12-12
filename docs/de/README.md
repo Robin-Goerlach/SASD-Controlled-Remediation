@@ -12,4 +12,7 @@ Die englischen Originale bleiben maßgeblich; die deutschen Fassungen werden zus
 | [AGENTS](../../AGENTS.md) | [AGENTS](AGENTS.md) | Vollständige inhaltliche Übersetzung |
 | [PROVENANCE](../PROVENANCE.md) | [PROVENANCE](PROVENANCE.md) | Vollständige inhaltliche Übersetzung |
 
+| [SECURITY](../../SECURITY.md) | [SECURITY](SECURITY.md) | Vollständige inhaltliche Übersetzung |
+| [IMPORT-REPORT](../IMPORT-REPORT.md) | [IMPORT-REPORT](IMPORT-REPORT.md) | Vollständige inhaltliche Übersetzung |
+
 Quellstand: `c8b4c2e17f3858a054030b693662c38a2c50b19c`. Weitere Grundlagen- und historische technische Dokumente sind bis zur Übersetzung im englischen Original zu lesen. Bei Widersprüchen gelten die englischen Originale und strengeren Sicherheitsgrenzen. Änderungen in beiden Sprachen nachführen.
