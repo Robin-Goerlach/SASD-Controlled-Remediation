@@ -21,4 +21,6 @@ Die englischen Originale bleiben maßgeblich; die deutschen Fassungen werden zus
 
 | [ROADMAP](../ROADMAP.md) | [ROADMAP](ROADMAP.md) | Vollständige inhaltliche Übersetzung |
 
+| [EXTRACTION-PLAN](../EXTRACTION-PLAN.md) | [EXTRACTION-PLAN](EXTRACTION-PLAN.md) | Vollständige inhaltliche Übersetzung |
+
 Quellstand: `c8b4c2e17f3858a054030b693662c38a2c50b19c`. Weitere Grundlagen- und historische technische Dokumente sind bis zur Übersetzung im englischen Original zu lesen. Bei Widersprüchen gelten die englischen Originale und strengeren Sicherheitsgrenzen. Änderungen in beiden Sprachen nachführen.
