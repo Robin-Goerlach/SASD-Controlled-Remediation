@@ -1,7 +1,7 @@
 # SCR development roadmap and handoff register
 
 Status: owner-authorized staged source import on the feature branch;
-337 retained tests and both initial CI jobs passed; the second import CI also passed. An offline helper parity check has been added; its CI result requires review. Final manifest,
+337 retained tests and both initial CI jobs passed; the second import CI also passed. The offline helper parity check passed in CI run 48997490612. Historical 0.30–0.36.5 path coverage was audited and missing original versions preserved as non-executable references; see [historical review](HISTORY-REVIEW-0.30.md). Final manifest,
 full dependency closure and helper artifact parity review pending. This roadmap is an ordered work plan, not a calendar,
 release promise or claim of current implementation. It follows
 [README](../README.md), [requirements](REQUIREMENTS.md),
@@ -21,7 +21,7 @@ Use exact evidence and requirement IDs rather than percentage completion.
 | Actual SCR source import, package and independent CI | 230 source files verified; initial CI 2/2 jobs passed |
 | Actual target acceptance | Not performed |
 | Native mutation and production release | Not available |
-| Next actionable work | Review helper parity CI, dynamic/resource closure, remaining M1/M2 compatibility checks and owner review |
+| Next actionable work | Review dynamic/resource closure, remaining M1/M2 compatibility checks and owner review |
 
 The source contains seven maintenance candidates; no native apply is
 released. Source CI is not SCR CI or proof of lab acceptance. Preserve
