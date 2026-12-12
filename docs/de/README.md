@@ -21,17 +21,22 @@ Quellstand: [c8b4c2e17f3858a054030b693662c38a2c50b19c](https://github.com/Robin-
 | [docs/IMPORT-REPORT.md](../IMPORT-REPORT.md) | [Deutsch](IMPORT-REPORT.md) | Vollständige inhaltliche Übersetzung |
 | [docs/HISTORY-REVIEW-0.30.md](../HISTORY-REVIEW-0.30.md) | [Deutsch](HISTORY-REVIEW-0.30.md) | Vollständige inhaltliche Übersetzung |
 
+## Übersetzte Szenariodokumente: H05 APT
+
+| Original | Deutsche Fassung | Status |
+| --- | --- | --- |
+| [APT-CACHE-MAINTENANCE](../APT-CACHE-MAINTENANCE.md) | [Deutsch](APT-CACHE-MAINTENANCE.md) | Vollständige inhaltliche Übersetzung, historisch |
+| [APT-CLEANUP-CANDIDATE](../APT-CLEANUP-CANDIDATE.md) | [Deutsch](APT-CLEANUP-CANDIDATE.md) | Vollständige inhaltliche Übersetzung, historisch |
+| [APT-DELEGATED-CHECK](../APT-DELEGATED-CHECK.md) | [Deutsch](APT-DELEGATED-CHECK.md) | Vollständige inhaltliche Übersetzung, historisch |
+| [APT-TARGET-HELPER](../APT-TARGET-HELPER.md) | [Deutsch](APT-TARGET-HELPER.md) | Vollständige inhaltliche Übersetzung, historisch |
+| [APT-WORKFLOW-ACCEPTANCE](../APT-WORKFLOW-ACCEPTANCE.md) | [Deutsch](APT-WORKFLOW-ACCEPTANCE.md) | Vollständige inhaltliche Übersetzung, historisch |
+
 ## Noch nicht übersetzte technische und historische Dokumente
 
-Diese 43 Dateien sind nicht als vollständig übersetzt zu betrachten. Historische technische Dokumente sind weiterhin als Entwicklungsnachweise zu lesen, nicht als freigegebene Installations-/Ausführungsanleitungen.
+Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historische technische Dokumente sind weiterhin als Entwicklungsnachweise zu lesen, nicht als freigegebene Installations-/Ausführungsanleitungen.
 
 | Original | Status |
 | --- | --- |
-| [docs/APT-CACHE-MAINTENANCE.md](../APT-CACHE-MAINTENANCE.md) | Ausstehend; englisches Original maßgeblich |
-| [docs/APT-CLEANUP-CANDIDATE.md](../APT-CLEANUP-CANDIDATE.md) | Ausstehend; englisches Original maßgeblich |
-| [docs/APT-DELEGATED-CHECK.md](../APT-DELEGATED-CHECK.md) | Ausstehend; englisches Original maßgeblich |
-| [docs/APT-TARGET-HELPER.md](../APT-TARGET-HELPER.md) | Ausstehend; englisches Original maßgeblich |
-| [docs/APT-WORKFLOW-ACCEPTANCE.md](../APT-WORKFLOW-ACCEPTANCE.md) | Ausstehend; englisches Original maßgeblich |
 | [docs/DELETED-OPEN-LOG-HELPER.md](../DELETED-OPEN-LOG-HELPER.md) | Ausstehend; englisches Original maßgeblich |
 | [docs/DELETED-OPEN-LOG-HOLDERS.md](../DELETED-OPEN-LOG-HOLDERS.md) | Ausstehend; englisches Original maßgeblich |
 | [docs/DELETED-OPEN-LOG-POSTCHECK.md](../DELETED-OPEN-LOG-POSTCHECK.md) | Ausstehend; englisches Original maßgeblich |
