@@ -14,6 +14,8 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from sasd_admin import apt_preflight, host_pin, inventory, maintenance_policy, playbook_catalog, remote, scr_preview
 
+from sasd_admin import scr_result
+
 ROOT = Path(__file__).resolve().parents[1]
 NOW = datetime(2026, 12, 10, 12, tzinfo=timezone.utc)
 EXPIRED = datetime(2026, 12, 11, tzinfo=timezone.utc)
@@ -61,6 +63,9 @@ class PolicyPreviewTests(unittest.TestCase):
                            "target": "lab01", "parameters": dict(CONSTRAINTS), **changes}).encode()
 
     def verify_safe(self, result):
+        self.assertEqual(scr_result.decode(json.dumps(result).encode(),
+                                          expected_exit_code=result["exit_code"],
+                                          expected_mode="local-policy-check"), result)
         self.assertEqual(result["execution_mode"], "local-policy-check")
         for key in ("host_key_verified", "target_contacted", "dispatch_attempted",
                     "changed", "execution_enabled", "approval_granted"):

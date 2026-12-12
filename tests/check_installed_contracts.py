@@ -57,7 +57,7 @@ def cli(builder, args):
 
 def installed():
     from sasd_admin import (inventory, playbookctl, verifyctl, cli_common, remote,
-                            scr_preview, maintenance_policy, host_pin, scr_h05_evidence, apt_privileged)
+                            scr_preview, maintenance_policy, host_pin, scr_h05_evidence, apt_privileged, scr_result)
     import sasd_admin
     location = Path(sasd_admin.__file__).resolve()
     require(Path(sys.prefix).resolve() in location.parents, "Not using installed wheel")
@@ -163,6 +163,17 @@ def installed():
                 with patch.object(maintenance_policy, "read_policy", return_value=policy_bytes(grants)):
                     prepared = scr_preview.preview(raw, source_root=ROOT, inventory_path=path,
                                                    check_policy=True, prepare_transport=True)
+                for envelope, mode in ((checked, scr_result.POLICY), (prepared, scr_result.TRANSPORT)):
+                    require(scr_result.decode(json.dumps(envelope).encode(), expected_exit_code=expected,
+                                              expected_mode=mode) == envelope,
+                            "Installed local result decoder rejected valid result")
+                try:
+                    scr_result.decode(json.dumps({**prepared, "approval_granted": True}).encode(),
+                                      expected_exit_code=expected, expected_mode=scr_result.TRANSPORT)
+                except scr_result.ResultError:
+                    pass
+                else:
+                    raise AssertionError("Installed decoder accepted forged approval")
                 require(prepared["exit_code"] == expected
                         and prepared["transport_prepared"] is (True if grants else None)
                         and prepared["host_key_verified"] is False
@@ -206,6 +217,7 @@ def installed():
             and inspected["verification_passed"] is None
             and inspected["approval_granted"] is False,
             "Installed offline H05 evidence contract failed")
+    print("Installed SCR strict local result decoding and forged approval rejection passed.")
     print("Installed SCR offline H05 evidence inspection passed.")
     print("Installed SCR pinned transport preparation and default denial passed.")
     print("Installed SCR local policy match and default denial passed.")

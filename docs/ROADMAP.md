@@ -297,3 +297,7 @@ CI 49018582672 passed 353 tests and installed local policy contract. Explicit lo
 ## M3.3 — offline H05 report inspection
 
 CI 49023460311 passed 360 regressions and installed transport preview. Added internal offline target-report and separate baseline decoding, reusing inherited strict decoders without forwarding any live trust flags. See [M3-H05-OFFLINE-EVIDENCE](M3-H05-OFFLINE-EVIDENCE.md). No new CLI or native dispatch; live target policy/identity acceptance NOT RUN. New CI must be observed.
+
+## M3.2/M3.3 — strict local result consumer
+
+CI 49024284756 passed 367 regressions and installed offline H05 evidence. Added strict v1 local decoder, CLI output validation, explicit 15-state contract and fail-closed missing-output handling. See [M3-LOCAL-RESULT-CONTRACT](M3-LOCAL-RESULT-CONTRACT.md). Live target acceptance remains blocked; new CI must be observed. Next M3.4 exact Bookworm profile and operator handoff.

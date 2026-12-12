@@ -13,6 +13,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from sasd_admin import (apt_preflight, host_pin, inventory, maintenance_policy,
                         playbook_catalog, remote, scr_preview, scr_transport_preview)
 
+from sasd_admin import scr_result
+
 ROOT = Path(__file__).resolve().parents[1]
 KEY = base64.b64encode(host_pin.WIRE_PREFIX + b"x"*32).decode("ascii")
 KEY2 = base64.b64encode(host_pin.WIRE_PREFIX + b"y"*32).decode("ascii")
@@ -62,6 +64,9 @@ class TransportPreviewTests(unittest.TestCase):
              patch.object(scr_preview, "utc_now", return_value=NOW):
             result = scr_preview.preview(self.raw, source_root=ROOT, inventory_path=self.path,
                                          check_policy=True, prepare_transport=True)
+        self.assertEqual(scr_result.decode(json.dumps(result).encode(),
+                                          expected_exit_code=result["exit_code"],
+                                          expected_mode="local-transport-preview"), result)
         for field in ("host_key_verified", "target_contacted", "dispatch_attempted",
                       "changed", "execution_enabled", "approval_granted"):
             self.assertIs(result[field], False)

@@ -15,7 +15,7 @@ from pathlib import Path
 import sys
 import uuid
 
-from . import inventory, maintenance_policy, playbook_catalog, remote, scr_transport_preview
+from . import inventory, maintenance_policy, playbook_catalog, remote, scr_transport_preview, scr_result
 from .apt_preflight import ID as OPERATION
 
 MAX_REQUEST_BYTES = 8192
@@ -257,7 +257,18 @@ def main(argv=None):
         result = preview(raw, source_root=options.source_root,
                          inventory_path=options.inventory, check_policy=options.check_policy,
                          prepare_transport=options.prepare_transport)
-    print(json.dumps(result, ensure_ascii=True, sort_keys=True, allow_nan=False))
+    mode = (scr_result.TRANSPORT if options.prepare_transport else
+            scr_result.POLICY if options.check_policy else scr_result.PREVIEW)
+    # Refuse to publish a malformed producer result. No synthetic success or
+    # raw error/traceback; a consumer rejects exit 7 / missing JSON outright.
+    try:
+        encoded = json.dumps(result, ensure_ascii=True, sort_keys=True, allow_nan=False)
+        scr_result.decode(encoded.encode("utf-8"), expected_exit_code=result["exit_code"],
+                          expected_mode=mode)
+    except (scr_result.ResultError, KeyError, TypeError, ValueError, RecursionError):
+        print("SCR local result contract rejected.", file=sys.stderr)
+        return 7
+    print(encoded)
     return result["exit_code"]
 
 

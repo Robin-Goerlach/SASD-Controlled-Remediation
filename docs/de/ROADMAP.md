@@ -234,3 +234,7 @@ CI 49018582672 mit 353 Tests und installiertem Richtlinienvertrag bestanden. Exp
 ## M3.3 — Offline-H05-Berichtsprüfung
 
 CI 49023460311 mit 360 Regressionen und installierter Transportvorschau bestanden. Interne Offline-Zielbericht-/separate Baseline-Prüfung mit vorhandenen Decodern ohne Übernahme von Live-Vertrauensflags ergänzt; siehe [M3-H05-OFFLINE-EVIDENCE](M3-H05-OFFLINE-EVIDENCE.md). Keine neue CLI oder native Ausführung; reale Zielrichtlinien-/Identitätsabnahme NICHT AUSGEFÜHRT. Neue CI beobachten.
+
+## M3.2/M3.3 — strikter lokaler Ergebnisvertrag
+
+CI 49024284756 mit 367 Regressionen und installierter Offline-H05-Berichtsprüfung bestanden. Strikter lokaler v1-Decoder, CLI-Ausgabeprüfung, expliziter 15-Zustandsvertrag, fehlende Ausgabe verweigert; siehe [M3-LOCAL-RESULT-CONTRACT](M3-LOCAL-RESULT-CONTRACT.md). Reale Zielabnahme bleibt gesperrt; neue CI beobachten. Nächste Arbeit M3.4 exaktes Bookworm-Profil und Betreiberübergabe.

@@ -12,6 +12,8 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from sasd_admin import apt_preflight, inventory, maintenance_policy, remote, scr_preview
 
+from sasd_admin import scr_result
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -57,6 +59,9 @@ class PreviewTests(unittest.TestCase):
         with forbidden_io():
             result = scr_preview.preview(raw, source_root=root,
                                          inventory_path=self.path if path is None else path)
+        self.assertEqual(scr_result.decode(json.dumps(result).encode(),
+                                          expected_exit_code=result["exit_code"],
+                                          expected_mode="local-preview"), result)
         self.assertEqual(result["schema_version"], 1)
         self.assertEqual(result["execution_mode"], "local-preview")
         for key in ("policy_checked", "host_key_verified", "target_contacted",
