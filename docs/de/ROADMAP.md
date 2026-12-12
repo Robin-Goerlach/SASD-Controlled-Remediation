@@ -210,3 +210,7 @@ Für Abnahme zusätzlich Operations-/Profilversion, OS/Kernel, Architektur, Pyth
 ## 8. Anweisung für nächste Sitzung
 
 Nächste Aufgabe: vorläufiges Manifest prüfen und M1/M2-Abhängigkeits-/Testparität abschließen. Siehe IMPORT-REPORT.md. Native Operation oder MVP noch nicht beginnen. Am Eigentümerreview stoppen. Nach M1/M2-Abnahme Register mit beobachteten Ergebnissen aktualisieren, importierte Freigabedokumente lesen und kleinsten genehmigten Bookworm-Check-only-Ablauf wählen. Bis dahin SCR vorläufiger nicht abgenommener Forschungsprototyp; ursprüngliche Playbooks können unabhängig entwickelt werden.
+
+## 12.12.2026 — Inkrement der Importvalidierung
+
+Siehe [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) für beobachtete grüne CI und zusätzliche Standalone-Helper-/Wheel-Ressourcenprüfungen. PR #1 bleibt Entwurf bis verbleibendes Manifestreview einschließlich Symbol-/Dynamik-/nativer Ressourcenabdeckung, ausgeschlossener Testabdeckung, X05/X06 und X11. Eigentümer wünscht ersten Merge; Wunsch ist kein Nachweis bestandener offener technischer Prüfungen. Keine native Freigabe oder Zielkontakt. Historische Archivquellbäume bleiben eingefroren.

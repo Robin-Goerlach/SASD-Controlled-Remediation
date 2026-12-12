@@ -280,3 +280,7 @@ with observed results, read the imported source gate documents and
 choose the smallest approved Bookworm check-only workflow. Until
 then SCR is a staged, unaccepted research prototype and the original Ansible
 playbooks may be developed independently.
+
+## 2026-12-12 — import validation increment
+
+See [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) for the observed green CI and additional standalone/helper and wheel resource checks. Keep PR #1 draft pending the remaining manifest review, including symbol/dynamic/native resource coverage, omitted-test mapping, X05/X06 and X11. The owner requested the first merge; do not treat that request as evidence that open technical gates passed. No native release or target contact. The historical archive source trees remain frozen.
