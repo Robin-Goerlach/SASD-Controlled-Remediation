@@ -2,7 +2,7 @@ name: SCR import baseline
 on:
   push:
     branches:
-      - feature/import-remediation-baseline
+      - 'feature/**'
       - main
   pull_request:
 permissions:

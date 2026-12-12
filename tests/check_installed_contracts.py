@@ -54,7 +54,7 @@ def cli(builder, args):
 
 
 def installed():
-    from sasd_admin import inventory, playbookctl, verifyctl, cli_common, remote
+    from sasd_admin import inventory, playbookctl, verifyctl, cli_common, remote, scr_preview
     import sasd_admin
     location = Path(sasd_admin.__file__).resolve()
     require(Path(sys.prefix).resolve() in location.parents, "Not using installed wheel")
@@ -108,6 +108,24 @@ def installed():
                     and result["data"]["verification_passed"] is None
                     and result["data"]["target_readiness"] == "not_checked",
                     "Installed preview contract changed")
+    # The new SCR local preview uses the installed module and an explicit
+    # synthetic inventory. No package entry point or target operation.
+    with no_external_io(), tempfile.TemporaryDirectory(prefix="scr-request-preview-") as directory:
+        path = Path(directory) / "hosts.yml"
+        path.write_bytes(inventory.serialize({
+            "hosts": {"lab01": {"ansible_host": "192.0.2.1", "ansible_user": "ops"}},
+            "children": {"sasd_targets": {"hosts": {"lab01": None}}}
+        }, {}))
+        result = scr_preview.preview((ROOT / "examples/scr-preview-request.example.json").read_bytes(),
+                                     source_root=ROOT, inventory_path=path)
+        require(result["status"] == "planned" and result["exit_code"] == 0
+                and result["local_validation_passed"] is True
+                and result["approval_granted"] is False
+                and result["target_contacted"] is False
+                and result["policy_checked"] is False
+                and result["verification_passed"] is None,
+                "Installed SCR local preview contract failed")
+    print("Installed SCR local preview passed.")
     print("Installed parser, local catalog, preview and no-entry-point contracts passed.")
 
 

@@ -218,3 +218,7 @@ Siehe [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) für beobachtete grü
 ## Historischer Importprüfstand
 
 Siehe [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) für aktualisierte CI mit 339 Tests, wiederhergestellte Preview-/Installationsverträge, explizite Symbolprüfung, Ressourcen-/Inhaltsinventar und verbleibende X01–X12-Prüfungen. Bei diesem historischen Review war das Manifest noch vorgeschlagen; abschließendes Entwicklungsbaseline-Review ersetzt diesen Status.
+
+## M3.1/M3.2 — erstes lokales H05-Inkrement
+
+PR #1 gemergt als `b1a3979549074fbd6df889c1f9753dc13943a986`; [main-CI 49016642881](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49016642881) bestanden. Archiv unverändert. Erster Kandidat H05 Bookworm, ausschließlich lokale Vorschau; siehe [M3-H05-LOCAL-PREVIEW](M3-H05-LOCAL-PREVIEW.md). Neuer Branch feature/m3-h05-local-preview. FR-01/03/04/18 initialer versionierter Request/Result implementiert, keine Richtlinien-/Ziel-/native Genehmigung. CI des Inkrements beobachten. Reale M3-Zielabnahme und alle M4-Schranken offen.

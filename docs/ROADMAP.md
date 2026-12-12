@@ -281,3 +281,7 @@ See [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) for the observed green 
 ## Historical import review evidence
 
 See [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) for the updated 339-test CI, restored preview and installed contracts, explicit symbol audit, resource/content inventory and remaining X01–X12 dispositions. At that historical review the manifest was still proposed; the final development baseline review supersedes this status.
+
+## M3.1/M3.2 — first local H05 increment
+
+PR #1 merged as `b1a3979549074fbd6df889c1f9753dc13943a986`; [main CI 49016642881](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49016642881) passed. Archive remains unchanged. First candidate H05 Bookworm, local preview only; see [M3-H05-LOCAL-PREVIEW](M3-H05-LOCAL-PREVIEW.md). New branch feature/m3-h05-local-preview. FR-01/03/04/18 initial versioned request/result implemented; no policy/target/native authorization. CI of this increment must be observed. M3 real target acceptance and all M4 gates remain open.
