@@ -1,8 +1,6 @@
 # SCR development roadmap and handoff register
 
-Status: owner-authorized staged source import on the feature branch;
-337 retained tests and both initial CI jobs passed; the second import CI also passed. The offline helper parity check passed in CI run 48997490612. Historical 0.30–0.36.5 path coverage was audited and missing original versions preserved as non-executable references; see [historical review](HISTORY-REVIEW-0.30.md). Final manifest,
-full dependency closure and helper artifact parity review pending. This roadmap is an ordered work plan, not a calendar,
+Status: reviewed experimental development baseline; see [final technical review](DEVELOPMENT-BASELINE-REVIEW.md). The first merge requires green candidate CI; M3 begins after verified merge. All native acceptance gates remain closed. This roadmap is an ordered work plan, not a calendar,
 release promise or claim of current implementation. It follows
 [README](../README.md), [requirements](REQUIREMENTS.md),
 [architecture](ARCHITECTURE.md) and [extraction plan](EXTRACTION-PLAN.md).
@@ -21,7 +19,7 @@ Use exact evidence and requirement IDs rather than percentage completion.
 | Actual SCR source import, package and independent CI | 230 source files verified; initial CI 2/2 jobs passed |
 | Actual target acceptance | Not performed |
 | Native mutation and production release | Not available |
-| Next actionable work | Review dynamic/resource closure, remaining M1/M2 compatibility checks and owner review |
+| Next actionable work | Verify first merge candidate CI; then M3 local H05 Bookworm check-only contract |
 
 The source contains seven maintenance candidates; no native apply is
 released. Source CI is not SCR CI or proof of lab acceptance. Preserve
@@ -274,17 +272,12 @@ reviewer. No secrets, host details or private raw records in Git.
 
 ## 8. Next session instructions
 
-The next task is the staged manifest review and completion of M1/M2 dependency and test parity. See IMPORT-REPORT.md; do not begin the native operation or MVP milestones.
-Stop at owner review. Once M1/M2 are accepted, update this register
-with observed results, read the imported source gate documents and
-choose the smallest approved Bookworm check-only workflow. Until
-then SCR is a staged, unaccepted research prototype and the original Ansible
-playbooks may be developed independently.
+Read [DEVELOPMENT-BASELINE-REVIEW](DEVELOPMENT-BASELINE-REVIEW.md), verify PR #1 and main, and start M3 only after verified first merge. Select H05 as first check-only candidate; implement local explicit request/result and preview using inherited validation, not a new framework. No native operation or target contact. Earlier import increments below are historical evidence.
 
 ## 2026-12-12 — import validation increment
 
-See [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) for the observed green CI and additional standalone/helper and wheel resource checks. Keep PR #1 draft pending the remaining manifest review, including symbol/dynamic/native resource coverage, omitted-test mapping, X05/X06 and X11. The owner requested the first merge; do not treat that request as evidence that open technical gates passed. No native release or target contact. The historical archive source trees remain frozen.
+See [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) for the observed green CI and additional standalone/helper and wheel resource checks. At that increment PR #1 remained draft pending the remaining manifest review, including symbol/dynamic/native resource coverage, omitted-test mapping, X05/X06 and X11. The owner requested the first merge; do not treat that request as evidence that open technical gates passed. No native release or target contact. The historical archive source trees remain frozen.
 
-## Current import review evidence
+## Historical import review evidence
 
-See [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) for the updated 339-test CI, restored preview and installed contracts, explicit symbol audit, resource/content inventory and remaining X01–X12 dispositions. Final manifest/owner review remains open. PR #1 stays draft.
+See [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) for the updated 339-test CI, restored preview and installed contracts, explicit symbol audit, resource/content inventory and remaining X01–X12 dispositions. At that historical review the manifest was still proposed; the final development baseline review supersedes this status.

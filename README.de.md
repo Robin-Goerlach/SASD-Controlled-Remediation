@@ -10,9 +10,9 @@ SASD Controlled Remediation (SCR) ist ein Forschungs- und Entwicklungsprojekt zu
 
 Das Projekt richtet sich an Systemadministratoren, Infrastrukturentwickler und Betreiber kleiner oder heterogener Linux-Umgebungen, die wiederkehrende Wiederherstellungsarbeiten verringern möchten, ohne die administrative Kontrolle abzugeben.
 
-> **Entwicklungsstand: experimentell — vorläufiger Quellcodeimport; Validierung ausstehend.**
+> **Entwicklungsstand: experimentell — geprüfte Entwicklungsbaseline; native Abnahme ausstehend.**
 >
-> Dieses Repository ist die neue Heimat der in der SASD Ansible Operations Toolbox entwickelten Forschung zur kontrollierten Störungsbehebung. Im Branch `feature/import-remediation-baseline` steht der ausgewählte Quellcode einschließlich Kompatibilitätsabhängigkeiten zur Prüfung bereit. `main` enthält am Übersetzungsstand noch die Projektdokumentation. Der ursprüngliche Prototyp enthält umfangreiche ausschließlich prüfende und im Labor simulierte Komponenten, jedoch keinen für den produktiven Einsatz freigegebenen nativen Wiederherstellungspfad. Die folgenden Beschreibungen unterscheiden den übernommenen Prototyp vom angestrebten Produkt. Nicht als produktives Selbstheilungssystem einsetzen.
+> Dieses Repository ist die neue Heimat der in der SASD Ansible Operations Toolbox entwickelten Forschung zur kontrollierten Störungsbehebung. Ausgewählter Snapshot und Kompatibilitätsabhängigkeiten sind im [Entwicklungsbaseline-Review](docs/de/DEVELOPMENT-BASELINE-REVIEW.md) dokumentiert. Der ursprüngliche Prototyp enthält umfangreiche ausschließlich prüfende und im Labor simulierte Komponenten, jedoch keinen für den produktiven Einsatz freigegebenen nativen Wiederherstellungspfad. Die folgenden Beschreibungen unterscheiden den übernommenen Prototyp vom angestrebten Produkt. Nicht als produktives Selbstheilungssystem einsetzen.
 
 ## Inhaltsverzeichnis
 
@@ -48,7 +48,7 @@ Die folgenden Grundlagendokumente legen fest, wie SCR extrahiert, entwickelt und
 | [Roadmap](docs/ROADMAP.md) | Meilensteine, konkrete Arbeitspakete, Szenariofreigaben, offene Entscheidungen und Übergabe |
 | [Sicherheitsrichtlinie](SECURITY.md) | Bedrohungsmodell, Meldungen, Datenverarbeitung, Berechtigungs- und Freigaberegeln |
 
-**Nächste Entwicklungsaufgabe:** Vorläufiges Importmanifest prüfen, Abhängigkeits- und Testparität vervollständigen und offene Kompatibilitätsgrenzen klären. Keine native Aktion oder privilegierte Installation. Die ursprüngliche Ansible Toolbox bleibt unabhängig.
+**Nächste Entwicklungsaufgabe:** Nach verifiziertem ersten Merge das kleinste lokale/Check-only-MVP H05 unter Bookworm auf neuem fokussiertem Branch entwickeln. Keine native Aktion oder privilegierte Installation. Die ursprüngliche Ansible Toolbox bleibt unabhängig.
 
 Zum Übersetzungsumfang siehe [deutsche Dokumentation](docs/de/README.md).
 

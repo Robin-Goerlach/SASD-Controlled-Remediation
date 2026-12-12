@@ -2,7 +2,7 @@
 
 [Englisches Original](../ROADMAP.md)
 
-Status: vom Eigentümer autorisierter vorläufiger Quellimport auf dem Feature-Branch; 337 übernommene Tests und beide ersten CI-Jobs bestanden, auch zweite Import-CI erfolgreich. Offline-Helper-Paritätsprüfung in CI 48997490612 bestanden. Historische Pfadabdeckung 0.30–0.36.5 geprüft und fehlende Originalversionen als nicht ausführbare Referenzen gesichert; siehe [historische Prüfung](../HISTORY-REVIEW-0.30.md). Endgültiges Manifest, vollständige Abhängigkeitsclosure und Helper-Kompatibilitätsreview ausstehend. Roadmap ist geordneter Arbeitsplan, kein Kalender, Freigabeversprechen oder Implementierungsnachweis. Sie folgt [README](../../README.de.md), [Anforderungen](REQUIREMENTS.md), [Architektur](ARCHITECTURE.md) und [Extraktionsplan](../EXTRACTION-PLAN.md). Exakte Nachweise und Anforderungs-IDs statt Prozentfortschritt verwenden.
+Status: geprüfte experimentelle Entwicklungsbaseline; siehe [abschließendes technisches Review](DEVELOPMENT-BASELINE-REVIEW.md). Erster Merge benötigt grüne Kandidaten-CI; M3 beginnt nach verifiziertem Merge. Alle nativen Abnahmeschranken geschlossen. Roadmap ist geordneter Arbeitsplan, kein Kalender, Freigabeversprechen oder Implementierungsnachweis. Sie folgt [README](../../README.de.md), [Anforderungen](REQUIREMENTS.md), [Architektur](ARCHITECTURE.md) und [Extraktionsplan](../EXTRACTION-PLAN.md). Exakte Nachweise und Anforderungs-IDs statt Prozentfortschritt verwenden.
 
 ## 1. Aktueller Stand
 
@@ -17,7 +17,7 @@ Status: vom Eigentümer autorisierter vorläufiger Quellimport auf dem Feature-B
 | Tatsächlicher SCR-Import, Paket und unabhängige CI | 230 Quelldateien verifiziert; erste CI 2/2 Jobs bestanden |
 | Tatsächliche Zielabnahme | Nicht durchgeführt |
 | Native Änderung und Produktivfreigabe | Nicht verfügbar |
-| Nächste konkrete Arbeit | Dynamische/Ressourcenclosure, verbleibende M1/M2-Kompatibilitätsprüfungen und Eigentümerreview |
+| Nächste konkrete Arbeit | CI des ersten Merge-Kandidaten prüfen; dann lokaler H05 Bookworm Check-only-Vertrag M3 |
 
 Quelle enthält sieben Wartungskandidaten; kein natives Apply freigegeben. Quell-CI ist weder SCR-CI noch Laborabnahmenachweis. Quelle erhalten und gewöhnliche Playbook-Entwicklung unabhängig fortführen lassen.
 
@@ -209,12 +209,12 @@ Für Abnahme zusätzlich Operations-/Profilversion, OS/Kernel, Architektur, Pyth
 
 ## 8. Anweisung für nächste Sitzung
 
-Nächste Aufgabe: vorläufiges Manifest prüfen und M1/M2-Abhängigkeits-/Testparität abschließen. Siehe IMPORT-REPORT.md. Native Operation oder MVP noch nicht beginnen. Am Eigentümerreview stoppen. Nach M1/M2-Abnahme Register mit beobachteten Ergebnissen aktualisieren, importierte Freigabedokumente lesen und kleinsten genehmigten Bookworm-Check-only-Ablauf wählen. Bis dahin SCR vorläufiger nicht abgenommener Forschungsprototyp; ursprüngliche Playbooks können unabhängig entwickelt werden.
+[DEVELOPMENT-BASELINE-REVIEW](DEVELOPMENT-BASELINE-REVIEW.md) lesen, PR #1 und main verifizieren. M3 erst nach verifiziertem erstem Merge. H05 als ersten Check-only-Kandidaten wählen; expliziten lokalen Request/Result und Preview mit vorhandener Validierung entwickeln, kein neues Framework. Keine native Operation oder Zielkontakt. Frühere Importinkremente unten sind historische Nachweise.
 
 ## 12.12.2026 — Inkrement der Importvalidierung
 
-Siehe [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) für beobachtete grüne CI und zusätzliche Standalone-Helper-/Wheel-Ressourcenprüfungen. PR #1 bleibt Entwurf bis verbleibendes Manifestreview einschließlich Symbol-/Dynamik-/nativer Ressourcenabdeckung, ausgeschlossener Testabdeckung, X05/X06 und X11. Eigentümer wünscht ersten Merge; Wunsch ist kein Nachweis bestandener offener technischer Prüfungen. Keine native Freigabe oder Zielkontakt. Historische Archivquellbäume bleiben eingefroren.
+Siehe [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) für beobachtete grüne CI und zusätzliche Standalone-Helper-/Wheel-Ressourcenprüfungen. Bei diesem Inkrement blieb PR #1 Entwurf bis verbleibendes Manifestreview einschließlich Symbol-/Dynamik-/nativer Ressourcenabdeckung, ausgeschlossener Testabdeckung, X05/X06 und X11. Eigentümer wünscht ersten Merge; Wunsch ist kein Nachweis bestandener offener technischer Prüfungen. Keine native Freigabe oder Zielkontakt. Historische Archivquellbäume bleiben eingefroren.
 
-## Aktueller Importprüfstand
+## Historischer Importprüfstand
 
-Siehe [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) für aktualisierte CI mit 339 Tests, wiederhergestellte Preview-/Installationsverträge, explizite Symbolprüfung, Ressourcen-/Inhaltsinventar und verbleibende X01–X12-Prüfungen. Endgültiges Manifest-/Eigentümerreview offen. PR #1 bleibt Entwurf.
+Siehe [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) für aktualisierte CI mit 339 Tests, wiederhergestellte Preview-/Installationsverträge, explizite Symbolprüfung, Ressourcen-/Inhaltsinventar und verbleibende X01–X12-Prüfungen. Bei diesem historischen Review war das Manifest noch vorgeschlagen; abschließendes Entwicklungsbaseline-Review ersetzt diesen Status.

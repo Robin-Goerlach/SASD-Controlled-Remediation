@@ -90,3 +90,6 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - [Preview-Regression (Deutsch)](PREVIEW-REGRESSION.md) / [English](../PREVIEW-REGRESSION.md)
 
 - [Importbereitschaft und Prüfstand (Deutsch)](IMPORT-READINESS-REVIEW.md) / [English](../IMPORT-READINESS-REVIEW.md)
+
+- [Zuständigkeit der Abhängigkeiten](DEPENDENCY-OWNERSHIP.md) / [English](../DEPENDENCY-OWNERSHIP.md)
+- [Abschließende technische Entwicklungsbaseline](DEVELOPMENT-BASELINE-REVIEW.md) / [English](../DEVELOPMENT-BASELINE-REVIEW.md)

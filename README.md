@@ -10,9 +10,9 @@ SASD Controlled Remediation (SCR) is a research and development project for the 
 
 The project is designed for system administrators, infrastructure engineers and operators of small or heterogeneous Linux environments who want to reduce repetitive recovery work without surrendering administrative control.
 
-> **Development status: experimental — staged source import; validation pending.**
+> **Development status: experimental — reviewed development baseline; native acceptance pending.**
 >
-> This repository is the new home for the controlled-remediation research developed within the SASD Ansible Operations Toolbox. On the feature/import-remediation-baseline branch, the selected source snapshot and compatibility dependencies are staged for review. The main branch remains the documentation foundation. The upstream prototype contains substantial check-only and laboratory-tested components, but no production-approved native remediation path. The capabilities described below distinguish inherited prototype work from the intended product. Do not deploy the prototype as a production self-healing system.
+> This repository is the new home for the controlled-remediation research developed within the SASD Ansible Operations Toolbox. The selected source snapshot and compatibility dependencies are documented in the [development baseline review](docs/DEVELOPMENT-BASELINE-REVIEW.md). The upstream prototype contains substantial check-only and laboratory-tested components, but no production-approved native remediation path. The capabilities described below distinguish inherited prototype work from the intended product. Do not deploy the prototype as a production self-healing system.
 
 ## Table of contents
 
@@ -48,7 +48,7 @@ The following foundation documents define how SCR will be extracted, developed a
 | [Roadmap](docs/ROADMAP.md) | Milestones, concrete work packages, scenario gates, open decisions and handoff |
 | [Security policy](SECURITY.md) | Threat model, reporting, data handling, privilege and release policy |
 
-**Next engineering task:** review the staged import manifest, complete dependency and test parity, and resolve outstanding compatibility boundaries. No native action or privileged installation. The original Ansible toolbox remains independent.
+**Next engineering task:** after the verified first merge, implement the smallest H05 Bookworm local/check-only MVP on a new focused branch. No native action or privileged installation. The original Ansible toolbox remains independent.
 
 ## Motivation
 
@@ -388,7 +388,7 @@ git clone https://github.com/Robin-Goerlach/SASD-Controlled-Remediation.git
 cd SASD-Controlled-Remediation
 ```
 
-Review this README, the [license](LICENSE) and the pinned upstream documentation before proposing code changes. The staged import has passed its first independent test and packaging run (337 unit tests, 31 catalog/YAML checks). Final manifest review, full dependency closure and helper artifact parity remain open.
+Review this README, the [license](LICENSE) and the pinned upstream documentation before proposing code changes. The reviewed development baseline passed 339 regression tests, 31 catalog/YAML checks, artifact byte parity, 75 unprivileged refusal cases and isolated package checks. See [development baseline review](docs/DEVELOPMENT-BASELINE-REVIEW.md) for precise limitations.
 
 Do not install privileged helpers from a writable checkout, grant broad sudo permissions or run the upstream experimental recovery code on production hosts. Any future target installation and mutation require an operation-specific, documented acceptance and authorization process.
 

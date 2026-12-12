@@ -29,11 +29,7 @@ Die Aufforderung zur Weiterentwicklung autorisiert vereinbarte Entwicklungsarbei
 
 ## 3. Aktueller Meilenstein
 
-Der Eigentümer autorisierte die vorläufige M1/M2-Quellübernahme auf dem Importbranch. Der Snapshot ist kein abschließend geprüfter Import; Abhängigkeits-/Zuständigkeitsmanifest und Paritätsschranken vor weiterer Entwicklung abschließen.
-
-Vor Codeänderungen [EXTRACTION-PLAN](../EXTRACTION-PLAN.md) lesen. Maschinenlesbares Manifest und Abhängigkeitsclosure erstellen, vertrauliche Inhalte und Lizenzen prüfen, dann an der Manifest-Prüfschranke stoppen. Endgültige Importfreigabe und jeder Main-Merge erfordern geprüftes Manifest und ausdrückliche Genehmigung; der vorläufige Transfer ist eine Ausnahme, keine Genehmigung nativer Operationen.
-
-Kein neues Framework und keine Fortsetzung zurückgestellter Dienstintegration während der Extraktion. Das vorgeschlagene Layout erzwingt keine Modulnamenänderung. Keine vollständige Spiegelung oder Abspaltung unbeteiligter Serverinfrastruktur.
+Eigentümer autorisierte vorläufigen M1/M2-Transfer und ausdrücklich ersten Main-Merge bei technischer Bereitschaft. [Entwicklungsbaseline-Review](DEVELOPMENT-BASELINE-REVIEW.md) und [geprüftes Manifest](../extraction-manifest.json) lesen. Begrenztes Entwicklungsimportreview, keine native Freigabe. Vor erstem Merge exakte Kandidaten-CI prüfen, Originalquelle und Archiv erhalten. Nach verifiziertem Merge von PR #1 M3 auf neuem fokussiertem Branch von main beginnen, zuerst H05 Bookworm lokal/Check-only. Kein neues Framework oder natives Apply. Alle profilspezifischen Ziel-, Rechte- und Freigabeschranken bleiben bindend. Zukünftige Main-Merges benötigen ausdrückliche Eigentümergenehmigung und geprüfte Änderungen, kein Auto-Merge.
 
 ## 4. Nicht verhandelbare Sicherheitsgrenzen
 
