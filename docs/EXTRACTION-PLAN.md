@@ -1,9 +1,11 @@
 # Extraction plan — source preservation and controlled import
 
-Status: M1 procedure and preliminary candidate map. **Not a completed
-dependency analysis, approved manifest or import.** Only documentation
-exists in SCR at this stage. No source transfer, native execution or
-change to the original repository is authorized by this plan alone.
+Status: owner-authorized provisional source transfer on the import branch.
+See [IMPORT-REPORT.md](IMPORT-REPORT.md) and [extraction-manifest.json](extraction-manifest.json).
+The 230-file snapshot and first independent CI are verified; complete
+symbol/dependency review and final manifest approval remain open.
+The original procedure below remains the final review gate; staged transfer
+is not approval for native execution, main merge or source modification.
 Read [AGENTS.md](../AGENTS.md), [architecture](ARCHITECTURE.md),
 [requirements](REQUIREMENTS.md) and [roadmap](ROADMAP.md).
 
@@ -283,7 +285,9 @@ M1/M2. After import, only approved read-only M3 work proceeds.
 
 ## 9. Ready-to-use Codex handoff
 
-For the next session in this repository:
+The following original M1 prompt is retained as historical procedure.
+For the next session, review and complete the staged manifest instead
+of repeating the transfer; consult IMPORT-REPORT.md first.
 
 > Work exclusively in Robin-Goerlach/SASD-Controlled-Remediation. Read
 > AGENTS.md and all six foundation documents. Execute M1 only using the

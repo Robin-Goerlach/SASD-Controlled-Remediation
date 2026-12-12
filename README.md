@@ -375,7 +375,7 @@ Each acceptance record should identify the exact commit, environment, operation 
 
 ## Getting started
 
-The import branch contains the selected source prototype, with independent regression and packaging CI configured. See [IMPORT-REPORT.md](docs/IMPORT-REPORT.md) and [PROVENANCE.md](docs/PROVENANCE.md). There is not yet a supported SCR installation command, public CLI or production deployment procedure.
+The import branch contains the selected source prototype, with its initial independent regression and packaging CI passed. See [IMPORT-REPORT.md](docs/IMPORT-REPORT.md) and [PROVENANCE.md](docs/PROVENANCE.md). There is not yet a supported SCR installation command, public CLI or production deployment procedure.
 
 To follow or contribute to development, clone the repository using the read-only retrieval command:
 
@@ -384,7 +384,7 @@ git clone https://github.com/Robin-Goerlach/SASD-Controlled-Remediation.git
 cd SASD-Controlled-Remediation
 ```
 
-Review this README, the [license](LICENSE) and the pinned upstream documentation before proposing code changes. The first implementation milestone is a reviewed extraction manifest, followed by reproducible packaging and an independent test suite.
+Review this README, the [license](LICENSE) and the pinned upstream documentation before proposing code changes. The staged import has passed its first independent test and packaging run (337 unit tests, 31 catalog/YAML checks). Final manifest review, full dependency closure and helper artifact parity remain open.
 
 Do not install privileged helpers from a writable checkout, grant broad sudo permissions or run the upstream experimental recovery code on production hosts. Any future target installation and mutation require an operation-specific, documented acceptance and authorization process.
 

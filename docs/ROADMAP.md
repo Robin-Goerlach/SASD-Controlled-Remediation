@@ -1,7 +1,8 @@
 # SCR development roadmap and handoff register
 
 Status: owner-authorized staged source import on the feature branch;
-manifest, dependency closure and independent test parity review pending. This roadmap is an ordered work plan, not a calendar,
+337 retained tests and both initial CI jobs passed; final manifest,
+full dependency closure and helper artifact parity review pending. This roadmap is an ordered work plan, not a calendar,
 release promise or claim of current implementation. It follows
 [README](../README.md), [requirements](REQUIREMENTS.md),
 [architecture](ARCHITECTURE.md) and [extraction plan](EXTRACTION-PLAN.md).
@@ -17,7 +18,7 @@ Use exact evidence and requirement IDs rather than percentage completion.
 | Upstream source | 0.36.5 at cfbd2274ced3f23b44df0934cb0fc9e0363080d2 |
 | Upstream scope decision | aaf377e019269fb50cc4716478d80d42eef205bc |
 | Upstream CI | Both source/scope commits 6/6 passed |
-| Actual SCR source import, package and independent CI | Staged snapshot; CI configured, results pending |
+| Actual SCR source import, package and independent CI | 230 source files verified; initial CI 2/2 jobs passed |
 | Actual target acceptance | Not performed |
 | Native mutation and production release | Not available |
 | Next actionable work | Review staged manifest, complete M1/M2 parity and owner review |
@@ -168,7 +169,7 @@ a new owner-approved scope decision.
 
 ## 4. Inherited scenario gate register
 
-All rows are source prototypes; no SCR implementation imported yet.
+All rows are source prototypes imported on the feature branch; no native operation is released.
 Preserve the detailed original release-gate documents, acceptance
 matrices and frozen artifacts in the reviewed import. The following
 register prevents loss of known open work.
@@ -277,5 +278,5 @@ The next task is the staged manifest review and completion of M1/M2 dependency a
 Stop at owner review. Once M1/M2 are accepted, update this register
 with observed results, read the imported source gate documents and
 choose the smallest approved Bookworm check-only workflow. Until
-then SCR is a documented foundation and the original Ansible
+then SCR is a staged, unaccepted research prototype and the original Ansible
 playbooks may be developed independently.
