@@ -4,6 +4,8 @@
 
 **Nachweisgestützte, richtliniengesteuerte Wiederherstellung von Linux-Systemen.**
 
+> SCR soll nicht einfach einen Fehler erkennen und etwas ausführen. SCR soll feststellen, ob eine konkrete Maßnahme gerechtfertigt und zulässig ist, sie kontrolliert durchführen und anschließend unabhängig überprüfen, ob sie tatsächlich geholfen hat.
+
 SASD Controlled Remediation (SCR) ist ein Forschungs- und Entwicklungsprojekt zur sicheren, nachvollziehbaren und eng begrenzten Behebung betrieblicher Störungen auf Linux-Systemen. Es schließt die Lücke zwischen dem Erkennen eines Problems und der Durchführung einer begründeten Korrekturmaßnahme.
 
 Das Projekt richtet sich an Systemadministratoren, Infrastrukturentwickler und Betreiber kleiner oder heterogener Linux-Umgebungen, die wiederkehrende Wiederherstellungsarbeiten verringern möchten, ohne die administrative Kontrolle abzugeben.

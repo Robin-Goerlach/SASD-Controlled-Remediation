@@ -86,3 +86,5 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 ## Neue zweisprachige Entwicklungsnachweise
 
 - [Standalone-Helper-Importclosure (Deutsch)](HELPER-IMPORT-CLOSURE.md) / [English](../HELPER-IMPORT-CLOSURE.md)
+
+- [Preview-Regression (Deutsch)](PREVIEW-REGRESSION.md) / [English](../PREVIEW-REGRESSION.md)

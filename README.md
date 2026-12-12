@@ -4,6 +4,8 @@
 
 **Evidence-driven, policy-controlled recovery for Linux systems.**
 
+> SCR should not simply detect a fault and execute an action. SCR should determine whether a specific corrective action is justified and permitted, carry it out in a controlled manner, and then independently verify whether it actually helped.
+
 SASD Controlled Remediation (SCR) is a research and development project for the safe, traceable and narrowly scoped correction of operational faults on Linux systems. Its purpose is to bridge the gap between detecting a problem and carrying out a justified corrective action.
 
 The project is designed for system administrators, infrastructure engineers and operators of small or heterogeneous Linux environments who want to reduce repetitive recovery work without surrendering administrative control.

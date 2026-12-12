@@ -1,0 +1,9 @@
+# Retained preview regression — X02 / X05
+
+Baseline: 5fd312fad364210fe716e3d3d3f495d24325d173. Previous CI [49009795194](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49009795194) completed successfully, including six helper tests, six wheel tests, 337 inherited unit tests, 90 exact wheel source members, eight explicit resources and unchanged MIT notice.
+
+The pinned upstream preview suite covered 201 registered operations across 23 builders and seven negative cases. SCR retains ten of those builders: hostctl, svcctl, netctl, logctl, certctl, dbctl, dnsctl, raidctl, lvmctl and verifyctl. The adapted test enumerates every leaf of these parsers (expected 85), uses upstream parameter fixtures and retains four applicable negative cases. It explicitly denies executable lookup, subprocess dispatch, socket creation, DNS resolution and connection. The expected preview envelope has changed=false, probe_invoked=false, verification_passed=null and target_readiness=not_checked. No entry point is installed.
+
+The other 116 operations and three negative cases (diskctl, cgroupctl, containerctl) belong to excluded builders. They remain in the pinned archive, not silently counted as SCR tests. The original source test is preserved verbatim at docs/reference/upstream-0.36.5/tests/test_preview.py.txt. No general tool_catalog or omitted runtime module was restored. Internal remote operation validators are not comprehensively tested merely by these CLI tests.
+
+The full upstream catalog/installation tests remain distinct; their relevant assertions require separate mapping. This increment does not close X05/X06, X11 or final manifest review. CI must be observed before claiming the new tests pass. No target access, native action or release.
