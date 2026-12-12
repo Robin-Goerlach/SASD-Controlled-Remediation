@@ -11,6 +11,7 @@ a deployment guide or authority to run privileged operations.
 | --- | --- |
 | SCR production releases | None |
 | SCR main at initial documentation | Foundation only; no imported runtime |
+| SCR import branch | Experimental staged source; no native release; CI and review pending |
 | Upstream toolbox 0.36.5 | Experimental source prototype, frozen for extraction; no production native apply |
 | Future SCR lab artifacts | Only exact reviewed profile/commit/artifact; no implicit production support |
 
