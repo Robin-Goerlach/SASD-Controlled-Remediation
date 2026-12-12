@@ -1,0 +1,18 @@
+---
+- name: "APT download cache maintenance candidate — apply disabled"
+  hosts: sasd_targets
+  gather_facts: false
+  any_errors_fatal: true
+  tasks:
+    - name: "Require exactly one inventory target"
+      ansible.builtin.assert:
+        that:
+          - ansible_play_hosts_all | length == 1
+    - name: "Reject direct application until scoped privileges are accepted"
+      ansible.builtin.assert:
+        that:
+          - ansible_check_mode
+        fail_msg: "APT mutation disabled. Use playbookctl precheck for read-only evidence."
+    - name: "Explain the supported observation path"
+      ansible.builtin.debug:
+        msg: "Use playbookctl precheck; this registered maintenance candidate does not clean files."
