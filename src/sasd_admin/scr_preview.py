@@ -138,7 +138,7 @@ def policy_result(result, request, context, source_root, inventory_path):
     try:
         grants, digest = maintenance_policy.load(catalog)
         evaluated = maintenance_policy.evaluate(grants, digest, target, row, uid, utc_now())
-    except inventory.InventoryError:
+    except (inventory.InventoryError, ValueError, TypeError, RecursionError):
         return dict(result, status="denied", exit_code=3, reason="controller_policy_rejected")
     except OSError:
         return dict(result, status="error", exit_code=5, reason="controller_policy_unavailable")

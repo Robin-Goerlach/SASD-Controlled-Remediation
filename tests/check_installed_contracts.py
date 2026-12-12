@@ -5,6 +5,8 @@ The historical installation/catalog tests are adapted to the intentional
 absence of public legacy entry points. No application import after uninstall.
 """
 import argparse
+import base64
+from datetime import datetime, timezone
 from contextlib import ExitStack, redirect_stdout
 import importlib.metadata
 import importlib.util
@@ -54,7 +56,8 @@ def cli(builder, args):
 
 
 def installed():
-    from sasd_admin import inventory, playbookctl, verifyctl, cli_common, remote, scr_preview
+    from sasd_admin import (inventory, playbookctl, verifyctl, cli_common, remote,
+                            scr_preview, maintenance_policy, host_pin)
     import sasd_admin
     location = Path(sasd_admin.__file__).resolve()
     require(Path(sys.prefix).resolve() in location.parents, "Not using installed wheel")
@@ -125,6 +128,39 @@ def installed():
                 and result["policy_checked"] is False
                 and result["verification_passed"] is None,
                 "Installed SCR local preview contract failed")
+        # Reuse the actual installed policy parser and evaluator, with only
+        # administrator file read/UID/time supplied by synthetic fixtures.
+        raw = (ROOT / "examples/scr-preview-request.example.json").read_bytes()
+        grant = {
+            "host": "lab01", "address": "192.0.2.1", "ssh_user": "ops",
+            "ssh_port": 22, "controller_uid": 1001,
+            "ssh_host_ed25519": base64.b64encode(host_pin.WIRE_PREFIX + b"x"*32).decode("ascii"),
+            "playbook_id": result["operation"], "playbook_sha256": result["playbook_sha256"],
+            "approval_ref": "SYNTHETIC-CI", "not_before_utc": "2026-12-10T00:00:00Z",
+            "expires_at_utc": "2026-12-11T00:00:00Z",
+            "constraints": result["requested_constraints"],
+        }
+        def policy_bytes(grants):
+            return json.dumps({"schema_version": 2, "grants": grants}).encode()
+        with patch.object(scr_preview, "controller_uid", return_value=1001), \
+             patch.object(scr_preview, "utc_now", return_value=datetime(2026, 12, 10, 12, tzinfo=timezone.utc)), \
+             patch.object(remote, "run_process", side_effect=AssertionError("Dispatch forbidden")):
+            for grants, expected in (([grant], 0), ([], 3)):
+                with patch.object(maintenance_policy, "read_policy", return_value=policy_bytes(grants)):
+                    checked = scr_preview.preview(raw, source_root=ROOT, inventory_path=path,
+                                                  check_policy=True)
+                require(checked["exit_code"] == expected
+                        and checked["policy_checked"] is True
+                        and checked["policy_matched"] is bool(grants)
+                        and checked["approval_granted"] is False
+                        and checked["target_contacted"] is False
+                        and checked["execution_enabled"] is False
+                        and checked["verification_passed"] is None,
+                        "Installed SCR local policy contract failed")
+                require("SYNTHETIC-CI" not in json.dumps(checked)
+                        and grant["ssh_host_ed25519"] not in json.dumps(checked),
+                        "Private policy metadata exposed")
+    print("Installed SCR local policy match and default denial passed.")
     print("Installed SCR local preview passed.")
     print("Installed parser, local catalog, preview and no-entry-point contracts passed.")
 
