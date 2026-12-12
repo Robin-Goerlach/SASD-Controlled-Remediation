@@ -82,3 +82,7 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - Bei Änderungen beide Sprachfassungen prüfen und Quellenstand nachvollziehbar aktualisieren.
 - Code, Schemata, technische Kennungen, API-Felder, Prüfsummen und historische Referenzdateien nicht lokalisieren.
 - Übersetzungslücken offen ausweisen; keine nicht geprüfte Aussage zum Produktstatus hinzufügen.
+
+## Neue zweisprachige Entwicklungsnachweise
+
+- [Standalone-Helper-Importclosure (Deutsch)](HELPER-IMPORT-CLOSURE.md) / [English](../HELPER-IMPORT-CLOSURE.md)

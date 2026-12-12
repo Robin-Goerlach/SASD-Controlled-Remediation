@@ -24,6 +24,8 @@ jobs:
         run: python tests/check_import.py
       - name: Compare check-only helper artifacts to pinned snapshot
         run: python tests/check_helper_parity.py
+      - name: Check standalone helper import closure (X03)
+        run: python tests/check_helper_imports.py
       - name: Run retained upstream regression tests
         run: python -m unittest discover -s tests -p 'test_*.py' -v
       - name: Check catalog and YAML syntax (no target connections)

@@ -1,0 +1,7 @@
+# Standalone helper import closure — M1.2 / M2.3
+
+Date: 2026-12-12. Baseline `014e6dfc5159032a1ca474d5ea3bfb7e23c69a52`. Previous [CI 49007237008](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49007237008) completed successfully. Owner requested continued development and first main merge. Archive README was independently expanded; both source trees are unchanged.
+
+Reviewed explicit imports and direct dynamic-loading indicators of the 14 unique Python modules in the six standalone helper profiles. Added an AST-only check with six synthetic positive/negative tests for exact member-local imports, stdlib-only dependencies, function-local imports, standalone relative imports and direct dynamic-loading constructs. It uses the independent parity member inventory; the preceding byte-parity step verifies that the actual archives contain those members. No target code executed. No runtime source, manifest or gate changes.
+
+This check is not a full symbol-resolution proof, data-driven/aliased dynamic-import analyzer, native resource/command audit or target Python version matrix. CI results for this increment must be observed before claiming success. M1.5/M2.5 remain open: full controller/resource graph, retained contract coverage, detailed license/privacy and owner review. No native action or final import approval. Next: review the new CI and complete the controller resource graph and omitted-test mapping.

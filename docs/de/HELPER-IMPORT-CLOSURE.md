@@ -1,0 +1,7 @@
+# Standalone-Helper-Importclosure — M1.2 / M2.3
+
+Datum: 12.12.2026. Baseline `014e6dfc5159032a1ca474d5ea3bfb7e23c69a52`. Vorherige [CI 49007237008](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49007237008) vollständig erfolgreich. Eigentümer wünscht Weiterentwicklung und ersten Main-Merge. Archiv-README separat erweitert; beide Quellbäume unverändert.
+
+Explizite Imports und direkte Hinweise auf dynamisches Laden in 14 unterschiedlichen Python-Modulen der sechs eigenständigen Helper-Profile geprüft. AST-Prüfung mit sechs synthetischen Positiv-/Negativtests für exakte lokale Member-Imports, Standardbibliotheksabhängigkeiten, funktionslokale Imports, relative Imports im Standalone-Skript und direkte dynamische Ladekonstrukte ergänzt. Nutzt unabhängiges Paritäts-Memberinventar; vorherige Byteparitätsprüfung verifiziert tatsächliche Archivmember. Kein Zielcode ausgeführt. Laufzeitquelle, Manifest und Schranken unverändert.
+
+Kein vollständiger Symbolauflösungsnachweis, keine datengetriebene/Alias-Dynamik-Analyse, kein Audit nativer Ressourcen/Befehle oder Ziel-Python-Versionsmatrix. CI dieses Inkrements vor Erfolgsaussage prüfen. M1.5/M2.5 offen: vollständiger Controller-/Ressourcengraph, Vertragscoverage, detaillierte Lizenz-/Vertraulichkeitsprüfung und Eigentümerreview. Keine native Aktion oder endgültige Importfreigabe. Nächste Arbeit: CI prüfen und Controller-Ressourcengraph sowie ausgeschlossene Testabdeckung vervollständigen.
