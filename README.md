@@ -57,4 +57,4 @@ Der unveränderte ursprüngliche Archivcommit ist [9483c79b5e09943bb60be90f15d3e
 - Allgemeine Administration und unabhängig aufrufbare Playbooks bleiben Aufgabe der ursprünglichen Toolbox. Aktuelle SCR-Anforderungen und Freigabeschranken haben Vorrang.
 - Einfache Secret-Musterprüfung ersetzt kein umfassendes Datenschutz- oder Lizenzaudit. Keine privaten Betriebsnachweise hinzufügen.
 
-Weitere Informationen: [SCR-Herkunftsdokumentation](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/blob/feature/import-remediation-baseline/docs/PROVENANCE.md) und [historische Vollständigkeitsprüfung](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/blob/feature/import-remediation-baseline/docs/HISTORY-REVIEW-0.30.md).
+Weitere Informationen: [SCR-Herkunftsdokumentation](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/blob/014e6dfc5159032a1ca474d5ea3bfb7e23c69a52/docs/PROVENANCE.md) und [historische Vollständigkeitsprüfung](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/blob/014e6dfc5159032a1ca474d5ea3bfb7e23c69a52/docs/HISTORY-REVIEW-0.30.md).
