@@ -2,6 +2,7 @@
 from contextlib import ExitStack, redirect_stdout, redirect_stderr
 import io
 import json
+import os
 from pathlib import Path
 import stat
 import sys
@@ -11,7 +12,7 @@ from unittest.mock import patch
 import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from sasd_admin import scr_h05_artifact as artifact, remote
+from sasd_admin import scr_h05_artifact as artifact, inventory, remote
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -70,6 +71,25 @@ class ArtifactTests(unittest.TestCase):
                           {**original(catalog, operation), "execution_enabled": True}):
             with self.assertRaises(artifact.ArtifactError):
                 artifact.build(ROOT)
+
+    def test_nonregular_input_refused_without_blocking(self):
+        fifo = self.path.with_name("fifo")
+        os.mkfifo(fifo)
+        with self.assertRaises(artifact.ArtifactError):
+            artifact.read_bounded(fifo)
+        link = self.path.with_name("link")
+        link.symlink_to(ROOT / "LICENSE")
+        with self.assertRaises(OSError):
+            artifact.read_bounded(link)
+
+    def test_cli_catalog_error_is_redacted(self):
+        with patch.object(artifact.playbook_catalog, "load",
+                          side_effect=inventory.InventoryError("private-error")):
+            rc, out, err = self.cli()
+        self.assertEqual(rc, 3)
+        self.assertEqual(out, "")
+        self.assertNotIn("private-error", err)
+        self.assertFalse(self.path.exists())
 
     def cli(self, output=None, uid=1001, effective=1001):
         with patch.object(artifact.os, "getuid", return_value=uid), \

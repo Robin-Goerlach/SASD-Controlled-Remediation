@@ -11,9 +11,10 @@ import json
 import os
 from pathlib import Path
 import sys
+import stat
 import zipfile
 
-from . import apt_privileged, playbook_catalog
+from . import apt_privileged, inventory, playbook_catalog
 from .apt_preflight import ID as OPERATION
 
 PROFILE = "h05-bookworm-amd64-ext4-check-only-v1"
@@ -34,8 +35,15 @@ def need(condition):
 
 
 def read_bounded(path):
-    with path.open("rb") as stream:
+    fd = os.open(path, os.O_RDONLY | os.O_NONBLOCK | os.O_NOFOLLOW)
+    with os.fdopen(fd, "rb") as stream:
+        before = os.fstat(stream.fileno())
+        need(stat.S_ISREG(before.st_mode) and 0 < before.st_size <= MAX_INPUT)
         raw = stream.read(MAX_INPUT + 1)
+        after = os.fstat(stream.fileno())
+        need(before.st_size == len(raw) == after.st_size
+             and before.st_mtime_ns == after.st_mtime_ns
+             and before.st_ctime_ns == after.st_ctime_ns)
     need(0 < len(raw) <= MAX_INPUT)
     return raw
 
@@ -119,7 +127,7 @@ def main(argv=None):
         fd = os.open(output, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600)
         with os.fdopen(fd, "wb") as stream:
             stream.write(raw)
-    except (OSError, ValueError, TypeError, KeyError, RecursionError):
+    except (inventory.InventoryError, OSError, ValueError, TypeError, KeyError, RecursionError):
         print("H05 review artifact unavailable or rejected.", file=sys.stderr)
         return 3
     print(json.dumps({"profile": PROFILE, "artifact_sha256": digest(raw),
