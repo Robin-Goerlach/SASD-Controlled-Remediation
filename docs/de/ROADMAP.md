@@ -214,3 +214,7 @@ Nächste Aufgabe: vorläufiges Manifest prüfen und M1/M2-Abhängigkeits-/Testpa
 ## 12.12.2026 — Inkrement der Importvalidierung
 
 Siehe [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) für beobachtete grüne CI und zusätzliche Standalone-Helper-/Wheel-Ressourcenprüfungen. PR #1 bleibt Entwurf bis verbleibendes Manifestreview einschließlich Symbol-/Dynamik-/nativer Ressourcenabdeckung, ausgeschlossener Testabdeckung, X05/X06 und X11. Eigentümer wünscht ersten Merge; Wunsch ist kein Nachweis bestandener offener technischer Prüfungen. Keine native Freigabe oder Zielkontakt. Historische Archivquellbäume bleiben eingefroren.
+
+## Aktueller Importprüfstand
+
+Siehe [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) für aktualisierte CI mit 339 Tests, wiederhergestellte Preview-/Installationsverträge, explizite Symbolprüfung, Ressourcen-/Inhaltsinventar und verbleibende X01–X12-Prüfungen. Endgültiges Manifest-/Eigentümerreview offen. PR #1 bleibt Entwurf.

@@ -23,14 +23,14 @@
       "stay": 105
     },
     "limitations": [
-      "Explicit local module and from-import binding checks are not a complete runtime symbol/attribute, data-driven dynamic import or native resource graph.",
-      "Formal third-party notice and sensitive-content review pending.",
-      "Helper byte parity and standalone import closure passed; remaining exact native compatibility and deny-only argument review is not inferred.",
-      "The 85 retained CLI preview operations and four applicable negative cases passed; omitted builders are upstream-only, with installed contract checks added separately.",
-      "Canonical ownership/replacement plan and final owner review remain open; no native acceptance."
+      "Explicit local module and from-import binding checks and direct dynamic syntax inventory are not a complete runtime attribute/indirect import or native resource graph.",
+      "Two notice matches in historical boundary proposals are review instructions, not third-party license declarations; detailed third-party and sensitive-content review remains open. Five high-specificity secret patterns are not comprehensive.",
+      "Helper byte parity, standalone explicit imports and installed resource tests passed; remaining exact deny-only argument and native compatibility review is not inferred.",
+      "The 85 retained CLI preview operations and four applicable negative cases passed; omitted builders remain upstream-only. Installed parser/catalog/preview and absence of 51 legacy scripts/aliases verified.",
+      "Full per-symbol ownership/replacement review, X05/X06 contract coverage disposition and final owner review remain open; no native acceptance."
     ],
-    "latest_verified_commit": "eeaf60d96ff1c108f56fac63bfca9978adcc3304",
-    "latest_verified_ci": "49013535113",
+    "latest_verified_commit": "1afcee9e2199d74d531b5e2351f66ce384007268",
+    "latest_verified_ci": "49014049350",
     "evidence": {
       "imported_blobs": 230,
       "python_files": 133,
@@ -44,7 +44,18 @@
       "regression_tests": 339,
       "catalog_playbooks": 31,
       "retained_preview_operations": 85,
-      "retained_preview_negative_cases": 4
+      "retained_preview_negative_cases": 4,
+      "review_inventory_files": 245,
+      "notice_candidate_files": 2,
+      "direct_dynamic_syntax_files": 0,
+      "resource_syntax_files": 16,
+      "high_specificity_secret_pattern_hits": 0,
+      "review_synthetic_tests": 3,
+      "legacy_script_names_and_aliases": 51,
+      "installed_local_contracts_passed": true,
+      "uninstall_namespace_absent": true,
+      "archive_manifest_entries_compared": 342,
+      "manually_read_example_and_lab_files": 17
     }
   },
   "entries": [
@@ -256,7 +267,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -328,7 +339,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -428,7 +439,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -472,7 +483,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -530,7 +541,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/APT-CLEANUP-CANDIDATE.md",
@@ -544,7 +555,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/APT-DELEGATED-CHECK.md",
@@ -558,7 +569,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/APT-TARGET-HELPER.md",
@@ -572,7 +583,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/APT-WORKFLOW-ACCEPTANCE.md",
@@ -586,7 +597,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/BACKUPCTL.md",
@@ -670,7 +681,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/DELETED-OPEN-LOG-HOLDERS.md",
@@ -684,7 +695,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/DELETED-OPEN-LOG-POSTCHECK.md",
@@ -698,7 +709,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/DELETED-OPEN-LOG-RELEASE-GATE.md",
@@ -712,7 +723,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/DELETED-OPEN-LOG-REOPEN.md",
@@ -726,7 +737,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/DELETED-OPEN-LOG.md",
@@ -740,7 +751,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/DEVELOPMENT-STATUS.md",
@@ -754,7 +765,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -784,7 +795,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/DNS-DHCP-TOOLS.md",
@@ -812,7 +823,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -870,7 +881,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -914,7 +925,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/MAINTENANCE-SSH-TRUST.md",
@@ -928,7 +939,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/NETCTL.md",
@@ -984,7 +995,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -1028,7 +1039,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -1044,7 +1055,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/RPM-CACHE-MAINTENANCE.md",
@@ -1058,7 +1069,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/RPM-CACHE-POSTCHECK.md",
@@ -1072,7 +1083,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/RPM-CACHE-RELEASE-GATE.md",
@@ -1086,7 +1097,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SASDCTL.md",
@@ -1114,7 +1125,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SCRATCH-PRODUCER-API.md",
@@ -1128,7 +1139,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SCRATCH-WORKFLOW-ACCEPTANCE.md",
@@ -1142,7 +1153,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SECCTL.md",
@@ -1170,7 +1181,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-ACTIVATION-INTENT.md",
@@ -1184,7 +1195,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-ACTIVATION.md",
@@ -1198,7 +1209,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-OPERATION-BOUNDARY.md",
@@ -1212,7 +1223,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-OPERATION-POSTCHECK.md",
@@ -1226,7 +1237,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY-GRAPH.md",
@@ -1240,7 +1251,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY-HELPER.md",
@@ -1254,7 +1265,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY-LAB.md",
@@ -1268,7 +1279,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY-MANAGER-REVIEW.md",
@@ -1282,7 +1293,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY-POSTCHECK.md",
@@ -1296,7 +1307,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY-RELEASE-GATE.md",
@@ -1310,7 +1321,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY-TARGET.md",
@@ -1324,7 +1335,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SERVICE-RECOVERY.md",
@@ -1338,7 +1349,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/docs/SVCCTL.md",
@@ -1380,7 +1391,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -1424,7 +1435,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/examples/apt-target-policy.example.json",
@@ -1438,7 +1449,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/examples/backup-evidence.example.json",
@@ -1452,7 +1463,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -1468,7 +1479,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/examples/sasd-remediation.tmpfiles.conf",
@@ -1482,7 +1493,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/examples/scratch-target-policy.example.json",
@@ -1496,7 +1507,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/examples/service-recovery-target-policy.example.json",
@@ -1510,7 +1521,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/inventory.example.yml",
@@ -1524,7 +1535,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -1540,7 +1551,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/h14/recovery-lab.py",
@@ -1554,7 +1565,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/h14/sasd-recovery-lab.service",
@@ -1568,7 +1579,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/h15/log-reopen-lab.py",
@@ -1582,7 +1593,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/h15/log-reopen-policy.example.json",
@@ -1596,7 +1607,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/h15/sasd-log-reopen-lab.service",
@@ -1610,7 +1621,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/rpm-cache/acceptance-matrix.md",
@@ -1624,7 +1635,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/rpm-cache/rpm-cache-policy.example.json",
@@ -1638,7 +1649,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/service-activation/service-activation-hold.example.json",
@@ -1652,7 +1663,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/lab/service-activation/service-activation-policy.example.json",
@@ -1666,7 +1677,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "Content read at pinned baseline; synthetic/inert configuration or explicitly disposable fixture; no observed private operational evidence; final review pending."
     },
     {
       "source_path": "ansible-toolbox/man/backupctl.1",
@@ -1904,7 +1915,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2004,7 +2015,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2048,7 +2059,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2064,7 +2075,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2080,7 +2091,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2096,7 +2107,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2112,7 +2123,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2128,7 +2139,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2144,7 +2155,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2160,7 +2171,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2176,7 +2187,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2192,7 +2203,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2208,7 +2219,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2224,7 +2235,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2240,7 +2251,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2256,7 +2267,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2272,7 +2283,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2288,7 +2299,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2304,7 +2315,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2320,7 +2331,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2336,7 +2347,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2352,7 +2363,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2368,7 +2379,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2384,7 +2395,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2400,7 +2411,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2416,7 +2427,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2432,7 +2443,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/playbooks/maintain/filesystem/dnf-cache-cleanup.yml",
@@ -2446,7 +2457,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/playbooks/maintain/filesystem/tmp-scratch-cleanup.yml",
@@ -2460,7 +2471,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/playbooks/maintain/filesystem/zypper-cache-cleanup.yml",
@@ -2474,7 +2485,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/playbooks/maintain/logging/deleted-open-log.yml",
@@ -2488,7 +2499,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/playbooks/maintain/services/failed-service-recovery.yml",
@@ -2502,7 +2513,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/playbooks/maintain/services/inactive-service-activation.yml",
@@ -2516,7 +2527,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/pyproject.toml",
@@ -2544,7 +2555,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2560,7 +2571,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2576,7 +2587,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/apt_postcheck.py",
@@ -2590,7 +2601,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/apt_preflight.py",
@@ -2604,7 +2615,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/apt_privileged.py",
@@ -2618,7 +2629,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/apt_target.py",
@@ -2632,7 +2643,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/apt_workflow.py",
@@ -2646,7 +2657,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/backup_evidence.py",
@@ -2660,7 +2671,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2690,7 +2701,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2706,7 +2717,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2722,7 +2733,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2738,7 +2749,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2754,7 +2765,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2784,7 +2795,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2800,7 +2811,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2830,7 +2841,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2846,7 +2857,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2862,7 +2873,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2906,7 +2917,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2922,7 +2933,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2938,7 +2949,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2954,7 +2965,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -2970,7 +2981,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3000,7 +3011,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3016,7 +3027,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_attempt.py",
@@ -3030,7 +3041,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_bundle.py",
@@ -3044,7 +3055,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_helper.py",
@@ -3058,7 +3069,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_holders.py",
@@ -3072,7 +3083,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_integration.py",
@@ -3086,7 +3097,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_postcheck.py",
@@ -3100,7 +3111,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_privileged.py",
@@ -3114,7 +3125,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_probe.py",
@@ -3128,7 +3139,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/log_reopen_strategy.py",
@@ -3142,7 +3153,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/logctl.py",
@@ -3156,7 +3167,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3172,7 +3183,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3188,7 +3199,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/netctl.py",
@@ -3202,7 +3213,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3218,7 +3229,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/pkgctl.py",
@@ -3246,7 +3257,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3262,7 +3273,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3278,7 +3289,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3294,7 +3305,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3310,7 +3321,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3326,7 +3337,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3342,7 +3353,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3358,7 +3369,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3374,7 +3385,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_bundle.py",
@@ -3388,7 +3399,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_helper.py",
@@ -3402,7 +3413,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_integration.py",
@@ -3416,7 +3427,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_postcheck.py",
@@ -3430,7 +3441,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_preflight.py",
@@ -3444,7 +3455,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_privileged.py",
@@ -3458,7 +3469,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_strategy.py",
@@ -3472,7 +3483,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_cache_target.py",
@@ -3486,7 +3497,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/rpm_lock_evidence.py",
@@ -3500,7 +3511,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/sasdctl.py",
@@ -3528,7 +3539,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/scratch_cleanup.py",
@@ -3542,7 +3553,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/scratch_producer.py",
@@ -3556,7 +3567,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/scratch_target.py",
@@ -3570,7 +3581,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/scratch_workflow.py",
@@ -3584,7 +3595,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/secctl.py",
@@ -3612,7 +3623,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3628,7 +3639,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_activation_bundle.py",
@@ -3642,7 +3653,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_activation_helper.py",
@@ -3656,7 +3667,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_activation_privileged.py",
@@ -3670,7 +3681,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_activation_review.py",
@@ -3684,7 +3695,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_activation_target.py",
@@ -3698,7 +3709,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_apply.py",
@@ -3712,7 +3723,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_bundle.py",
@@ -3726,7 +3737,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_endpoint.py",
@@ -3740,7 +3751,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_graph.py",
@@ -3754,7 +3765,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_graph_review.py",
@@ -3768,7 +3779,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_helper.py",
@@ -3782,7 +3793,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_lab_gate.py",
@@ -3796,7 +3807,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_lab_review.py",
@@ -3810,7 +3821,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_model.py",
@@ -3824,7 +3835,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_native_review.py",
@@ -3838,7 +3849,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_operation.py",
@@ -3852,7 +3863,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_operation_postcheck.py",
@@ -3866,7 +3877,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_postcheck.py",
@@ -3880,7 +3891,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_privileged.py",
@@ -3894,7 +3905,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_recovery.py",
@@ -3908,7 +3919,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_target.py",
@@ -3922,7 +3933,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/service_workflow.py",
@@ -3936,7 +3947,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/src/sasd_admin/svcctl.py",
@@ -3950,7 +3961,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -3980,7 +3991,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4010,7 +4021,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4040,7 +4051,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4070,7 +4081,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4086,7 +4097,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4130,7 +4141,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_apt_preflight.py",
@@ -4144,7 +4155,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_apt_privileged.py",
@@ -4158,7 +4169,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_apt_target.py",
@@ -4172,7 +4183,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_apt_workflow.py",
@@ -4186,7 +4197,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_backupctl.py",
@@ -4284,7 +4295,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_dns_dhcp.py",
@@ -4312,7 +4323,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4328,7 +4339,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4358,7 +4369,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4374,7 +4385,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_log_reopen_attempt.py",
@@ -4388,7 +4399,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_log_reopen_helper.py",
@@ -4402,7 +4413,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_log_reopen_holders.py",
@@ -4416,7 +4427,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_log_reopen_postcheck.py",
@@ -4430,7 +4441,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_log_reopen_strategy.py",
@@ -4444,7 +4455,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_logctl.py",
@@ -4486,7 +4497,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_netctl.py",
@@ -4528,7 +4539,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4544,7 +4555,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4588,7 +4599,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4604,7 +4615,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_rpm_cache_postcheck.py",
@@ -4618,7 +4629,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_rpm_cache_preflight.py",
@@ -4632,7 +4643,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_rpm_cache_privileged.py",
@@ -4646,7 +4657,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_sasdctl.py",
@@ -4674,7 +4685,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_scratch_producer.py",
@@ -4688,7 +4699,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_scratch_workflow.py",
@@ -4702,7 +4713,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_secctl.py",
@@ -4730,7 +4741,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_activation_review.py",
@@ -4744,7 +4755,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_activation_target.py",
@@ -4758,7 +4769,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_attempt_deadline.py",
@@ -4772,7 +4783,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_endpoint.py",
@@ -4786,7 +4797,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_graph.py",
@@ -4800,7 +4811,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_helper.py",
@@ -4814,7 +4825,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_integration.py",
@@ -4828,7 +4839,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_native_review.py",
@@ -4842,7 +4853,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_operation.py",
@@ -4856,7 +4867,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_operation_postcheck.py",
@@ -4870,7 +4881,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_postcheck.py",
@@ -4884,7 +4895,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_recovery.py",
@@ -4898,7 +4909,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_service_target.py",
@@ -4912,7 +4923,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     },
     {
       "source_path": "ansible-toolbox/tests/test_svcctl.py",
@@ -4954,7 +4965,7 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending",
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending.",
       "exit_milestone": "M5.4",
       "replacement": "Review dependency ownership and stable interface after import parity."
     },
@@ -4998,11 +5009,11 @@
       "byte_identity_verified": true,
       "review_status": "provisional",
       "license": "MIT source repository; per-file notice review pending",
-      "sensitive_content_review": "basic pattern check; full review pending"
+      "sensitive_content_review": "High-specificity pattern screening passed in CI 49014049350; detailed review pending."
     }
   ],
   "review": {
     "status": "proposed",
-    "note": "Owner authorized staged copy and requested preparation of the first merge. Automated evidence updated; exact dependency/ownership and detailed notice/privacy review still required before final acceptance. This is not a reviewed manifest."
+    "note": "Owner requested continuation and preparation of first merge; manifest remains proposed. See docs/IMPORT-READINESS-REVIEW.md for the bounded evidence and unresolved review criteria."
   }
 }

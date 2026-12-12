@@ -88,3 +88,5 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - [Standalone-Helper-Importclosure (Deutsch)](HELPER-IMPORT-CLOSURE.md) / [English](../HELPER-IMPORT-CLOSURE.md)
 
 - [Preview-Regression (Deutsch)](PREVIEW-REGRESSION.md) / [English](../PREVIEW-REGRESSION.md)
+
+- [Importbereitschaft und Prüfstand (Deutsch)](IMPORT-READINESS-REVIEW.md) / [English](../IMPORT-READINESS-REVIEW.md)

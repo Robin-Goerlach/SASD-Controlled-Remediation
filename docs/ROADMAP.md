@@ -284,3 +284,7 @@ playbooks may be developed independently.
 ## 2026-12-12 — import validation increment
 
 See [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) for the observed green CI and additional standalone/helper and wheel resource checks. Keep PR #1 draft pending the remaining manifest review, including symbol/dynamic/native resource coverage, omitted-test mapping, X05/X06 and X11. The owner requested the first merge; do not treat that request as evidence that open technical gates passed. No native release or target contact. The historical archive source trees remain frozen.
+
+## Current import review evidence
+
+See [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) for the updated 339-test CI, restored preview and installed contracts, explicit symbol audit, resource/content inventory and remaining X01–X12 dispositions. Final manifest/owner review remains open. PR #1 stays draft.
