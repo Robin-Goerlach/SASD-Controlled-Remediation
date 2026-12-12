@@ -14,6 +14,7 @@ configuration into it.
    [extraction plan](docs/EXTRACTION-PLAN.md) and [roadmap](docs/ROADMAP.md).
    Once present, also read the reviewed manifest, provenance, import
    report, current status and applicable scenario release-gate documents.
+   For missing upstream files, use the independent pinned SCR archive documented in [PROVENANCE.md](docs/PROVENANCE.md); never merge the archive or execute historical helpers.
    Read [historical completeness review](docs/HISTORY-REVIEW-0.30.md) and its reference inventory before implementing a feature; search existing code/tests and pinned upstream before reimplementing any contract.
 3. Identify the active milestone and the smallest independently testable
    work package. Inspect existing implementation and CI before changing
