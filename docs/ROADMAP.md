@@ -301,3 +301,7 @@ CI 49023460311 passed 360 regressions and installed transport preview. Added int
 ## M3.2/M3.3 — strict local result consumer
 
 CI 49024284756 passed 367 regressions and installed offline H05 evidence. Added strict v1 local decoder, CLI output validation, explicit 15-state contract and fail-closed missing-output handling. See [M3-LOCAL-RESULT-CONTRACT](M3-LOCAL-RESULT-CONTRACT.md). Live target acceptance remains blocked; new CI must be observed. Next M3.4 exact Bookworm profile and operator handoff.
+
+## M3.4 — H05 Bookworm lab review artifact
+
+CI 49024733622 passed 374 regressions and installed result contract. Added deterministic unprivileged review ZIP and proposed amd64/ext4 profile, exact artifact/authority boundaries and operator acceptance handoff; see [M3-H05-BOOKWORM-LAB](M3-H05-BOOKWORM-LAB.md). No actual install, lab target, native check or release. New CI must be observed.

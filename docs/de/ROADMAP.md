@@ -238,3 +238,7 @@ CI 49023460311 mit 360 Regressionen und installierter Transportvorschau bestande
 ## M3.2/M3.3 — strikter lokaler Ergebnisvertrag
 
 CI 49024284756 mit 367 Regressionen und installierter Offline-H05-Berichtsprüfung bestanden. Strikter lokaler v1-Decoder, CLI-Ausgabeprüfung, expliziter 15-Zustandsvertrag, fehlende Ausgabe verweigert; siehe [M3-LOCAL-RESULT-CONTRACT](M3-LOCAL-RESULT-CONTRACT.md). Reale Zielabnahme bleibt gesperrt; neue CI beobachten. Nächste Arbeit M3.4 exaktes Bookworm-Profil und Betreiberübergabe.
+
+## M3.4 — H05-Bookworm-Laborprüfarchiv
+
+CI 49024733622 mit 374 Regressionstests und installiertem Ergebnisvertrag bestanden. Deterministisches unprivilegiertes Prüfarchiv, vorgeschlagenes amd64/ext4-Profil, Artefakt-/Autoritätsgrenzen und Betreiberabnahmeübergabe ergänzt; siehe [M3-H05-BOOKWORM-LAB](M3-H05-BOOKWORM-LAB.md). Keine reale Installation, Laborzielprüfung, native Prüfung oder Release. Neue CI beobachten.

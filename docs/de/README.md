@@ -103,3 +103,5 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - [M3 H05 Offline-Berichtsprüfung](M3-H05-OFFLINE-EVIDENCE.md) / [English](../M3-H05-OFFLINE-EVIDENCE.md)
 
 - [M3 lokaler Ergebnisvertrag](M3-LOCAL-RESULT-CONTRACT.md) / [English](../M3-LOCAL-RESULT-CONTRACT.md)
+
+- [M3 H05 Bookworm-Laborprofil und Prüfarchiv](M3-H05-BOOKWORM-LAB.md) / [English](../M3-H05-BOOKWORM-LAB.md)

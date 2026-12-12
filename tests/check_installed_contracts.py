@@ -57,7 +57,7 @@ def cli(builder, args):
 
 def installed():
     from sasd_admin import (inventory, playbookctl, verifyctl, cli_common, remote,
-                            scr_preview, maintenance_policy, host_pin, scr_h05_evidence, apt_privileged, scr_result)
+                            scr_preview, maintenance_policy, host_pin, scr_h05_evidence, apt_privileged, scr_result, scr_h05_artifact)
     import sasd_admin
     location = Path(sasd_admin.__file__).resolve()
     require(Path(sys.prefix).resolve() in location.parents, "Not using installed wheel")
@@ -217,6 +217,18 @@ def installed():
             and inspected["verification_passed"] is None
             and inspected["approval_granted"] is False,
             "Installed offline H05 evidence contract failed")
+    with no_external_io():
+        first = scr_h05_artifact.build(ROOT)
+        require(first == scr_h05_artifact.build(ROOT), "Installed artifact not reproducible")
+        import zipfile
+        with zipfile.ZipFile(io.BytesIO(first)) as archive:
+            require(archive.namelist() == ["LICENSE", "apt-cache-check", "manifest.json"],
+                    "Unexpected lab artifact contents")
+            manifest = json.loads(archive.read("manifest.json"))
+            require(archive.read("apt-cache-check") == (ROOT / "src/sasd_admin/apt_target.py").read_bytes()
+                    and manifest["native_accepted"] is False and manifest["apply_enabled"] is False
+                    and manifest["release_approved"] is False, "Lab artifact contract changed")
+    print("Installed SCR deterministic H05 review artifact passed.")
     print("Installed SCR strict local result decoding and forged approval rejection passed.")
     print("Installed SCR offline H05 evidence inspection passed.")
     print("Installed SCR pinned transport preparation and default denial passed.")
