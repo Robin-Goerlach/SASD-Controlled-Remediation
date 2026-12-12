@@ -285,3 +285,7 @@ See [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) for the updated 339
 ## M3.1/M3.2 — first local H05 increment
 
 PR #1 merged as `b1a3979549074fbd6df889c1f9753dc13943a986`; [main CI 49016642881](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49016642881) passed. Archive remains unchanged. First candidate H05 Bookworm, local preview only; see [M3-H05-LOCAL-PREVIEW](M3-H05-LOCAL-PREVIEW.md). New branch feature/m3-h05-local-preview. FR-01/03/04/18 initial versioned request/result implemented; no policy/target/native authorization. CI of this increment must be observed. M3 real target acceptance and all M4 gates remain open.
+
+## M3.3 — local controller policy eligibility
+
+[Local preview CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) passed (345 tests). Added explicit local policy mode, exact requested/administrative thresholds, revalidation and eight negative/positive test methods. See [M3-H05-LOCAL-POLICY](M3-H05-LOCAL-POLICY.md). No target policy/identity evidence or dispatch; actual target acceptance blocked. New CI must be observed.

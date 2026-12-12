@@ -1,0 +1,18 @@
+# M3 H05 — local controller policy eligibility
+
+Baseline: `22b49e0461ad6dd176b494f85287b5fb41dc365a`, [CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) passed 345 regressions and isolated installed preview. This increment implements part of FR-05 / M3.3, retaining FR-01/03/04/18 and SEC-01/03. It is not target identity verification, target policy evaluation, positive observation or authorization.
+
+The existing preview without flags continues to read only local inventory and catalog. Explicit `--check-policy` switches to execution_mode=local-policy-check. It reuses the inherited fixed, root-owned controller policy reader (/etc/sasd-ansible/maintenance-policy.json), strict parser and exact host/account/port/operation/UID/digest/time evaluator. No policy path override, writer, provisioning or default grant. Controller must have equal non-root real and effective UID. Request thresholds must **exactly match** the controller grant; neither broader nor narrower request is silently substituted. This conservative initial contract avoids increasing cleanup goals and avoids inventing a policy intersection semantics for untrusted requests. Independent target constraint intersection remains a later, separately reviewed boundary.
+
+After a match, re-read catalog, inventory and policy; compare context, policy bytes/digest, grants, controller UID and evaluate again using current UTC. Any change, expiry or unavailable reread denies. This is only local snapshot eligibility; no atomic claim over concurrent changes after return, no reusable authorization token, no host key verification. No target contacted, native process, lock, sudo or real mutation. The result retains all negative dispatch/approval/verification flags, adds policy_valid, policy_matched and request_constraints_match (null when not evaluated). policy_checked=true means the initial trusted policy was parsed and evaluated, not that a grant exists; on revalidation failure policy_matched=false and request_constraints_match=null. No grant content, policy digest, raw errors, approval reference, key, resolved SSH address/account or effective target constraints are emitted. Fixed reasons: invalid_request, local_prerequisite_rejected, local_io_error, controller_identity_rejected, controller_policy_rejected, controller_policy_unavailable, no_current_matching_grant, request_constraints_mismatch, local_context_changed, local_policy_eligibility_only. Exit 0 planned only; 3 denied; 5 unavailable local I/O. No native apply.
+
+With a separately provisioned administrator policy, explicit local evaluation is:
+
+```sh
+python -m sasd_admin.scr_preview --source-root /absolute/reviewed/checkout \
+    --inventory /absolute/private/hosts.yml --check-policy < examples/scr-preview-request.example.json
+```
+
+The example is synthetic; it does not provision any authority. Without a trusted policy, the command refuses. Eight new test methods use synthetic grants, mocked fixed policy reads and clocks; include mismatched UID/identity/thresholds, missing/invalid/stale grants, revocation/expiry/inventory change before return, privacy and CLI contract. Default preview tests unchanged. CI must be observed before claiming success. No imported file, helper, manifest or archive altered.
+
+Next: isolated installed policy-check contract with synthetic reader, strict result decoding and a separately reviewed H05 Bookworm profile; actual target contact still requires explicit target and operation approval, snapshot and console.

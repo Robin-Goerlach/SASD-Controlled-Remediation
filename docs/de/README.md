@@ -95,3 +95,5 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - [Abschließende technische Entwicklungsbaseline](DEVELOPMENT-BASELINE-REVIEW.md) / [English](../DEVELOPMENT-BASELINE-REVIEW.md)
 
 - [M3 H05 lokale Vorschau](M3-H05-LOCAL-PREVIEW.md) / [English](../M3-H05-LOCAL-PREVIEW.md)
+
+- [M3 H05 lokale Controller-Richtlinieneignung](M3-H05-LOCAL-POLICY.md) / [English](../M3-H05-LOCAL-POLICY.md)

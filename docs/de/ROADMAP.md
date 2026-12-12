@@ -222,3 +222,7 @@ Siehe [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) für aktualisiert
 ## M3.1/M3.2 — erstes lokales H05-Inkrement
 
 PR #1 gemergt als `b1a3979549074fbd6df889c1f9753dc13943a986`; [main-CI 49016642881](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49016642881) bestanden. Archiv unverändert. Erster Kandidat H05 Bookworm, ausschließlich lokale Vorschau; siehe [M3-H05-LOCAL-PREVIEW](M3-H05-LOCAL-PREVIEW.md). Neuer Branch feature/m3-h05-local-preview. FR-01/03/04/18 initialer versionierter Request/Result implementiert, keine Richtlinien-/Ziel-/native Genehmigung. CI des Inkrements beobachten. Reale M3-Zielabnahme und alle M4-Schranken offen.
+
+## M3.3 — lokale Controller-Richtlinieneignung
+
+[Lokale Preview-CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) bestanden (345 Tests). Expliziter lokaler Richtlinienmodus, exakte beantragte/administrative Schwellen, Revalidierung und acht Positiv-/Negativtestmethoden ergänzt. Siehe [M3-H05-LOCAL-POLICY](M3-H05-LOCAL-POLICY.md). Kein Zielrichtlinien-/Identitätsnachweis oder Dispatch; reale Zielabnahme gesperrt. Neue CI beobachten.

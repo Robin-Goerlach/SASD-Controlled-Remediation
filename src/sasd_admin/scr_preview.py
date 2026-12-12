@@ -1,12 +1,15 @@
 """SCR H05 local preview, version 1 (FR-01/03/04/18).
 
-Only validate an explicit request against the local inventory and reviewed
-source-root catalog. No policy read, target contact, native dispatch or
-authorization. Requested thresholds are not effective policy constraints.
+Validate an explicit request against the local inventory and reviewed
+source-root catalog; optionally evaluate the fixed controller policy.
+No target contact, native dispatch or authorization. Requested thresholds
+are not effective target policy constraints.
 """
 import argparse
 from dataclasses import dataclass
+from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
 import sys
 import uuid
@@ -93,56 +96,141 @@ def result_template():
     }
 
 
-def preview(raw, *, source_root, inventory_path):
-    """Return a versioned result; reuse existing trusted local readers.
+def local_context(request, source_root, inventory_path):
+    """Reuse the inherited readers; return private context, never a grant."""
+    root, path = Path(source_root), Path(inventory_path)
+    inventory.require(root.is_absolute() and path.is_absolute()
+                      and path.suffix in {".yml", ".yaml"},
+                      "Explicit absolute source root and inventory file required.")
+    catalog, _ = playbook_catalog.load(root)
+    row = playbook_catalog.exact(catalog, OPERATION)
+    inventory.require(row["kind"] == "maintain"
+                      and row["execution_enabled"] is False
+                      and row["target_group"] == "sasd_targets",
+                      "Unsupported local maintenance contract.")
+    target = remote.select_target(path, request.target, required_group="sasd_targets")
+    return catalog, row, target
+
+
+def controller_uid():
+    """Only a non-root controller with identical real/effective UID."""
+    real, effective = os.getuid(), os.geteuid()
+    return real if real == effective and real > 0 else None
+
+
+def utc_now():
+    return datetime.now(timezone.utc)
+
+
+def policy_result(result, request, context, source_root, inventory_path):
+    """Evaluate the fixed administrator policy; never emit private grant data.
+
+    This is snapshot eligibility, not permission to dispatch. Re-read local
+    context and policy before returning a positive result, including expiry.
+    No authorization is valid across a later call solely because this passed.
+    """
+    catalog, row, target = context
+    uid = controller_uid()
+    if uid is None:
+        return dict(result, status="denied", exit_code=3,
+                    reason="controller_identity_rejected")
+
+    try:
+        grants, digest = maintenance_policy.load(catalog)
+        evaluated = maintenance_policy.evaluate(grants, digest, target, row, uid, utc_now())
+    except inventory.InventoryError:
+        return dict(result, status="denied", exit_code=3, reason="controller_policy_rejected")
+    except OSError:
+        return dict(result, status="error", exit_code=5, reason="controller_policy_unavailable")
+
+    # Publish only fixed booleans and fixed reasons; never expose keys,
+    # approval references, addresses, users or policy contents/digests.
+    result = dict(result, policy_checked=True, policy_valid=True,
+                  policy_matched=evaluated["policy_matched"])
+    if evaluated["policy_matched"] is not True:
+        return dict(result, status="denied", exit_code=3, reason="no_current_matching_grant")
+
+    # Exact request/grant match is deliberately conservative. In particular
+    # a higher minimum may require more cleanup, not merely tighter safety.
+    # Do not silently substitute either threshold or intersect a request
+    # with a grant. Independent target constraints are a separate later gate.
+    if evaluated["constraints"] != request.requested_constraints():
+        return dict(result, status="denied", exit_code=3,
+                    request_constraints_match=False, reason="request_constraints_mismatch")
+
+    try:
+        fresh = local_context(request, source_root, inventory_path)
+        fresh_catalog, fresh_row, fresh_target = fresh
+        fresh_grants, fresh_digest = maintenance_policy.load(fresh_catalog)
+        fresh_uid = controller_uid()
+        if fresh != context or fresh_uid != uid or fresh_digest != digest or fresh_grants != grants:
+            return dict(result, status="denied", exit_code=3, policy_matched=False,
+                        reason="local_context_changed")
+        fresh_evaluation = maintenance_policy.evaluate(
+            fresh_grants, fresh_digest, fresh_target, fresh_row, fresh_uid, utc_now())
+        if fresh_evaluation != evaluated:
+            return dict(result, status="denied", exit_code=3, policy_matched=False,
+                        reason="local_context_changed")
+    except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError, OSError):
+        return dict(result, status="denied", exit_code=3, policy_matched=False,
+                    reason="local_context_changed")
+
+    return dict(result, status="planned", exit_code=0, request_constraints_match=True,
+                reason="local_policy_eligibility_only")
+
+
+def preview(raw, *, source_root, inventory_path, check_policy=False):
+    """Return local validation, optionally local controller-policy eligibility.
 
     Explicit paths are selected by the local operator, never from the
     request. The catalog hash is snapshot identity, not proof of trust.
     Do not expose resolved addresses, users or raw exceptions.
     """
     result = result_template()
+    if check_policy:
+        result.update(execution_mode="local-policy-check", policy_valid=None,
+                      policy_matched=None, request_constraints_match=None)
     try:
         request = parse_request(raw)
     except RequestError:
         return dict(result, status="denied", exit_code=3, reason="invalid_request")
 
     try:
-        root, path = Path(source_root), Path(inventory_path)
-        inventory.require(root.is_absolute() and path.is_absolute()
-                          and path.suffix in {".yml", ".yaml"},
-                          "Explicit absolute source root and inventory file required.")
-        catalog, _ = playbook_catalog.load(root)
-        row = playbook_catalog.exact(catalog, OPERATION)
-        inventory.require(row["kind"] == "maintain"
-                          and row["execution_enabled"] is False
-                          and row["target_group"] == "sasd_targets",
-                          "Unsupported local maintenance contract.")
-        remote.select_target(path, request.target, required_group="sasd_targets")
+        context = local_context(request, source_root, inventory_path)
+        catalog, row, _ = context
     except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError):
         return dict(result, status="denied", exit_code=3,
                     reason="local_prerequisite_rejected")
     except OSError:
         return dict(result, status="error", exit_code=5, reason="local_io_error")
 
-    return dict(result, status="planned", exit_code=0,
-                reason="local_validation_only", operation=OPERATION,
-                target=request.target, requested_constraints=request.requested_constraints(),
-                catalog_sha256=catalog["catalog_sha256"], playbook_sha256=row["sha256"],
-                local_validation_passed=True)
+    result = dict(result, status="planned", exit_code=0,
+                  reason="local_validation_only", operation=OPERATION,
+                  target=request.target, requested_constraints=request.requested_constraints(),
+                  catalog_sha256=catalog["catalog_sha256"], playbook_sha256=row["sha256"],
+                  local_validation_passed=True)
+    if check_policy:
+        return policy_result(result, request, context, source_root, inventory_path)
+    return result
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("--source-root", required=True)
     parser.add_argument("--inventory", required=True)
+    parser.add_argument("--check-policy", action="store_true",
+                        help="Evaluate fixed local controller policy; never dispatch.")
     options = parser.parse_args(argv)
     try:
         raw = sys.stdin.buffer.read(MAX_REQUEST_BYTES + 1)
     except OSError:
         result = dict(result_template(), status="error", exit_code=5, reason="local_io_error")
+        if options.check_policy:
+            result.update(execution_mode="local-policy-check", policy_valid=None,
+                          policy_matched=None, request_constraints_match=None)
     else:
         result = preview(raw, source_root=options.source_root,
-                         inventory_path=options.inventory)
+                         inventory_path=options.inventory, check_policy=options.check_policy)
     print(json.dumps(result, ensure_ascii=True, sort_keys=True, allow_nan=False))
     return result["exit_code"]
 
