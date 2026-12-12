@@ -160,6 +160,22 @@ def installed():
                 require("SYNTHETIC-CI" not in json.dumps(checked)
                         and grant["ssh_host_ed25519"] not in json.dumps(checked),
                         "Private policy metadata exposed")
+                with patch.object(maintenance_policy, "read_policy", return_value=policy_bytes(grants)):
+                    prepared = scr_preview.preview(raw, source_root=ROOT, inventory_path=path,
+                                                   check_policy=True, prepare_transport=True)
+                require(prepared["exit_code"] == expected
+                        and prepared["transport_prepared"] is (True if grants else None)
+                        and prepared["host_key_verified"] is False
+                        and prepared["target_contacted"] is False
+                        and prepared["dispatch_attempted"] is False
+                        and prepared["approval_granted"] is False
+                        and prepared["execution_enabled"] is False
+                        and prepared["verification_passed"] is None,
+                        "Installed pinned transport preview failed")
+                require(grant["ssh_host_ed25519"] not in json.dumps(prepared)
+                        and "maintenance_known_hosts" not in json.dumps(prepared),
+                        "Private transport metadata exposed")
+    print("Installed SCR pinned transport preparation and default denial passed.")
     print("Installed SCR local policy match and default denial passed.")
     print("Installed SCR local preview passed.")
     print("Installed parser, local catalog, preview and no-entry-point contracts passed.")
