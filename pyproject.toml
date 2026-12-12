@@ -10,7 +10,9 @@ readme = "README.md"
 requires-python = ">=3.9"
 dependencies = ["PyYAML>=6,<7"]
 
-# Deliberately no installed CLI entry points: the inherited package namespace
-# and mixed controller are temporary compatibility assets, not a released API.
+# Exactly one SCR development entry; no inherited toolbox scripts.
+[project.scripts]
+scr = "sasd_admin.scr_cli:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]

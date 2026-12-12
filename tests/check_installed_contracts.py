@@ -15,6 +15,7 @@ import json
 from pathlib import Path
 import sys
 import sysconfig
+import subprocess
 import tempfile
 import tomllib
 from unittest.mock import patch
@@ -62,8 +63,21 @@ def installed():
     location = Path(sasd_admin.__file__).resolve()
     require(Path(sys.prefix).resolve() in location.parents, "Not using installed wheel")
     require(ROOT not in location.parents, "Using source checkout instead of wheel")
-    require(not list(importlib.metadata.distribution(DIST).entry_points),
+    entries = [(e.group, e.name, e.value) for e in importlib.metadata.distribution(DIST).entry_points]
+    require(entries == [("console_scripts", "scr", "sasd_admin.scr_cli:main")],
             "Unexpected entry points")
+    script = Path(sysconfig.get_path("scripts")) / "scr"
+    require(script.is_file(), "Missing installed SCR command")
+    help_result = subprocess.run([str(script), "--help"], capture_output=True, text=True, timeout=10)
+    require(help_result.returncode == 0 and "transport-preview" in help_result.stdout
+            and "build-review-artifact" in help_result.stdout, "Installed SCR help failed")
+    denied = subprocess.run([str(script), "preview", "--source-root", str(ROOT),
+                             "--inventory", "/private/hosts.yml"], input=b"{}",
+                            capture_output=True, timeout=10)
+    require(denied.returncode == 3 and scr_result.decode(denied.stdout,
+            expected_exit_code=denied.returncode, expected_mode=scr_result.PREVIEW)["reason"] == "invalid_request",
+            "Installed SCR command contract failed")
+    print("Installed SCR command help and request denial passed.")
     verify_no_legacy_commands()
 
     # Parser introspection must not read inventory or resolve targets.
@@ -234,7 +248,7 @@ def installed():
     print("Installed SCR pinned transport preparation and default denial passed.")
     print("Installed SCR local policy match and default denial passed.")
     print("Installed SCR local preview passed.")
-    print("Installed parser, local catalog, preview and no-entry-point contracts passed.")
+    print("Installed parser, local catalog, preview and single-entry-point contracts passed.")
 
 
 def uninstalled():
@@ -247,7 +261,8 @@ def uninstalled():
     require(importlib.util.find_spec("sasd_admin") is None,
             "Package namespace remains after uninstall")
     verify_no_legacy_commands()
-    print("Uninstall removes the SCR distribution and package namespace.")
+    require(not (Path(sysconfig.get_path("scripts")) / "scr").exists(), "SCR command remains after uninstall")
+    print("Uninstall removes the SCR distribution, command and package namespace.")
 
 
 if __name__ == "__main__":

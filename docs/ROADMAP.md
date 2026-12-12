@@ -305,3 +305,7 @@ CI 49024284756 passed 367 regressions and installed offline H05 evidence. Added 
 ## M3.4 — H05 Bookworm lab review artifact
 
 CI 49024733622 passed 374 regressions and installed result contract. Added deterministic unprivileged review ZIP and proposed amd64/ext4 profile, exact artifact/authority boundaries and operator acceptance handoff; see [M3-H05-BOOKWORM-LAB](M3-H05-BOOKWORM-LAB.md). No actual install, lab target, native check or release. New CI must be observed.
+
+## M3.4 — single SCR local CLI
+
+CI 49028940204 passed. One new development console entry scr, four local-only subcommands, exact wheel entry metadata and installed command/uninstall tests. See [M3-SCR-CLI](M3-SCR-CLI.md). Prior zero-entry baseline superseded only for scr. New CI must be observed; no target acceptance. Next local prerequisite inspection.

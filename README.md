@@ -418,3 +418,7 @@ The software is provided as is, without warranty. The license does not constitut
 ---
 
 **Detect the fault. Establish administrative intent. Constrain the action. Verify the outcome. Preserve the evidence.**
+
+## Experimental local CLI
+
+The development branch now installs exactly one new command, `scr`. See [local CLI guide](docs/M3-SCR-CLI.md). No remote or apply command is exposed; historical toolbox CLI entries remain absent.

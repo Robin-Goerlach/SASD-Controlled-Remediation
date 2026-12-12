@@ -242,3 +242,7 @@ CI 49024284756 mit 367 Regressionen und installierter Offline-H05-Berichtsprüfu
 ## M3.4 — H05-Bookworm-Laborprüfarchiv
 
 CI 49024733622 mit 374 Regressionstests und installiertem Ergebnisvertrag bestanden. Deterministisches unprivilegiertes Prüfarchiv, vorgeschlagenes amd64/ext4-Profil, Artefakt-/Autoritätsgrenzen und Betreiberabnahmeübergabe ergänzt; siehe [M3-H05-BOOKWORM-LAB](M3-H05-BOOKWORM-LAB.md). Keine reale Installation, Laborzielprüfung, native Prüfung oder Release. Neue CI beobachten.
+
+## M3.4 — einheitlicher lokaler SCR-Einstieg
+
+CI 49028940204 bestanden. Ein neuer Entwicklungskonsoleneinstieg scr, vier rein lokale Unterbefehle, exakte Wheel-Metadaten und installierter Befehls-/Deinstallationstest; siehe [M3-SCR-CLI](M3-SCR-CLI.md). Null-Entry-Point-Baseline nur für scr abgelöst. Neue CI beobachten; keine Zielabnahme. Nächste Arbeit lokale Voraussetzungenprüfung.

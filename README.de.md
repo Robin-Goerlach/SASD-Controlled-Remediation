@@ -401,3 +401,7 @@ Die Software wird ohne Gewähr bereitgestellt. Die Lizenz ist keine Betriebsfrei
 ---
 
 **Störung erkennen. Administrative Absicht feststellen. Maßnahme begrenzen. Ergebnis verifizieren. Nachweise erhalten.**
+
+## Experimenteller lokaler Kommandozeileneinstieg
+
+Der Entwicklungsbranch installiert genau einen neuen Befehl, `scr`. Siehe [CLI-Leitfaden](docs/de/M3-SCR-CLI.md). Keine Remote-/Apply-Befehle; historische Toolbox-Kommandos bleiben ausgeschlossen.
