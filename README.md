@@ -12,6 +12,7 @@ The project is designed for system administrators, infrastructure engineers and 
 
 ## Table of contents
 
+- [Engineering documentation](#engineering-documentation)
 - [Motivation](#motivation)
 - [Project objectives](#project-objectives)
 - [Scope and project boundaries](#scope-and-project-boundaries)
@@ -29,6 +30,21 @@ The project is designed for system administrators, infrastructure engineers and 
 - [Contributing](#contributing)
 - [Related projects](#related-projects)
 - [License](#license)
+
+## Engineering documentation
+
+The following foundation documents define how SCR will be extracted, developed and accepted. They are design and work instructions, not evidence that the planned functionality is already implemented.
+
+| Document | Purpose |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) | Binding development scope, safety boundaries, testing and handoff instructions |
+| [Architecture](docs/ARCHITECTURE.md) | System boundaries, component responsibilities, lifecycle and inherited design |
+| [Requirements](docs/REQUIREMENTS.md) | Traceable functional, security and nonfunctional requirements with acceptance criteria |
+| [Extraction plan](docs/EXTRACTION-PLAN.md) | Pinned source, candidate inventory, manifest review, reproducible import and Codex handoff |
+| [Roadmap](docs/ROADMAP.md) | Milestones, concrete work packages, scenario gates, open decisions and handoff |
+| [Security policy](SECURITY.md) | Threat model, reporting, data handling, privilege and release policy |
+
+**Next engineering task:** M1 extraction analysis only. Produce and review the actual dependency/ownership manifest before importing any implementation. The original Ansible toolbox remains independent.
 
 ## Motivation
 
@@ -378,7 +394,7 @@ Contributions should be small, reviewable and tied to a concrete operational pro
 
 Keep code readable, dependencies justified, interfaces explicit and security-sensitive behavior documented. Preserve the distinction between an observation, an eligibility decision, authorization and verified outcome. Do not weaken existing release gates to demonstrate an action.
 
-Report ordinary defects and feature proposals through [GitHub Issues](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/issues). Do not publish credentials, private inventory, raw sensitive diagnostics or live incident evidence. For security-sensitive defects, contact the maintainer privately before publishing exploit details; a dedicated disclosure process is to be established.
+Report ordinary defects and feature proposals through [GitHub Issues](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/issues). Do not publish credentials, private inventory, raw sensitive diagnostics or live incident evidence. For security-sensitive defects, follow [SECURITY.md](SECURITY.md) and contact the maintainer privately before publishing exploit details; a dedicated disclosure contact remains to be established.
 
 ## Related projects
 
