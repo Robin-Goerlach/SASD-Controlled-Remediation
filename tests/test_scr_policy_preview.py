@@ -149,7 +149,8 @@ class PolicyPreviewTests(unittest.TestCase):
     def test_revocation_or_expiry_during_revalidation(self):
         for reads, times in (([self.raw(), self.raw([])], [NOW, NOW]),
                              ([self.raw(), self.raw()], [NOW, EXPIRED]),
-                             ([self.raw(), OSError("private-error")], [NOW, NOW])):
+                             ([self.raw(), OSError("private-error")], [NOW, NOW]),
+                             ([self.raw(), RecursionError("private-error")], [NOW, NOW])):
             result, calls = self.call(reads=reads, times=times)
             self.assertEqual(calls, 2)
             self.assertEqual(result["reason"], "local_context_changed")

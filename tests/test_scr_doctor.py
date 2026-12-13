@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from sasd_admin import scr_doctor as doctor, scr_cli, scr_h05_artifact, maintenance_policy, inventory, remote
 
 ROOT = Path(__file__).resolve().parents[1]
+READ_VERSION = doctor.installed_version
 
 
 class DoctorTests(unittest.TestCase):
@@ -42,6 +43,13 @@ class DoctorTests(unittest.TestCase):
         self.assertEqual(result["target_readiness"], "not_checked")
         self.assertNotIn("/private/tool", json.dumps(result))
         return result
+
+    def test_invalid_metadata_is_not_a_traceback(self):
+        for error in (OSError("private"), ValueError("private"), TypeError("private")):
+            with patch.object(doctor.metadata, "version", side_effect=error):
+                self.assertIsNone(READ_VERSION("PyYAML"))
+        with patch.object(doctor.metadata, "version", return_value="private/path"):
+            self.assertIsNone(READ_VERSION("PyYAML"))
 
     def test_default_no_policy_or_checkout_read(self):
         result = self.safe(doctor.inspect())

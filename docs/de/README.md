@@ -109,3 +109,5 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - [M3 SCR-Kommandozeileneinstieg](M3-SCR-CLI.md) / [English](../M3-SCR-CLI.md)
 
 - [M3 SCR Doctor](M3-SCR-DOCTOR.md) / [English](../M3-SCR-DOCTOR.md)
+
+- [M3 Review lokaler Kandidat](M3-LOCAL-CANDIDATE-REVIEW.md) / [English](../M3-LOCAL-CANDIDATE-REVIEW.md)

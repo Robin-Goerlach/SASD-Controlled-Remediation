@@ -163,7 +163,7 @@ def policy_result(result, request, context, source_root, inventory_path, prepare
         try:
             scr_transport_preview.prepare(target, evaluated)
         except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError,
-                KeyError, configparser.Error):
+                KeyError, configparser.Error, RecursionError):
             return dict(result, status="denied", exit_code=3, transport_prepared=False,
                         reason="local_transport_rejected")
         except OSError:
@@ -183,7 +183,7 @@ def policy_result(result, request, context, source_root, inventory_path, prepare
         if fresh_evaluation != evaluated:
             return dict(result, status="denied", exit_code=3, policy_matched=False,
                         reason="local_context_changed")
-    except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError, OSError):
+    except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError, OSError, RecursionError):
         return dict(result, status="denied", exit_code=3, policy_matched=False,
                     reason="local_context_changed")
 
@@ -217,7 +217,7 @@ def preview(raw, *, source_root, inventory_path, check_policy=False, prepare_tra
     try:
         context = local_context(request, source_root, inventory_path)
         catalog, row, _ = context
-    except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError):
+    except (inventory.InventoryError, remote.RemoteError, ValueError, TypeError, RecursionError):
         return dict(result, status="denied", exit_code=3,
                     reason="local_prerequisite_rejected")
     except OSError:

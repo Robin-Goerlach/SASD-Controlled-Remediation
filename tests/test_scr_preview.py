@@ -73,6 +73,14 @@ class PreviewTests(unittest.TestCase):
         self.assertNotIn("192.0.2.", json.dumps(result))
         return result
 
+    def test_recursive_local_prerequisite_fails_closed(self):
+        with patch.object(scr_preview, "local_context",
+                          side_effect=RecursionError("private-error")):
+            result = self.call(request())
+        self.assertEqual(result["reason"], "local_prerequisite_rejected")
+        self.assertEqual(result["exit_code"], 3)
+        self.assertNotIn("private-error", json.dumps(result))
+
     def test_valid_local_request(self):
         result = self.call(request())
         self.assertEqual((result["status"], result["exit_code"]), ("planned", 0))

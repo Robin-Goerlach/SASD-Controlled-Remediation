@@ -48,7 +48,7 @@ Die folgenden Grundlagendokumente legen fest, wie SCR extrahiert, entwickelt und
 | [Roadmap](docs/ROADMAP.md) | Meilensteine, konkrete Arbeitspakete, Szenariofreigaben, offene Entscheidungen und Übergabe |
 | [Sicherheitsrichtlinie](SECURITY.md) | Bedrohungsmodell, Meldungen, Datenverarbeitung, Berechtigungs- und Freigaberegeln |
 
-**Nächste Entwicklungsaufgabe:** Nach verifiziertem ersten Merge das kleinste lokale/Check-only-MVP H05 unter Bookworm auf neuem fokussiertem Branch entwickeln. Keine native Aktion oder privilegierte Installation. Die ursprüngliche Ansible Toolbox bleibt unabhängig.
+**Aktuelle Entwicklungsaufgabe:** Experimentellen lokalen H05-Controller für Review konsolidieren; anschließend separat genehmigte Bookworm-Laborprüfung vorbereiten. Siehe [M3-Kandidatenreview](docs/de/M3-LOCAL-CANDIDATE-REVIEW.md). Keine native Aktion oder privilegierte Installation. Die ursprüngliche Ansible Toolbox bleibt unabhängig.
 
 Zum Übersetzungsumfang siehe [deutsche Dokumentation](docs/de/README.md).
 
@@ -362,7 +362,7 @@ Jeder Abnahmedatensatz nennt exakten Commit, Umgebung, Operationsprofil, erwarte
 
 ## Einstieg
 
-Der Importbranch enthält den ausgewählten Quellprototyp mit bestandener erster unabhängiger Regressions- und Paketierungs-CI. Siehe [Importbericht](docs/IMPORT-REPORT.md) und [Herkunft](docs/PROVENANCE.md). Es gibt noch keinen unterstützten SCR-Installationsbefehl, keine öffentliche CLI und keine produktive Bereitstellungsanleitung.
+Die geprüfte Importbaseline liegt auf main; dieser M3-Kandidat ergänzt genau einen experimentellen lokalen Befehl `scr`. Siehe [Importbericht](docs/IMPORT-REPORT.md), [Herkunft](docs/PROVENANCE.md) und [CLI-Leitfaden](docs/de/M3-SCR-CLI.md). Keine freigegebene Produktivinstallation oder Remote-/Apply-Kommandos.
 
 Für die Mitwirkung kann das Repository lesend bezogen werden:
 
@@ -371,7 +371,9 @@ git clone https://github.com/Robin-Goerlach/SASD-Controlled-Remediation.git
 cd SASD-Controlled-Remediation
 ~~~
 
-Vor Codeänderungen sind README, [Lizenz](LICENSE) und fixierte Upstream-Dokumentation zu prüfen. Der erste unabhängige Test-/Paketierungslauf bestand (337 Unit-Tests, 31 Katalog-/YAML-Prüfungen). Die endgültige Manifestprüfung, vollständige Abhängigkeitsclosure und restliche Helper-Kompatibilitätsprüfung sind offen. Die spätere Byte-Paritätsprüfung ist im Importbericht dokumentiert.
+Für lokale Entwicklung geprüfte Kandidatenrevision auswählen, Wheel in separater nichtprivilegierter virtueller Umgebung bauen/installieren (deklarierte Python-Untergrenze 3.9; CI-Referenz 3.12). Geprüften Checkout für Katalog/Helper-Ressourcen behalten. Einstieg: `scr --help` und `scr doctor --source-root /absolute/reviewed/checkout`. Grenzen siehe [Doctor](docs/de/M3-SCR-DOCTOR.md).
+
+Vor Codeänderungen README, [Lizenz](LICENSE) und fixierte Upstream-Dokumentation prüfen. Die geprüfte Entwicklungsbaseline bestand 339 Regressionstests, 31 Katalog-/YAML-Prüfungen, Artefaktparität, 75 unprivilegierte Verweigerungsfälle und isolierte Paketprüfungen. Siehe [Baseline-Review](docs/DEVELOPMENT-BASELINE-REVIEW.md) für genaue Grenzen.
 
 Keine privilegierten Helper aus beschreibbarem Checkout installieren, weitreichende sudo-Rechte gewähren oder experimentellen Wiederherstellungscode auf Produktivsystemen ausführen. Jede zukünftige Zielinstallation und Änderung benötigt operationsspezifische dokumentierte Abnahme und Autorisierung.
 

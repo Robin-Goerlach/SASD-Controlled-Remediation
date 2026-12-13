@@ -313,3 +313,7 @@ CI 49028940204 passed. One new development console entry scr, four local-only su
 ## M3.4 — local prerequisite inspection
 
 CI 49029531602 passed 388 regressions and installed CLI. Added scr doctor, optional H05 resource and fixed-policy inspection, no executable invocation or target readiness claim. See [M3-SCR-DOCTOR](M3-SCR-DOCTOR.md). New CI must be observed; next branch consolidation and review.
+
+## M3.4 — local candidate review
+
+CI 49081999977 passed 394 regressions and installed doctor. Reviewed exact 12-commit delta against main, reconciled README, hardened recursive/metadata errors, added negative tests. See [M3-LOCAL-CANDIDATE-REVIEW](M3-LOCAL-CANDIDATE-REVIEW.md). New CI must be observed before owner-authorized merge; native lab gates remain open.

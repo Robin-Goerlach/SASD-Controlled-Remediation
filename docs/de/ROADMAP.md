@@ -250,3 +250,7 @@ CI 49028940204 bestanden. Ein neuer Entwicklungskonsoleneinstieg scr, vier rein 
 ## M3.4 — lokale Voraussetzungenprüfung
 
 CI 49029531602 mit 388 Regressionstests und installierter CLI bestanden. scr doctor mit optionaler H05-Ressourcen-/fester Richtlinienprüfung ohne Programmstart oder Zielbereitschaftsbehauptung ergänzt; siehe [M3-SCR-DOCTOR](M3-SCR-DOCTOR.md). Neue CI beobachten; danach Branch konsolidieren und prüfen.
+
+## M3.4 — Review lokaler Kandidat
+
+CI 49081999977 mit 394 Regressionen und installiertem Doctor bestanden. 12-Commit-Differenz zu main geprüft, README abgeglichen, rekursive/Metadatenfehler abgesichert und Negativtests ergänzt. Siehe [M3-LOCAL-CANDIDATE-REVIEW](M3-LOCAL-CANDIDATE-REVIEW.md). Neue CI vor Eigentümerfreigabe zum Merge prüfen; native Laborgates offen.

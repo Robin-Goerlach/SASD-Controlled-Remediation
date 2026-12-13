@@ -21,7 +21,7 @@ def installed_version(name):
     """Bound and sanitize package metadata; do not import the dependency."""
     try:
         value = metadata.version(name)
-    except metadata.PackageNotFoundError:
+    except (metadata.PackageNotFoundError, OSError, ValueError, TypeError, UnicodeError):
         return None
     return value if isinstance(value, str) and VERSION_PATTERN.fullmatch(value) else None
 
@@ -38,7 +38,7 @@ def inspect(*, source_root=None, check_policy=False):
     record("controller_os", "ok" if linux else "blocked",
            "Use a reviewed Linux controller.")
     record("python", "ok" if python_ok else "blocked",
-           "Declared minimum Python 3.9; CI reference Python 3.12, other versions not accepted by this check.",
+           "Declared minimum Python 3.9; CI reference Python 3.12, this check does not establish support for other versions.",
            version=".".join(str(v) for v in sys.version_info[:3]))
     identity = linux and os.getuid() == os.geteuid() and os.getuid() > 0
     record("controller_identity", "ok" if identity else "blocked",
