@@ -4,6 +4,7 @@ No dispatch or public CLI. A confirmation is an explicit operator intent
 check, not authorization or proof of a disposable VM. Private snapshots
 must never be serialized or reused as a permission token.
 """
+import configparser
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -61,7 +62,7 @@ def _read(request, source_root, inventory_path, timeout):
         return _Snapshot(request, source_root, inventory_path, timeout,
                          context, uid, grants, digest, evaluated)
     except (inventory.InventoryError, remote.RemoteError, OSError, ValueError,
-            TypeError, KeyError, RecursionError):
+            TypeError, KeyError, RecursionError, configparser.Error):
         raise LabContextError("lab_context_rejected") from None
 
 

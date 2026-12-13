@@ -1,4 +1,5 @@
 """Internal M3.5 lab context, synthetic fixtures only; no native checks."""
+import configparser
 from contextlib import ExitStack
 from datetime import datetime, timezone
 import json
@@ -107,6 +108,14 @@ class LabContextTests(unittest.TestCase):
         self.uid.return_value = 1002
         with self.assertRaises(inventory.InventoryError):
             snap.revalidate()
+
+    def test_transport_configuration_error_stops_before_revalidation(self):
+        with patch("sasd_admin.scr_transport_preview.prepare",
+                   side_effect=configparser.Error("private-path")), \
+             self.assertRaises(scr_lab_context.LabContextError) as exc:
+            self.prepare()
+        self.assertEqual(str(exc.exception), "lab_context_rejected")
+        self.assertEqual(self.reader.call_count, 1)
 
     def test_failure_after_transport_preparation_is_redacted(self):
         self.reader.side_effect = [self.policy(), RecursionError("private-message")]
