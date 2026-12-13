@@ -1,0 +1,18 @@
+# M3 H05 — lokale Controller-Richtlinieneignung
+
+Baseline: `22b49e0461ad6dd176b494f85287b5fb41dc365a`, [CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) mit 345 Regressionen und isolierter installierter Vorschau bestanden. Dieses Inkrement implementiert einen Teil von FR-05 / M3.3; FR-01/03/04/18 und SEC-01/03 bleiben erhalten. Keine Zielidentitätsprüfung, Zielrichtlinienprüfung, positive Beobachtung oder Autorisierung.
+
+Die bisherige Vorschau ohne Flag liest weiterhin nur lokales Inventory und Katalog. Explizites `--check-policy` aktiviert execution_mode=local-policy-check. Wiederverwendet werden der feste root-eigene Richtlinienleser (/etc/sasd-ansible/maintenance-policy.json), strikter Parser und exakte Host-/Konto-/Port-/Operations-/UID-/Digest-/Zeitprüfung. Kein alternativer Richtlinienpfad, Schreiber, Provisionierung oder Default-Grant. Controller muss gleiche nicht-root reale und effektive UID besitzen. Beantragte Schwellenwerte müssen **exakt mit dem Controller-Grant übereinstimmen**; weder weitere noch engere Werte still ersetzen. Konservativer erster Vertrag, um insbesondere Bereinigungsziele nicht zu erhöhen und keine Schnittmengensemantik für nicht vertrauenswürdige Aufträge zu erfinden. Unabhängige Schnittmenge der Zielrichtlinie bleibt später gesondert geprüft.
+
+Nach Treffer Katalog, Inventory und Richtlinie erneut lesen; Kontext, Richtlinienbytes/Digest, Grants, UID vergleichen und mit aktueller UTC erneut evaluieren. Änderung, Ablauf oder nicht möglicher erneuter Lesezugriff verweigert. Nur lokale Momentaufnahme, keine atomare Zusicherung gegen spätere Änderungen, kein wiederverwendbares Autorisierungstoken, keine Hostkey-Verifikation. Kein Zielkontakt, nativer Prozess, Lock, sudo oder Änderung. Ergebnis behält alle negativen Dispatch-/Genehmigungs-/Verifikationsflags; zusätzlich policy_valid, policy_matched und request_constraints_match (null wenn nicht geprüft). policy_checked=true bedeutet initial vertrauenswürdige Richtlinie gelesen und evaluiert, nicht vorhandene Berechtigung. Bei fehlgeschlagener Revalidierung policy_matched=false und request_constraints_match=null. Keine Grant-Inhalte, Richtliniendigest, Rohfehler, Freigabereferenz, Schlüssel, aufgelöste SSH-Adresse/Konto oder effektive Zielgrenzen ausgeben. Feste Reasons siehe englisches Dokument. Exit 0 planned, 3 denied, 5 lokale I/O nicht verfügbar. Kein natives Apply.
+
+Mit separat durch Administrator bereitgestellter Richtlinie:
+
+```sh
+python -m sasd_admin.scr_preview --source-root /absolute/reviewed/checkout \
+    --inventory /absolute/private/hosts.yml --check-policy < examples/scr-preview-request.example.json
+```
+
+Beispiel synthetisch, richtet keine Autorität ein. Ohne vertrauenswürdige Richtlinie verweigert der Befehl. Acht neue Testmethoden mit synthetischen Grants, gemockten festen Richtlinienreads/Uhren: falsche UID/Identität/Schwellen, fehlende/ungültige/abgelaufene Grants, Widerruf/Ablauf/Inventory-Änderung vor Rückgabe, Vertraulichkeit und CLI. Bisherige Preview-Tests unverändert. CI vor Erfolgsaussage beobachten. Kein importierter Quellcode, Helper, Manifest oder Archiv verändert.
+
+Nächste Arbeit: installierter Richtlinienprüfvertrag mit synthetischem Leser, strikter Ergebnisdecoder und gesondert geprüftes H05-Bookworm-Profil. Tatsächlicher Zielkontakt weiterhin nur mit expliziter Ziel-/Operationsgenehmigung, Snapshot und Konsole.

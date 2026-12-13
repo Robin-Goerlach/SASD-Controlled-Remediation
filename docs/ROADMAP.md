@@ -281,3 +281,39 @@ See [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) for the observed green 
 ## Historical import review evidence
 
 See [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) for the updated 339-test CI, restored preview and installed contracts, explicit symbol audit, resource/content inventory and remaining X01–X12 dispositions. At that historical review the manifest was still proposed; the final development baseline review supersedes this status.
+
+## M3.1/M3.2 — first local H05 increment
+
+PR #1 merged as `b1a3979549074fbd6df889c1f9753dc13943a986`; [main CI 49016642881](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49016642881) passed. Archive remains unchanged. First candidate H05 Bookworm, local preview only; see [M3-H05-LOCAL-PREVIEW](M3-H05-LOCAL-PREVIEW.md). New branch feature/m3-h05-local-preview. FR-01/03/04/18 initial versioned request/result implemented; no policy/target/native authorization. CI of this increment must be observed. M3 real target acceptance and all M4 gates remain open.
+
+## M3.3 — local controller policy eligibility
+
+[Local preview CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) passed (345 tests). Added explicit local policy mode, exact requested/administrative thresholds, revalidation and eight negative/positive test methods. See [M3-H05-LOCAL-POLICY](M3-H05-LOCAL-POLICY.md). No target policy/identity evidence or dispatch; actual target acceptance blocked. New CI must be observed.
+
+## M3.3 — local pinned transport preparation
+
+CI 49018582672 passed 353 tests and installed local policy contract. Explicit local transport preparation reuses the pinned builder, checks single-target configuration and discards temporary files before policy revalidation; see [M3-H05-TRANSPORT-PREVIEW](M3-H05-TRANSPORT-PREVIEW.md). Actual target identity and target policy remain unverified. New CI must be observed.
+
+## M3.3 — offline H05 report inspection
+
+CI 49023460311 passed 360 regressions and installed transport preview. Added internal offline target-report and separate baseline decoding, reusing inherited strict decoders without forwarding any live trust flags. See [M3-H05-OFFLINE-EVIDENCE](M3-H05-OFFLINE-EVIDENCE.md). No new CLI or native dispatch; live target policy/identity acceptance NOT RUN. New CI must be observed.
+
+## M3.2/M3.3 — strict local result consumer
+
+CI 49024284756 passed 367 regressions and installed offline H05 evidence. Added strict v1 local decoder, CLI output validation, explicit 15-state contract and fail-closed missing-output handling. See [M3-LOCAL-RESULT-CONTRACT](M3-LOCAL-RESULT-CONTRACT.md). Live target acceptance remains blocked; new CI must be observed. Next M3.4 exact Bookworm profile and operator handoff.
+
+## M3.4 — H05 Bookworm lab review artifact
+
+CI 49024733622 passed 374 regressions and installed result contract. Added deterministic unprivileged review ZIP and proposed amd64/ext4 profile, exact artifact/authority boundaries and operator acceptance handoff; see [M3-H05-BOOKWORM-LAB](M3-H05-BOOKWORM-LAB.md). No actual install, lab target, native check or release. New CI must be observed.
+
+## M3.4 — single SCR local CLI
+
+CI 49028940204 passed. One new development console entry scr, four local-only subcommands, exact wheel entry metadata and installed command/uninstall tests. See [M3-SCR-CLI](M3-SCR-CLI.md). Prior zero-entry baseline superseded only for scr. New CI must be observed; no target acceptance. Next local prerequisite inspection.
+
+## M3.4 — local prerequisite inspection
+
+CI 49029531602 passed 388 regressions and installed CLI. Added scr doctor, optional H05 resource and fixed-policy inspection, no executable invocation or target readiness claim. See [M3-SCR-DOCTOR](M3-SCR-DOCTOR.md). New CI must be observed; next branch consolidation and review.
+
+## M3.4 — local candidate review
+
+CI 49081999977 passed 394 regressions and installed doctor. Reviewed exact 12-commit delta against main, reconciled README, hardened recursive/metadata errors, added negative tests. See [M3-LOCAL-CANDIDATE-REVIEW](M3-LOCAL-CANDIDATE-REVIEW.md). New CI must be observed before owner-authorized merge; native lab gates remain open.

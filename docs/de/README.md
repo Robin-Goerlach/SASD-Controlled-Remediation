@@ -93,3 +93,21 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 
 - [Zuständigkeit der Abhängigkeiten](DEPENDENCY-OWNERSHIP.md) / [English](../DEPENDENCY-OWNERSHIP.md)
 - [Abschließende technische Entwicklungsbaseline](DEVELOPMENT-BASELINE-REVIEW.md) / [English](../DEVELOPMENT-BASELINE-REVIEW.md)
+
+- [M3 H05 lokale Vorschau](M3-H05-LOCAL-PREVIEW.md) / [English](../M3-H05-LOCAL-PREVIEW.md)
+
+- [M3 H05 lokale Controller-Richtlinieneignung](M3-H05-LOCAL-POLICY.md) / [English](../M3-H05-LOCAL-POLICY.md)
+
+- [M3 H05 lokale Transportvorschau](M3-H05-TRANSPORT-PREVIEW.md) / [English](../M3-H05-TRANSPORT-PREVIEW.md)
+
+- [M3 H05 Offline-Berichtsprüfung](M3-H05-OFFLINE-EVIDENCE.md) / [English](../M3-H05-OFFLINE-EVIDENCE.md)
+
+- [M3 lokaler Ergebnisvertrag](M3-LOCAL-RESULT-CONTRACT.md) / [English](../M3-LOCAL-RESULT-CONTRACT.md)
+
+- [M3 H05 Bookworm-Laborprofil und Prüfarchiv](M3-H05-BOOKWORM-LAB.md) / [English](../M3-H05-BOOKWORM-LAB.md)
+
+- [M3 SCR-Kommandozeileneinstieg](M3-SCR-CLI.md) / [English](../M3-SCR-CLI.md)
+
+- [M3 SCR Doctor](M3-SCR-DOCTOR.md) / [English](../M3-SCR-DOCTOR.md)
+
+- [M3 Review lokaler Kandidat](M3-LOCAL-CANDIDATE-REVIEW.md) / [English](../M3-LOCAL-CANDIDATE-REVIEW.md)

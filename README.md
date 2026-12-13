@@ -48,7 +48,7 @@ The following foundation documents define how SCR will be extracted, developed a
 | [Roadmap](docs/ROADMAP.md) | Milestones, concrete work packages, scenario gates, open decisions and handoff |
 | [Security policy](SECURITY.md) | Threat model, reporting, data handling, privilege and release policy |
 
-**Next engineering task:** after the verified first merge, implement the smallest H05 Bookworm local/check-only MVP on a new focused branch. No native action or privileged installation. The original Ansible toolbox remains independent.
+**Current engineering task:** consolidate the experimental H05 local controller for review, then prepare a separately authorized Bookworm lab check. See [M3 local review](docs/M3-LOCAL-CANDIDATE-REVIEW.md). No native action or privileged installation. The original Ansible toolbox remains independent.
 
 ## Motivation
 
@@ -379,7 +379,7 @@ Each acceptance record should identify the exact commit, environment, operation 
 
 ## Getting started
 
-The import branch contains the selected source prototype, with its initial independent regression and packaging CI passed. See [IMPORT-REPORT.md](docs/IMPORT-REPORT.md) and [PROVENANCE.md](docs/PROVENANCE.md). There is not yet a supported SCR installation command, public CLI or production deployment procedure.
+The reviewed import baseline is on main; this M3 candidate adds a single experimental local-only `scr` command. See [import report](docs/IMPORT-REPORT.md), [provenance](docs/PROVENANCE.md) and the [CLI guide](docs/M3-SCR-CLI.md). There is no supported production installation or remote/apply command.
 
 To follow or contribute to development, clone the repository using the read-only retrieval command:
 
@@ -387,6 +387,8 @@ To follow or contribute to development, clone the repository using the read-only
 git clone https://github.com/Robin-Goerlach/SASD-Controlled-Remediation.git
 cd SASD-Controlled-Remediation
 ```
+
+For local development, select the reviewed candidate revision, build and install its wheel in a separate non-root virtual environment (declared Python >=3.9; CI reference 3.12). Keep the reviewed checkout for catalog and helper resources. Start with `scr --help` and `scr doctor --source-root /absolute/reviewed/checkout`. See [doctor](docs/M3-SCR-DOCTOR.md) for limitations.
 
 Review this README, the [license](LICENSE) and the pinned upstream documentation before proposing code changes. The reviewed development baseline passed 339 regression tests, 31 catalog/YAML checks, artifact byte parity, 75 unprivileged refusal cases and isolated package checks. See [development baseline review](docs/DEVELOPMENT-BASELINE-REVIEW.md) for precise limitations.
 
@@ -418,3 +420,7 @@ The software is provided as is, without warranty. The license does not constitut
 ---
 
 **Detect the fault. Establish administrative intent. Constrain the action. Verify the outcome. Preserve the evidence.**
+
+## Experimental local CLI
+
+The development branch now installs exactly one new command, `scr`. See [local CLI guide](docs/M3-SCR-CLI.md). No remote or apply command is exposed; historical toolbox CLI entries remain absent.

@@ -218,3 +218,39 @@ Siehe [HELPER-IMPORT-CLOSURE.md](HELPER-IMPORT-CLOSURE.md) für beobachtete grü
 ## Historischer Importprüfstand
 
 Siehe [IMPORT-READINESS-REVIEW.md](IMPORT-READINESS-REVIEW.md) für aktualisierte CI mit 339 Tests, wiederhergestellte Preview-/Installationsverträge, explizite Symbolprüfung, Ressourcen-/Inhaltsinventar und verbleibende X01–X12-Prüfungen. Bei diesem historischen Review war das Manifest noch vorgeschlagen; abschließendes Entwicklungsbaseline-Review ersetzt diesen Status.
+
+## M3.1/M3.2 — erstes lokales H05-Inkrement
+
+PR #1 gemergt als `b1a3979549074fbd6df889c1f9753dc13943a986`; [main-CI 49016642881](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49016642881) bestanden. Archiv unverändert. Erster Kandidat H05 Bookworm, ausschließlich lokale Vorschau; siehe [M3-H05-LOCAL-PREVIEW](M3-H05-LOCAL-PREVIEW.md). Neuer Branch feature/m3-h05-local-preview. FR-01/03/04/18 initialer versionierter Request/Result implementiert, keine Richtlinien-/Ziel-/native Genehmigung. CI des Inkrements beobachten. Reale M3-Zielabnahme und alle M4-Schranken offen.
+
+## M3.3 — lokale Controller-Richtlinieneignung
+
+[Lokale Preview-CI 49017063750](https://github.com/Robin-Goerlach/SASD-Controlled-Remediation/actions/runs/49017063750) bestanden (345 Tests). Expliziter lokaler Richtlinienmodus, exakte beantragte/administrative Schwellen, Revalidierung und acht Positiv-/Negativtestmethoden ergänzt. Siehe [M3-H05-LOCAL-POLICY](M3-H05-LOCAL-POLICY.md). Kein Zielrichtlinien-/Identitätsnachweis oder Dispatch; reale Zielabnahme gesperrt. Neue CI beobachten.
+
+## M3.3 — lokale Transportvorbereitung mit Pinning
+
+CI 49018582672 mit 353 Tests und installiertem Richtlinienvertrag bestanden. Explizite lokale Transportvorbereitung nutzt vorhandenen Builder, prüft Einzelzielkonfiguration, entfernt temporäre Dateien vor erneuter Richtlinienprüfung; siehe [M3-H05-TRANSPORT-PREVIEW](M3-H05-TRANSPORT-PREVIEW.md). Reale Zielidentität und Zielrichtlinie unverifiziert. Neue CI beobachten.
+
+## M3.3 — Offline-H05-Berichtsprüfung
+
+CI 49023460311 mit 360 Regressionen und installierter Transportvorschau bestanden. Interne Offline-Zielbericht-/separate Baseline-Prüfung mit vorhandenen Decodern ohne Übernahme von Live-Vertrauensflags ergänzt; siehe [M3-H05-OFFLINE-EVIDENCE](M3-H05-OFFLINE-EVIDENCE.md). Keine neue CLI oder native Ausführung; reale Zielrichtlinien-/Identitätsabnahme NICHT AUSGEFÜHRT. Neue CI beobachten.
+
+## M3.2/M3.3 — strikter lokaler Ergebnisvertrag
+
+CI 49024284756 mit 367 Regressionen und installierter Offline-H05-Berichtsprüfung bestanden. Strikter lokaler v1-Decoder, CLI-Ausgabeprüfung, expliziter 15-Zustandsvertrag, fehlende Ausgabe verweigert; siehe [M3-LOCAL-RESULT-CONTRACT](M3-LOCAL-RESULT-CONTRACT.md). Reale Zielabnahme bleibt gesperrt; neue CI beobachten. Nächste Arbeit M3.4 exaktes Bookworm-Profil und Betreiberübergabe.
+
+## M3.4 — H05-Bookworm-Laborprüfarchiv
+
+CI 49024733622 mit 374 Regressionstests und installiertem Ergebnisvertrag bestanden. Deterministisches unprivilegiertes Prüfarchiv, vorgeschlagenes amd64/ext4-Profil, Artefakt-/Autoritätsgrenzen und Betreiberabnahmeübergabe ergänzt; siehe [M3-H05-BOOKWORM-LAB](M3-H05-BOOKWORM-LAB.md). Keine reale Installation, Laborzielprüfung, native Prüfung oder Release. Neue CI beobachten.
+
+## M3.4 — einheitlicher lokaler SCR-Einstieg
+
+CI 49028940204 bestanden. Ein neuer Entwicklungskonsoleneinstieg scr, vier rein lokale Unterbefehle, exakte Wheel-Metadaten und installierter Befehls-/Deinstallationstest; siehe [M3-SCR-CLI](M3-SCR-CLI.md). Null-Entry-Point-Baseline nur für scr abgelöst. Neue CI beobachten; keine Zielabnahme. Nächste Arbeit lokale Voraussetzungenprüfung.
+
+## M3.4 — lokale Voraussetzungenprüfung
+
+CI 49029531602 mit 388 Regressionstests und installierter CLI bestanden. scr doctor mit optionaler H05-Ressourcen-/fester Richtlinienprüfung ohne Programmstart oder Zielbereitschaftsbehauptung ergänzt; siehe [M3-SCR-DOCTOR](M3-SCR-DOCTOR.md). Neue CI beobachten; danach Branch konsolidieren und prüfen.
+
+## M3.4 — Review lokaler Kandidat
+
+CI 49081999977 mit 394 Regressionen und installiertem Doctor bestanden. 12-Commit-Differenz zu main geprüft, README abgeglichen, rekursive/Metadatenfehler abgesichert und Negativtests ergänzt. Siehe [M3-LOCAL-CANDIDATE-REVIEW](M3-LOCAL-CANDIDATE-REVIEW.md). Neue CI vor Eigentümerfreigabe zum Merge prüfen; native Laborgates offen.
