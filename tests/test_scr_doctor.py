@@ -23,13 +23,12 @@ class DoctorTests(unittest.TestCase):
         for name in ("ansible_probe", "run_process", "executable"):
             stack.enter_context(patch.object(remote, name, side_effect=AssertionError("Dispatch forbidden")))
         stack.enter_context(patch.object(doctor.os, "getuid", return_value=1001))
-        # Do not fake the actual euid for trusted catalog reads: use a
-        # separate controller identity in this fixture only.
+        # Resource and policy reads are separately mocked below.
         stack.enter_context(patch.object(doctor.os, "geteuid", return_value=1001))
         stack.enter_context(patch.object(doctor, "installed_version", side_effect=lambda name:
                           {"sasd-controlled-remediation": "0.1.0.dev0", "PyYAML": "6.0.2"}.get(name)))
         stack.enter_context(patch.object(doctor.metadata, "distribution", return_value=SimpleNamespace(
-            entry_points=[SimpleNamespace(group="console_scripts", name="scr", value="sasd_admin.scr_cli:main")])))
+            version="0.1.0.dev0", entry_points=[SimpleNamespace(group="console_scripts", name="scr", value="sasd_admin.scr_cli:main")])))
         stack.enter_context(patch.object(doctor.shutil, "which", return_value="/private/tool"))
         self.policy = stack.enter_context(patch.object(maintenance_policy, "load",
                                           side_effect=AssertionError("Policy read forbidden by default")))
