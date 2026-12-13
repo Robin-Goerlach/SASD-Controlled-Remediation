@@ -254,3 +254,7 @@ CI 49029531602 mit 388 Regressionstests und installierter CLI bestanden. scr doc
 ## M3.4 — Review lokaler Kandidat
 
 CI 49081999977 mit 394 Regressionen und installiertem Doctor bestanden. 12-Commit-Differenz zu main geprüft, README abgeglichen, rekursive/Metadatenfehler abgesichert und Negativtests ergänzt. Siehe [M3-LOCAL-CANDIDATE-REVIEW](M3-LOCAL-CANDIDATE-REVIEW.md). Neue CI vor Eigentümerfreigabe zum Merge prüfen; native Laborgates offen.
+
+## M3.5.1 — interner Laborkontext
+
+PR #2 als 4b1950bc403bb8930d3555e86564c07e59aa1a6f gemergt (exakter Kandidatendateibaum); Kandidaten-CI 49087007439 mit 396 Regressionen bestanden. Neuer Branch feature/m3-h05-lab-check. Explizite Ziel-/Check-only-Bestätigung, begrenzter Timeout, privater revalidierter lokaler Kontext ohne Workflow-Dispatch; siehe [M3-H05-LAB-CONTEXT](M3-H05-LAB-CONTEXT.md). Neue CI beobachten; reale VM/native Abnahme offen.

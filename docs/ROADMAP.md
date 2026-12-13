@@ -317,3 +317,7 @@ CI 49029531602 passed 388 regressions and installed CLI. Added scr doctor, optio
 ## M3.4 — local candidate review
 
 CI 49081999977 passed 394 regressions and installed doctor. Reviewed exact 12-commit delta against main, reconciled README, hardened recursive/metadata errors, added negative tests. See [M3-LOCAL-CANDIDATE-REVIEW](M3-LOCAL-CANDIDATE-REVIEW.md). New CI must be observed before owner-authorized merge; native lab gates remain open.
+
+## M3.5.1 — internal lab context
+
+PR #2 merged as 4b1950bc403bb8930d3555e86564c07e59aa1a6f (exact candidate tree); candidate CI 49087007439 passed 396 regressions. New branch feature/m3-h05-lab-check. Explicit target/check-only confirmation, bounded timeout, private revalidated local context with no workflow dispatch; see [M3-H05-LAB-CONTEXT](M3-H05-LAB-CONTEXT.md). New CI must be observed; actual VM and native acceptance remain open.
