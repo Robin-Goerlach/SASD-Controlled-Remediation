@@ -77,6 +77,16 @@ def installed():
     require(denied.returncode == 3 and scr_result.decode(denied.stdout,
             expected_exit_code=denied.returncode, expected_mode=scr_result.PREVIEW)["reason"] == "invalid_request",
             "Installed SCR command contract failed")
+    local = subprocess.run([str(script), "doctor", "--source-root", str(ROOT)],
+                           capture_output=True, timeout=15)
+    health = json.loads(local.stdout)
+    require(local.returncode == health["exit_code"]
+            and health["checks"]["scr_entrypoint"]["state"] == "ok"
+            and health["checks"]["h05_resources"]["state"] == "ok"
+            and health["checks"]["controller_policy"]["state"] == "not_checked"
+            and health["lab_ready"] is False and health["target_contacted"] is False,
+            "Installed SCR doctor contract failed")
+    print("Installed SCR doctor local prerequisites passed.")
     print("Installed SCR command help and request denial passed.")
     verify_no_legacy_commands()
 

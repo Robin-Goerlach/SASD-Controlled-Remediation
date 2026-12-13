@@ -309,3 +309,7 @@ CI 49024733622 passed 374 regressions and installed result contract. Added deter
 ## M3.4 — single SCR local CLI
 
 CI 49028940204 passed. One new development console entry scr, four local-only subcommands, exact wheel entry metadata and installed command/uninstall tests. See [M3-SCR-CLI](M3-SCR-CLI.md). Prior zero-entry baseline superseded only for scr. New CI must be observed; no target acceptance. Next local prerequisite inspection.
+
+## M3.4 — local prerequisite inspection
+
+CI 49029531602 passed 388 regressions and installed CLI. Added scr doctor, optional H05 resource and fixed-policy inspection, no executable invocation or target readiness claim. See [M3-SCR-DOCTOR](M3-SCR-DOCTOR.md). New CI must be observed; next branch consolidation and review.

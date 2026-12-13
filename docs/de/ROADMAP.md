@@ -246,3 +246,7 @@ CI 49024733622 mit 374 Regressionstests und installiertem Ergebnisvertrag bestan
 ## M3.4 — einheitlicher lokaler SCR-Einstieg
 
 CI 49028940204 bestanden. Ein neuer Entwicklungskonsoleneinstieg scr, vier rein lokale Unterbefehle, exakte Wheel-Metadaten und installierter Befehls-/Deinstallationstest; siehe [M3-SCR-CLI](M3-SCR-CLI.md). Null-Entry-Point-Baseline nur für scr abgelöst. Neue CI beobachten; keine Zielabnahme. Nächste Arbeit lokale Voraussetzungenprüfung.
+
+## M3.4 — lokale Voraussetzungenprüfung
+
+CI 49029531602 mit 388 Regressionstests und installierter CLI bestanden. scr doctor mit optionaler H05-Ressourcen-/fester Richtlinienprüfung ohne Programmstart oder Zielbereitschaftsbehauptung ergänzt; siehe [M3-SCR-DOCTOR](M3-SCR-DOCTOR.md). Neue CI beobachten; danach Branch konsolidieren und prüfen.

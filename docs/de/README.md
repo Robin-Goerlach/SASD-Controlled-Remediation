@@ -107,3 +107,5 @@ Diese 38 Dateien sind nicht als vollständig übersetzt zu betrachten. Historisc
 - [M3 H05 Bookworm-Laborprofil und Prüfarchiv](M3-H05-BOOKWORM-LAB.md) / [English](../M3-H05-BOOKWORM-LAB.md)
 
 - [M3 SCR-Kommandozeileneinstieg](M3-SCR-CLI.md) / [English](../M3-SCR-CLI.md)
+
+- [M3 SCR Doctor](M3-SCR-DOCTOR.md) / [English](../M3-SCR-DOCTOR.md)

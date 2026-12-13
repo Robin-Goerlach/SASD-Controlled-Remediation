@@ -34,12 +34,22 @@ def build_parser():
                                    help="Create one local H05 Bookworm review ZIP; no installation.")
     artifact.add_argument("--source-root", required=True, help="Absolute reviewed checkout")
     artifact.add_argument("--output", required=True, help="New absolute staging ZIP path")
+    doctor = commands.add_parser("doctor", allow_abbrev=False,
+                                 help="Inspect local installation prerequisites; never repair or contact a target.")
+    doctor.add_argument("--source-root", help="Optional absolute reviewed checkout")
+    doctor.add_argument("--check-policy", action="store_true", help="Explicitly inspect fixed local controller policy")
     return parser
 
 
 def main(argv=None):
     """Delegate only fixed modes to the already-tested local implementations."""
-    args = build_parser().parse_args(argv)
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    if args.command == "doctor":
+        if args.check_policy and args.source_root is None:
+            parser.error("doctor --check-policy requires --source-root")
+        from . import scr_doctor
+        return scr_doctor.main(source_root=args.source_root, check_policy=args.check_policy)
     common = ["--source-root=" + args.source_root]
     if args.command == "build-review-artifact":
         from . import scr_h05_artifact
